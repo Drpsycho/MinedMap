@@ -1,6 +1,6 @@
 //! Block type information
 //!
-//! This file is generated using resource/generate.py, do not edit
+//! This file is generated using resource/merge_block_types.py, do not edit
 
 use enumflags2::make_bitflags;
 
@@ -8,7 +8,7 @@ use super::*;
 
 /// List if known block types and their properties
 pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
-	(
+(
 		"acacia_button",
 		ConstBlockType {
 			block_color: BlockColor {
@@ -11738,4 +11738,20732 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 			sign_material: None,
 		},
 	),
+("aquamirae:elodea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 96, 105]) },
+		sign_material: None,
+}),
+	("aquamirae:frozen_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 77, 34]) },
+		sign_material: None,
+}),
+	("aquamirae:golden_moth_in_a_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 166, 144]) },
+		sign_material: None,
+}),
+	("aquamirae:luminescent_bubble", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 146, 148]) },
+		sign_material: None,
+}),
+	("aquamirae:luminescent_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 90, 95]) },
+		sign_material: None,
+}),
+	("aquamirae:oxygelium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 115, 112]) },
+		sign_material: None,
+}),
+	("aquamirae:painting_anglerfish", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 58, 59]) },
+		sign_material: None,
+}),
+	("aquamirae:painting_aurora", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 48, 54]) },
+		sign_material: None,
+}),
+	("aquamirae:painting_oxygelium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 46, 57]) },
+		sign_material: None,
+}),
+	("aquamirae:painting_tortured_soul", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([34, 38, 45]) },
+		sign_material: None,
+}),
+	("aquamirae:wisteria_niveis", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 84, 76]) },
+		sign_material: None,
+}),
+	("atmospheric:agave", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 130, 122]) },
+		sign_material: None,
+}),
+	("atmospheric:aloe_bundle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 159, 78]) },
+		sign_material: None,
+}),
+	("atmospheric:aloe_gel_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 211, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:aloe_vera", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 141, 70]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 173, 139]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 176, 144]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 177, 130]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 137]) },
+		sign_material: None,
+}),
+	("atmospheric:arid_sprouts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 148, 107]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 149, 76]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 150, 76]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 122, 69]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 148, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 158, 82]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 149, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 168, 58]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 168, 58]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 120, 97]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 149, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 149, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 158, 82]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:aspen_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 120, 97]) },
+		sign_material: None,
+}),
+	("atmospheric:barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 117, 49]) },
+		sign_material: None,
+}),
+	("atmospheric:barrel_cactus_batch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 102, 52]) },
+		sign_material: None,
+}),
+	("atmospheric:blood_orange_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 82, 54]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 68, 65]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_pavement", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 67, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_pavement_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 67, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_pavement_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 67, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_pavement_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 67, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_shingle_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 72, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_shingle_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 72, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_shingle_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 72, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:carmine_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 72, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 179, 132]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_aspen_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 148, 74]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_carmine_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 75, 73]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_grimwood_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 28, 27]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_ivory_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 190, 186]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_kousa_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 129, 114]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_laurel_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 119, 73]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_morado_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 57, 60]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_peach_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 161, 143]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_persimmon_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 130, 91]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_red_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 170, 119]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_rosewood_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 90, 94]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_saffron_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 96, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:chiseled_yucca_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 85, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:crustose", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 144, 45]) },
+		sign_material: None,
+}),
+	("atmospheric:crustose_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 131, 60]) },
+		sign_material: None,
+}),
+	("atmospheric:crustose_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 113, 30]) },
+		sign_material: None,
+}),
+	("atmospheric:crustose_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 128, 59]) },
+		sign_material: None,
+}),
+	("atmospheric:currant_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 80, 73]) },
+		sign_material: None,
+}),
+	("atmospheric:currant_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 86, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:currant_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 86, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:currant_seedling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 81, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:currant_stalk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 101, 91]) },
+		sign_material: None,
+}),
+	("atmospheric:currant_stalk_bundle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 101, 91]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 185, 140]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_arid_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_ivory_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 195, 191]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_peach_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 168, 149]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_persimmon_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 138, 99]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_red_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 175, 124]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_red_arid_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:cut_saffron_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 103, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:dolerite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 157, 147]) },
+		sign_material: None,
+}),
+	("atmospheric:dolerite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 157, 147]) },
+		sign_material: None,
+}),
+	("atmospheric:dolerite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 157, 147]) },
+		sign_material: None,
+}),
+	("atmospheric:dolerite_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 157, 147]) },
+		sign_material: None,
+}),
+	("atmospheric:dragon_fruit_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 80, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:dragon_roots", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 164, 73]) },
+		sign_material: None,
+}),
+	("atmospheric:dry_laurel_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 190, 153]) },
+		sign_material: None,
+}),
+	("atmospheric:dry_laurel_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 190, 153]) },
+		sign_material: None,
+}),
+	("atmospheric:dry_laurel_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 163, 134]) },
+		sign_material: None,
+}),
+	("atmospheric:firethorn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 108, 69]) },
+		sign_material: None,
+}),
+	("atmospheric:flowering_morado_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 164, 153]) },
+		sign_material: None,
+}),
+	("atmospheric:flowering_morado_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 153, 106]) },
+		sign_material: None,
+}),
+	("atmospheric:forsythia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 158, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:gilia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 125, 150]) },
+		sign_material: None,
+}),
+	("atmospheric:golden_dragon_fruit_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 116, 45]) },
+		sign_material: None,
+}),
+	("atmospheric:golden_growths", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 141, 64]) },
+		sign_material: None,
+}),
+	("atmospheric:green_aspen_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 203, 155]) },
+		sign_material: None,
+}),
+	("atmospheric:green_aspen_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 203, 155]) },
+		sign_material: None,
+}),
+	("atmospheric:green_aspen_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 135, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:grimweb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 33, 28]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 20, 20]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 26, 24]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([34, 23, 23]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 26, 25]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 17, 14]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 35, 32]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 103, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 103, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 20, 20]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 75, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 19, 19]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 17, 14]) },
+		sign_material: None,
+}),
+	("atmospheric:grimwood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:hanging_currant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 55, 51]) },
+		sign_material: None,
+}),
+	("atmospheric:hot_wall_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 111, 33]) },
+		sign_material: None,
+}),
+	("atmospheric:ivory_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 182, 179]) },
+		sign_material: None,
+}),
+	("atmospheric:ivory_travertine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 195, 191]) },
+		sign_material: None,
+}),
+	("atmospheric:ivory_travertine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 195, 191]) },
+		sign_material: None,
+}),
+	("atmospheric:ivory_travertine_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 178, 174]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 133, 118]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 114]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 116, 105]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 127, 114]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 114, 105]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 122, 109]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 214, 190]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 214, 190]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 81, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 164, 150]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 120, 109]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 114, 105]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:kousa_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 81, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 114, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 115, 87]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 109, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 105, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 113, 73]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 162, 91]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 162, 91]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 136, 127]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 147, 99]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 101, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 105, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:laurel_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 136, 127]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 66, 70]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 64, 60]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 57, 60]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 58, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 62, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 164, 153]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 164, 153]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 43, 46]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 96, 45]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 59, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 58, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:morado_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 43, 46]) },
+		sign_material: None,
+}),
+	("atmospheric:orange_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 114, 41]) },
+		sign_material: None,
+}),
+	("atmospheric:passion_fruit_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 59, 99]) },
+		sign_material: None,
+}),
+	("atmospheric:passion_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 146, 73]) },
+		sign_material: None,
+}),
+	("atmospheric:passion_vine_bundle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 150, 98]) },
+		sign_material: None,
+}),
+	("atmospheric:peach_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 152, 134]) },
+		sign_material: None,
+}),
+	("atmospheric:peach_travertine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 168, 149]) },
+		sign_material: None,
+}),
+	("atmospheric:peach_travertine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 168, 149]) },
+		sign_material: None,
+}),
+	("atmospheric:peach_travertine_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 149, 131]) },
+		sign_material: None,
+}),
+	("atmospheric:persimmon_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 119, 80]) },
+		sign_material: None,
+}),
+	("atmospheric:persimmon_travertine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 138, 99]) },
+		sign_material: None,
+}),
+	("atmospheric:persimmon_travertine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 138, 99]) },
+		sign_material: None,
+}),
+	("atmospheric:persimmon_travertine_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 116, 78]) },
+		sign_material: None,
+}),
+	("atmospheric:polished_dolerite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 160, 152]) },
+		sign_material: None,
+}),
+	("atmospheric:polished_dolerite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 160, 152]) },
+		sign_material: None,
+}),
+	("atmospheric:polished_dolerite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 160, 152]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_agave", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 133, 125]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_aloe_vera", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 159, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_aspen_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 149, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 117, 49]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_currant_seedling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 81, 67]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_dry_laurel_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 163, 134]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_firethorn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 108, 69]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_forsythia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 158, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_gilia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 125, 150]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_golden_growths", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 147, 65]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_green_aspen_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 135, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_grimwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 75, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_hot_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 111, 33]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_kousa_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 164, 150]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_laurel_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 147, 99]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_morado_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 96, 45]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_rosewood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 88, 39]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_scalding_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 95, 40]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_snowy_barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([235, 246, 245]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_warm_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 116, 41]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_water_hyacinth", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 130, 60]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_yucca_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 161, 107]) },
+		sign_material: None,
+}),
+	("atmospheric:potted_yucca_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 111, 66]) },
+		sign_material: None,
+}),
+	("atmospheric:red_arid_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 167, 111]) },
+		sign_material: None,
+}),
+	("atmospheric:red_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:red_arid_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:red_arid_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:red_arid_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 173, 121]) },
+		sign_material: None,
+}),
+	("atmospheric:roasted_yucca_bundle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 54, 36]) },
+		sign_material: None,
+}),
+	("atmospheric:roasted_yucca_cask", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 85, 68]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 47, 42]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 93, 98]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 91]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 84, 86]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 84, 85]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 92, 97]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 89, 93]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 146, 143]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 146, 143]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 47, 42]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 88, 39]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 83, 85]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 92, 97]) },
+		sign_material: None,
+}),
+	("atmospheric:rosewood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:saffron_travertine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 85, 69]) },
+		sign_material: None,
+}),
+	("atmospheric:saffron_travertine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 103, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:saffron_travertine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 103, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:saffron_travertine_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 84, 68]) },
+		sign_material: None,
+}),
+	("atmospheric:scalding_wall_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 95, 40]) },
+		sign_material: None,
+}),
+	("atmospheric:shimmering_passion_fruit_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 127, 36]) },
+		sign_material: None,
+}),
+	("atmospheric:smooth_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:smooth_arid_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:smooth_arid_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 183, 138]) },
+		sign_material: None,
+}),
+	("atmospheric:smooth_red_arid_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:smooth_red_arid_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:smooth_red_arid_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 174, 120]) },
+		sign_material: None,
+}),
+	("atmospheric:snowy_bamboo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 158, 127]) },
+		sign_material: None,
+}),
+	("atmospheric:snowy_bamboo_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 148, 127]) },
+		sign_material: None,
+}),
+	("atmospheric:snowy_barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([235, 246, 245]) },
+		sign_material: None,
+}),
+	("atmospheric:snowy_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([240, 250, 250]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_aspen_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 158, 82]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_aspen_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 158, 82]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_grimwood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 17, 14]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_grimwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 17, 14]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_kousa_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 114, 105]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_kousa_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 114, 105]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_laurel_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 105, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_laurel_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 105, 77]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_morado_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 58, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_morado_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 58, 63]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_rosewood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 92, 97]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_rosewood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 92, 97]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_yucca_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 86, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:stripped_yucca_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 86, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:suspicious_arid_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 174, 127]) },
+		sign_material: None,
+}),
+	("atmospheric:suspicious_red_arid_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 164, 109]) },
+		sign_material: None,
+}),
+	("atmospheric:tall_aloe_vera", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 183, 58]) },
+		sign_material: None,
+}),
+	("atmospheric:tall_yucca_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 162, 94]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_aspen_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 149, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_grimwood_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 23, 22]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_kousa_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 125, 113]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_laurel_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 113, 71]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_morado_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 58, 62]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_rosewood_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 89, 92]) },
+		sign_material: None,
+}),
+	("atmospheric:trapped_yucca_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:warm_wall_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 116, 41]) },
+		sign_material: None,
+}),
+	("atmospheric:watchful_aspen_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 107, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:watchful_aspen_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 107, 84]) },
+		sign_material: None,
+}),
+	("atmospheric:water_hyacinth", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 129, 59]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 97, 81]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 95, 80]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 100, 80]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 104, 65]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_bundle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 162, 55]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_cask", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 118, 72]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 90, 76]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 161, 107]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_gateau", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 139, 93]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 86, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 95, 80]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 173, 143]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 173, 143]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 76, 64]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 111, 66]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 83, 69]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 86, 75]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:yucca_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 76, 64]) },
+		sign_material: None,
+}),
+	("bclib:test_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("bclib:test_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("bclib:test_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("bclib:test_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("beachparty:beach_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 157, 75]) },
+		sign_material: None,
+}),
+	("beachparty:beach_goal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 169, 79]) },
+		sign_material: None,
+}),
+	("beachparty:beach_sun_lounger", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 151, 68]) },
+		sign_material: None,
+}),
+	("beachparty:beach_towel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 195, 222]) },
+		sign_material: None,
+}),
+	("beachparty:cocoa_cocktail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 107, 122]) },
+		sign_material: None,
+}),
+	("beachparty:coconut_cocktail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 38, 25]) },
+		sign_material: None,
+}),
+	("beachparty:hanging_coconut", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 92, 52]) },
+		sign_material: None,
+}),
+	("beachparty:honey_cocktail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 141, 192]) },
+		sign_material: None,
+}),
+	("beachparty:hooded_beach_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 163, 75]) },
+		sign_material: None,
+}),
+	("beachparty:melon_cocktail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 112, 128]) },
+		sign_material: None,
+}),
+	("beachparty:message_in_a_bottle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 187, 188]) },
+		sign_material: None,
+}),
+	("beachparty:mini_fridge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 175, 142]) },
+		sign_material: None,
+}),
+	("beachparty:palm_bar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 154, 72]) },
+		sign_material: None,
+}),
+	("beachparty:palm_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 172, 216]) },
+		sign_material: None,
+}),
+	("beachparty:palm_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 67]) },
+		sign_material: None,
+}),
+	("beachparty:palm_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 131, 61]) },
+		sign_material: None,
+}),
+	("beachparty:palm_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_floorboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 144, 65]) },
+		sign_material: None,
+}),
+	("beachparty:palm_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 136, 62]) },
+		sign_material: None,
+}),
+	("beachparty:palm_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 136, 62]) },
+		sign_material: None,
+}),
+	("beachparty:palm_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 126, 59]) },
+		sign_material: None,
+}),
+	("beachparty:palm_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 67, 41]) },
+		sign_material: None,
+}),
+	("beachparty:palm_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_sprout", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 93, 43]) },
+		sign_material: None,
+}),
+	("beachparty:palm_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 148, 88]) },
+		sign_material: None,
+}),
+	("beachparty:palm_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 48]) },
+		sign_material: None,
+}),
+	("beachparty:palm_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 143, 68]) },
+		sign_material: None,
+}),
+	("beachparty:palm_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
+		sign_material: None,
+}),
+	("beachparty:palm_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 48]) },
+		sign_material: None,
+}),
+	("beachparty:palm_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 67, 41]) },
+		sign_material: None,
+}),
+	("beachparty:pumpkin_cocktail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 152, 139]) },
+		sign_material: None,
+}),
+	("beachparty:radio", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 109, 72]) },
+		sign_material: None,
+}),
+	("beachparty:sand_bucket_block_empty", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 168, 67]) },
+		sign_material: None,
+}),
+	("beachparty:sand_bucket_block_filled", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 168, 67]) },
+		sign_material: None,
+}),
+	("beachparty:sandwaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 215, 174]) },
+		sign_material: None,
+}),
+	("beachparty:seashell_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 148, 66]) },
+		sign_material: None,
+}),
+	("beachparty:stripped_palm_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 112, 51]) },
+		sign_material: None,
+}),
+	("beachparty:stripped_palm_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 112, 51]) },
+		sign_material: None,
+}),
+	("beachparty:sweetberries_cocktail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 145, 195]) },
+		sign_material: None,
+}),
+	("beachparty:tall_palm_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 126, 66]) },
+		sign_material: None,
+}),
+	("beachparty:thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 155, 56]) },
+		sign_material: None,
+}),
+	("beachparty:thatch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 155, 56]) },
+		sign_material: None,
+}),
+	("beachparty:thatch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 155, 56]) },
+		sign_material: None,
+}),
+	("beachparty:wet_hay_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 162, 100]) },
+		sign_material: None,
+}),
+	("betterend:aeridium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 97, 100]) },
+		sign_material: None,
+}),
+	("betterend:amaranita_fur", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 230, 212]) },
+		sign_material: None,
+}),
+	("betterend:amaranita_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 215, 196]) },
+		sign_material: None,
+}),
+	("betterend:amaranita_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 212, 193]) },
+		sign_material: None,
+}),
+	("betterend:amaranita_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 218, 199]) },
+		sign_material: None,
+}),
+	("betterend:amber_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 97, 21]) },
+		sign_material: None,
+}),
+	("betterend:amber_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 71, 25]) },
+		sign_material: None,
+}),
+	("betterend:amber_moss_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 64, 26]) },
+		sign_material: None,
+}),
+	("betterend:amber_root_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 74, 46]) },
+		sign_material: None,
+}),
+	("betterend:aurant_polypore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 116, 135]) },
+		sign_material: None,
+}),
+	("betterend:aurora_crystal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 222, 231]) },
+		sign_material: None,
+}),
+	("betterend:blooming_cooksonia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 185, 171]) },
+		sign_material: None,
+}),
+	("betterend:blossom_berry_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 112, 162]) },
+		sign_material: None,
+}),
+	("betterend:blue_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 157, 194]) },
+		sign_material: None,
+}),
+	("betterend:blue_vine_fur", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 205, 249]) },
+		sign_material: None,
+}),
+	("betterend:blue_vine_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 225, 251]) },
+		sign_material: None,
+}),
+	("betterend:blue_vine_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 181, 209]) },
+		sign_material: None,
+}),
+	("betterend:bolux_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 151, 148]) },
+		sign_material: None,
+}),
+	("betterend:brimstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 165, 38]) },
+		sign_material: None,
+}),
+	("betterend:bubble_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 202, 252]) },
+		sign_material: None,
+}),
+	("betterend:bulb_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 82, 26]) },
+		sign_material: None,
+}),
+	("betterend:bulb_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 67, 125]) },
+		sign_material: None,
+}),
+	("betterend:bulb_vine_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 152, 181]) },
+		sign_material: None,
+}),
+	("betterend:bushy_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 96, 151]) },
+		sign_material: None,
+}),
+	("betterend:cave_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 36, 78]) },
+		sign_material: None,
+}),
+	("betterend:cave_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 86, 146]) },
+		sign_material: None,
+}),
+	("betterend:cave_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 37, 74]) },
+		sign_material: None,
+}),
+	("betterend:cave_pumpkin_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 90, 85]) },
+		sign_material: None,
+}),
+	("betterend:charnia_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 175, 148]) },
+		sign_material: None,
+}),
+	("betterend:charnia_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 105, 65]) },
+		sign_material: None,
+}),
+	("betterend:charnia_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 160, 175]) },
+		sign_material: None,
+}),
+	("betterend:charnia_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 111, 63]) },
+		sign_material: None,
+}),
+	("betterend:charnia_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 63, 175]) },
+		sign_material: None,
+}),
+	("betterend:charnia_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 63, 74]) },
+		sign_material: None,
+}),
+	("betterend:chorus_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 47, 133]) },
+		sign_material: None,
+}),
+	("betterend:chorus_mushroom_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 152, 204]) },
+		sign_material: None,
+}),
+	("betterend:clawfern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 75, 89]) },
+		sign_material: None,
+}),
+	("betterend:creeping_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 104, 87]) },
+		sign_material: None,
+}),
+	("betterend:crystal_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 191, 181]) },
+		sign_material: None,
+}),
+	("betterend:crystal_moss_cover", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 153, 167]) },
+		sign_material: None,
+}),
+	("betterend:custom_chorus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 73, 131]) },
+		sign_material: None,
+}),
+	("betterend:custom_chorus_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 47, 99]) },
+		sign_material: None,
+}),
+	("betterend:cyan_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 132, 146]) },
+		sign_material: None,
+}),
+	("betterend:dense_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 180, 171]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([28, 24, 34]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 30, 57]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:dragon_tree_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 63]) },
+		sign_material: None,
+}),
+	("betterend:end_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 167, 138]) },
+		sign_material: None,
+}),
+	("betterend:end_lily_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 188, 153]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 136, 189]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_leaf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 153, 122]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 165, 135]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 141, 123]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_lotus_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 201, 226]) },
+		sign_material: None,
+}),
+	("betterend:end_portal_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 6, 179]) },
+		sign_material: None,
+}),
+	("betterend:end_stone_smelter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 189, 160]) },
+		sign_material: None,
+}),
+	("betterend:ender_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 86, 73]) },
+		sign_material: None,
+}),
+	("betterend:ender_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 196, 142]) },
+		sign_material: None,
+}),
+	("betterend:endstone_dust", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 217, 155]) },
+		sign_material: None,
+}),
+	("betterend:eternal_pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 187, 139]) },
+		sign_material: None,
+}),
+	("betterend:filalux", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 100, 108]) },
+		sign_material: None,
+}),
+	("betterend:filalux_wings", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 115, 129]) },
+		sign_material: None,
+}),
+	("betterend:flamaea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 164, 148]) },
+		sign_material: None,
+}),
+	("betterend:flammalix", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 83, 25]) },
+		sign_material: None,
+}),
+	("betterend:flavolite_runed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 199, 152]) },
+		sign_material: None,
+}),
+	("betterend:flavolite_runed_eternal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 199, 152]) },
+		sign_material: None,
+}),
+	("betterend:fracturn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 179, 163]) },
+		sign_material: None,
+}),
+	("betterend:globulagus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 114, 112]) },
+		sign_material: None,
+}),
+	("betterend:glowing_pillar_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([253, 148, 67]) },
+		sign_material: None,
+}),
+	("betterend:glowing_pillar_luminophor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([254, 157, 56]) },
+		sign_material: None,
+}),
+	("betterend:glowing_pillar_roots", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 86, 51]) },
+		sign_material: None,
+}),
+	("betterend:glowing_pillar_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 132, 57]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 130, 89]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:helix_tree_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 114, 31]) },
+		sign_material: None,
+}),
+	("betterend:hydralux", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 99, 60]) },
+		sign_material: None,
+}),
+	("betterend:hydralux_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 134, 101]) },
+		sign_material: None,
+}),
+	("betterend:hydrothermal_vent", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 71, 70]) },
+		sign_material: None,
+}),
+	("betterend:infusion_pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([11, 41, 46]) },
+		sign_material: None,
+}),
+	("betterend:ivis_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 35, 147]) },
+		sign_material: None,
+}),
+	("betterend:ivis_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 35, 121]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jellyshroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 150, 159]) },
+		sign_material: None,
+}),
+	("betterend:jungle_fern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 141, 132]) },
+		sign_material: None,
+}),
+	("betterend:jungle_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 128, 128]) },
+		sign_material: None,
+}),
+	("betterend:jungle_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 138, 130]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 80, 61]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 188, 137]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lacugrove_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 219, 159]) },
+		sign_material: None,
+}),
+	("betterend:lamellarium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 86, 87]) },
+		sign_material: None,
+}),
+	("betterend:lanceleaf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 86, 29]) },
+		sign_material: None,
+}),
+	("betterend:lanceleaf_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 84, 34]) },
+		sign_material: None,
+}),
+	("betterend:large_amaranita_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 42, 43]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 59, 47]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_jellyshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_jellyshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 75, 60]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 76, 69]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_outer_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 76, 59]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lucernia_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 86, 80]) },
+		sign_material: None,
+}),
+	("betterend:lumecorn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 240, 208]) },
+		sign_material: None,
+}),
+	("betterend:lumecorn_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 168, 181]) },
+		sign_material: None,
+}),
+	("betterend:lutebus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 103, 50]) },
+		sign_material: None,
+}),
+	("betterend:magnula", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 103, 161]) },
+		sign_material: None,
+}),
+	("betterend:menger_sponge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 190, 74]) },
+		sign_material: None,
+}),
+	("betterend:menger_sponge_wet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 174, 68]) },
+		sign_material: None,
+}),
+	("betterend:mossy_dragon_bone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 42, 48]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 148, 129]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_cap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 137, 221]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_fur", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 204, 254]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_hymenophore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 182, 254]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 122, 104]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 155, 134]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([15, 160, 137]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_glowshroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([1, 148, 126]) },
+		sign_material: None,
+}),
+	("betterend:mossy_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 42, 48]) },
+		sign_material: None,
+}),
+	("betterend:murkweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 46, 58]) },
+		sign_material: None,
+}),
+	("betterend:needlegrass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 112, 112]) },
+		sign_material: None,
+}),
+	("betterend:neon_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 134, 159]) },
+		sign_material: None,
+}),
+	("betterend:neon_cactus_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 151, 185]) },
+		sign_material: None,
+}),
+	("betterend:neon_cactus_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 151, 185]) },
+		sign_material: None,
+}),
+	("betterend:nightshade_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 62, 139]) },
+		sign_material: None,
+}),
+	("betterend:orango", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 95, 54]) },
+		sign_material: None,
+}),
+	("betterend:pond_anemone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 161, 146]) },
+		sign_material: None,
+}),
+	("betterend:purple_polypore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 73, 173]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 38, 53]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 44, 97]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 52, 119]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 46, 109]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:pythadendron_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 43, 102]) },
+		sign_material: None,
+}),
+	("betterend:respawn_obelisk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 156, 16]) },
+		sign_material: None,
+}),
+	("betterend:rubinea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 40, 90]) },
+		sign_material: None,
+}),
+	("betterend:ruscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 66, 66]) },
+		sign_material: None,
+}),
+	("betterend:rutiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 95, 73]) },
+		sign_material: None,
+}),
+	("betterend:salteago", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 184, 176]) },
+		sign_material: None,
+}),
+	("betterend:shadow_berry", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 50, 77]) },
+		sign_material: None,
+}),
+	("betterend:shadow_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 35, 35]) },
+		sign_material: None,
+}),
+	("betterend:silk_moth_hive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 106, 125]) },
+		sign_material: None,
+}),
+	("betterend:silk_moth_nest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 131, 112]) },
+		sign_material: None,
+}),
+	("betterend:small_amaranita_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 99, 88]) },
+		sign_material: None,
+}),
+	("betterend:small_jellyshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 88, 103]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 148, 130]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 152, 132]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_shard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 157, 134]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 152, 134]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 152, 134]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 152, 134]) },
+		sign_material: None,
+}),
+	("betterend:sulphur_crystal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 158, 31]) },
+		sign_material: None,
+}),
+	("betterend:sulphuric_rock", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 71, 70]) },
+		sign_material: None,
+}),
+	("betterend:tail_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 31, 31]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_flowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 187, 187]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 70, 165]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_outer_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 81, 179]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:tenanea_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 87, 145]) },
+		sign_material: None,
+}),
+	("betterend:terminite_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([24, 152, 142]) },
+		sign_material: None,
+}),
+	("betterend:tube_worm", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 123, 116]) },
+		sign_material: None,
+}),
+	("betterend:twisted_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 102, 150]) },
+		sign_material: None,
+}),
+	("betterend:twisted_umbrella_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 133, 140]) },
+		sign_material: None,
+}),
+	("betterend:twisted_umbrella_moss_tall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 133, 140]) },
+		sign_material: None,
+}),
+	("betterend:twisted_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 58, 58]) },
+		sign_material: None,
+}),
+	("betterend:umbralith", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 27, 45]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 146, 134]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_moss_tall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 146, 134]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_membrane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 218, 171]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:umbrella_tree_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([2, 97, 103]) },
+		sign_material: None,
+}),
+	("betterend:vaiolush_fern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 175, 168]) },
+		sign_material: None,
+}),
+	("betterend:violecite_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 51, 71]) },
+		sign_material: None,
+}),
+	("betternether:agave", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 117, 112]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 136, 118]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 54]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 71, 40]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 145, 114]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 116, 56]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 143, 78]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 92, 55]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 170, 147]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 138, 64]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 106, 52]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 139, 106]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 164, 139]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:anchor_tree_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 110, 53]) },
+		sign_material: None,
+}),
+	("betternether:bar_stool_cincinnasite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 151, 32]) },
+		sign_material: None,
+}),
+	("betternether:barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 84, 115]) },
+		sign_material: None,
+}),
+	("betternether:basalt_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 70, 76]) },
+		sign_material: None,
+}),
+	("betternether:basalt_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 70, 76]) },
+		sign_material: None,
+}),
+	("betternether:basalt_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 74, 80]) },
+		sign_material: None,
+}),
+	("betternether:basalt_furnace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 69, 73]) },
+		sign_material: None,
+}),
+	("betternether:black_apple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 127, 68]) },
+		sign_material: None,
+}),
+	("betternether:black_apple_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 127, 68]) },
+		sign_material: None,
+}),
+	("betternether:black_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 21, 27]) },
+		sign_material: None,
+}),
+	("betternether:black_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 30, 50]) },
+		sign_material: None,
+}),
+	("betternether:blackstone_furnace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 39, 45]) },
+		sign_material: None,
+}),
+	("betternether:blooming_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 146, 62]) },
+		sign_material: None,
+}),
+	("betternether:blue_crying_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([10, 31, 72]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([8, 19, 35]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([15, 34, 63]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([15, 34, 63]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([15, 34, 63]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 130, 184]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 130, 184]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_rod_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([13, 30, 57]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_tile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 32, 60]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 32, 60]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_tile_small", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 32, 60]) },
+		sign_material: None,
+}),
+	("betternether:blue_obsidian_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 32, 60]) },
+		sign_material: None,
+}),
+	("betternether:blue_weeping_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 61, 136]) },
+		sign_material: None,
+}),
+	("betternether:bone_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 214, 191]) },
+		sign_material: None,
+}),
+	("betternether:bone_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 216, 194]) },
+		sign_material: None,
+}),
+	("betternether:bone_cincinnasite_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 166, 38]) },
+		sign_material: None,
+}),
+	("betternether:bone_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 184, 119]) },
+		sign_material: None,
+}),
+	("betternether:bone_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 194, 173]) },
+		sign_material: None,
+}),
+	("betternether:bone_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 218, 197]) },
+		sign_material: None,
+}),
+	("betternether:bone_reed_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 100]) },
+		sign_material: None,
+}),
+	("betternether:bone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 219, 198]) },
+		sign_material: None,
+}),
+	("betternether:bone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 214, 191]) },
+		sign_material: None,
+}),
+	("betternether:bone_stalactite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 214, 191]) },
+		sign_material: None,
+}),
+	("betternether:bone_tile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 219, 198]) },
+		sign_material: None,
+}),
+	("betternether:bone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 216, 195]) },
+		sign_material: None,
+}),
+	("betternether:brick_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 40, 37]) },
+		sign_material: None,
+}),
+	("betternether:bricks_fire_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 30, 32]) },
+		sign_material: None,
+}),
+	("betternether:bricks_fire_bowl_soul", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 41, 38]) },
+		sign_material: None,
+}),
+	("betternether:chair_cincinnasite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 151, 32]) },
+		sign_material: None,
+}),
+	("betternether:chest_of_drawers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([230, 156, 36]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_anvil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 153, 34]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_bars", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 140, 57]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_brick_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 73, 39]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 96, 46]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_bricks_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 99, 42]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([239, 167, 57]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_carved", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([232, 169, 45]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_chain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([248, 192, 93]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_fire_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 85, 34]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_fire_bowl_soul", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 96, 40]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_forge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 98, 36]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_forged", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 151, 32]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_frame", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 157, 39]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([240, 162, 54]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_lantern_small", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 151, 42]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 57, 43]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 153, 35]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 153, 35]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 153, 35]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 91, 43]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 153, 35]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 151, 32]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_tile_large", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 153, 35]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_tile_small", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:cincinnasite_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 159, 37]) },
+		sign_material: None,
+}),
+	("betternether:common_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 113, 89]) },
+		sign_material: None,
+}),
+	("betternether:common_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 125, 91]) },
+		sign_material: None,
+}),
+	("betternether:common_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 168, 124]) },
+		sign_material: None,
+}),
+	("betternether:common_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:common_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 131, 95]) },
+		sign_material: None,
+}),
+	("betternether:crimson_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 47, 68]) },
+		sign_material: None,
+}),
+	("betternether:crimson_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 68, 41]) },
+		sign_material: None,
+}),
+	("betternether:crimson_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 52, 76]) },
+		sign_material: None,
+}),
+	("betternether:egg_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 178, 155]) },
+		sign_material: None,
+}),
+	("betternether:eye_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 124, 123]) },
+		sign_material: None,
+}),
+	("betternether:eye_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 47]) },
+		sign_material: None,
+}),
+	("betternether:eyeball", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 124, 123]) },
+		sign_material: None,
+}),
+	("betternether:eyeball_small", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 124, 123]) },
+		sign_material: None,
+}),
+	("betternether:farmland", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 39, 32]) },
+		sign_material: None,
+}),
+	("betternether:feather_fern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 141, 203]) },
+		sign_material: None,
+}),
+	("betternether:giant_lucis", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 155, 54]) },
+		sign_material: None,
+}),
+	("betternether:giant_mold", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 175, 139]) },
+		sign_material: None,
+}),
+	("betternether:giant_mold_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 200, 200]) },
+		sign_material: None,
+}),
+	("betternether:golden_lumabus_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 167, 98]) },
+		sign_material: None,
+}),
+	("betternether:golden_lumabus_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 162, 97]) },
+		sign_material: None,
+}),
+	("betternether:golden_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 174, 47]) },
+		sign_material: None,
+}),
+	("betternether:gray_mold", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 201, 199]) },
+		sign_material: None,
+}),
+	("betternether:hook_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 103, 162]) },
+		sign_material: None,
+}),
+	("betternether:ink_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 55, 46]) },
+		sign_material: None,
+}),
+	("betternether:ink_bush_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 52, 48]) },
+		sign_material: None,
+}),
+	("betternether:jellyfish_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 151, 241]) },
+		sign_material: None,
+}),
+	("betternether:jellyfish_mushroom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 155, 241]) },
+		sign_material: None,
+}),
+	("betternether:jungle_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([12, 122, 93]) },
+		sign_material: None,
+}),
+	("betternether:jungle_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([8, 119, 91]) },
+		sign_material: None,
+}),
+	("betternether:jungle_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 116, 136]) },
+		sign_material: None,
+}),
+	("betternether:lucis_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 113, 61]) },
+		sign_material: None,
+}),
+	("betternether:lucis_spore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 150, 66]) },
+		sign_material: None,
+}),
+	("betternether:lumabus_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 169, 154]) },
+		sign_material: None,
+}),
+	("betternether:lumabus_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 164, 152]) },
+		sign_material: None,
+}),
+	("betternether:magma_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 49, 30]) },
+		sign_material: None,
+}),
+	("betternether:moss_cover", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([23, 100, 77]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 43, 86]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 67, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 69, 45]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 68, 172]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 66, 167]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 135, 116]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 85, 134]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 43, 86]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 149, 140]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 75, 155]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_trunk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 43, 86]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_fir_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 60, 161]) },
+		sign_material: None,
+}),
+	("betternether:mushroom_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 148, 92]) },
+		sign_material: None,
+}),
+	("betternether:neon_equisetum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 115, 213]) },
+		sign_material: None,
+}),
+	("betternether:nether_brewing_stand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 135, 57]) },
+		sign_material: None,
+}),
+	("betternether:nether_brick_tile_large", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 25, 30]) },
+		sign_material: None,
+}),
+	("betternether:nether_brick_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 27, 31]) },
+		sign_material: None,
+}),
+	("betternether:nether_brick_tile_slab_double", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 27, 31]) },
+		sign_material: None,
+}),
+	("betternether:nether_brick_tile_small", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 27, 31]) },
+		sign_material: None,
+}),
+	("betternether:nether_brick_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 27, 31]) },
+		sign_material: None,
+}),
+	("betternether:nether_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 29, 33]) },
+		sign_material: None,
+}),
+	("betternether:nether_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 99, 63]) },
+		sign_material: None,
+}),
+	("betternether:nether_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 13, 12]) },
+		sign_material: None,
+}),
+	("betternether:nether_lapis_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 48, 72]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 223, 210]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 206, 197]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 77, 48]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([237, 233, 221]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([237, 233, 222]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([238, 233, 217]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 229, 217]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 215, 202]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([237, 233, 221]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mushroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 237, 223]) },
+		sign_material: None,
+}),
+	("betternether:nether_mycelium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 99, 105]) },
+		sign_material: None,
+}),
+	("betternether:nether_redstone_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 39, 33]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 38, 80]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 71, 44]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 55, 97]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 48, 100]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 45, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 89, 125]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_roof", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 46, 91]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_roof_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 46, 91]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_roof_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 46, 91]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 89, 125]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 89, 125]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 101, 136]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 100]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_reed_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 39, 83]) },
+		sign_material: None,
+}),
+	("betternether:nether_ruby_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 28, 49]) },
+		sign_material: None,
+}),
+	("betternether:nether_ruby_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 41, 43]) },
+		sign_material: None,
+}),
+	("betternether:nether_ruby_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 28, 49]) },
+		sign_material: None,
+}),
+	("betternether:nether_ruby_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 28, 49]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 69, 69]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 48, 33]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 68, 39]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 54, 36]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 58, 39]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([8, 98, 66]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 51, 38]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 90, 76]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 58, 40]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 57, 39]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 54, 36]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:nether_sakura_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 35]) },
+		sign_material: None,
+}),
+	("betternether:netherite_fire_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 42, 43]) },
+		sign_material: None,
+}),
+	("betternether:netherite_fire_bowl_soul", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 53, 49]) },
+		sign_material: None,
+}),
+	("betternether:netherrack_furnace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 41, 42]) },
+		sign_material: None,
+}),
+	("betternether:netherrack_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 39, 41]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 12, 32]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 12, 32]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 12, 32]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 50, 154]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 50, 154]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_rod_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([16, 11, 26]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_tile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 11, 31]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 12, 34]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_tile_small", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 12, 34]) },
+		sign_material: None,
+}),
+	("betternether:obsidian_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 12, 34]) },
+		sign_material: None,
+}),
+	("betternether:orange_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 58, 214]) },
+		sign_material: None,
+}),
+	("betternether:pig_statue_respawner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 151, 39]) },
+		sign_material: None,
+}),
+	("betternether:potted_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 77, 93]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 194, 194]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 22, 29]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 51, 152]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 66, 35]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([23, 133, 148]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 175, 93]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 115, 41]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 125, 86]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 130, 43]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 155, 84]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 130, 56]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 143, 45]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 160, 99]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 157, 77]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 167, 41]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 126, 90]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 146, 31]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pane_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 156, 38]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 147, 86]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 119, 89]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 120, 44]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 178, 102]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_framed_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 169, 39]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 64, 68]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 102, 40]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 148, 188]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 140, 128]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 27]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 54, 162]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 108, 0]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 194, 194]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 22, 29]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 51, 152]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 66, 35]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([23, 133, 148]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 64, 68]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 102, 40]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 148, 188]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 140, 128]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 27]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 54, 162]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 108, 0]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 113, 152]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 35, 161]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 36, 36]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 197, 197]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pane_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 173, 23]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 113, 152]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 35, 161]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 36, 36]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 197, 197]) },
+		sign_material: None,
+}),
+	("betternether:quartz_glass_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 173, 23]) },
+		sign_material: None,
+}),
+	("betternether:red_large_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 208, 198]) },
+		sign_material: None,
+}),
+	("betternether:red_mold", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 70, 66]) },
+		sign_material: None,
+}),
+	("betternether:roof_tile_cincinnasite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 146, 24]) },
+		sign_material: None,
+}),
+	("betternether:roof_tile_cincinnasite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 146, 24]) },
+		sign_material: None,
+}),
+	("betternether:roof_tile_cincinnasite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 146, 24]) },
+		sign_material: None,
+}),
+	("betternether:roof_tile_nether_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 25, 29]) },
+		sign_material: None,
+}),
+	("betternether:roof_tile_nether_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 25, 29]) },
+		sign_material: None,
+}),
+	("betternether:roof_tile_nether_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 25, 29]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 125, 135]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 39, 79]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_cone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 24, 61]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 67, 41]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 39, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 40, 80]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 93, 161]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 56, 91]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 99, 164]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 33, 74]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 38, 81]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 39, 71]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:rubeus_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 77]) },
+		sign_material: None,
+}),
+	("betternether:sepia_bone_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 154, 64]) },
+		sign_material: None,
+}),
+	("betternether:sepia_mushroom_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 125, 44]) },
+		sign_material: None,
+}),
+	("betternether:smoker", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 17, 14]) },
+		sign_material: None,
+}),
+	("betternether:soul_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 111, 164]) },
+		sign_material: None,
+}),
+	("betternether:soul_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 104, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_lily_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 90, 51]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_chiseled", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_cut", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_cut_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_cut_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_smooth", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_smooth_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_smooth_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 60, 49]) },
+		sign_material: None,
+}),
+	("betternether:soul_vein", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 33, 54]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 113, 89]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 134, 96]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 157, 116]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 72, 42]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 125, 91]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 128, 93]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 168, 124]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_middle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 157, 116]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_roof", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 114, 83]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_roof_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 114, 83]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_roof_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 114, 83]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_seed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 86, 130]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_seed_bottom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 86, 130]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 157, 116]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 131, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_trunk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 157, 116]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:stalagnate_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 132, 95]) },
+		sign_material: None,
+}),
+	("betternether:striped_wood_mushroom_fir", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 91, 176]) },
+		sign_material: None,
+}),
+	("betternether:swamp_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 26, 55]) },
+		sign_material: None,
+}),
+	("betternether:swampland_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 30, 57]) },
+		sign_material: None,
+}),
+	("betternether:taburet_cincinnasite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 151, 32]) },
+		sign_material: None,
+}),
+	("betternether:veined_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 31, 46]) },
+		sign_material: None,
+}),
+	("betternether:wall_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 13, 12]) },
+		sign_material: None,
+}),
+	("betternether:warped_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 106, 101]) },
+		sign_material: None,
+}),
+	("betternether:warped_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 71, 42]) },
+		sign_material: None,
+}),
+	("betternether:warped_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 113, 108]) },
+		sign_material: None,
+}),
+	("betternether:wart_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 7, 7]) },
+		sign_material: None,
+}),
+	("betternether:wart_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 66, 38]) },
+		sign_material: None,
+}),
+	("betternether:wart_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 6, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 8, 8]) },
+		sign_material: None,
+}),
+	("betternether:wart_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 20, 16]) },
+		sign_material: None,
+}),
+	("betternether:wart_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_roof", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 6, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_roof_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 6, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_roof_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 6, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_roots", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 20, 16]) },
+		sign_material: None,
+}),
+	("betternether:wart_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 15, 12]) },
+		sign_material: None,
+}),
+	("betternether:wart_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 23, 18]) },
+		sign_material: None,
+}),
+	("betternether:wart_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:wart_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 5, 5]) },
+		sign_material: None,
+}),
+	("betternether:weeping_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 19, 118]) },
+		sign_material: None,
+}),
+	("betternether:whispering_gourd", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 69, 174]) },
+		sign_material: None,
+}),
+	("betternether:whispering_gourd_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 69, 174]) },
+		sign_material: None,
+}),
+	("betternether:whispering_gourd_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 51, 136]) },
+		sign_material: None,
+}),
+	("betternether:willow_bar_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 76, 59]) },
+		sign_material: None,
+}),
+	("betternether:willow_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 56, 50]) },
+		sign_material: None,
+}),
+	("betternether:willow_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 178, 194]) },
+		sign_material: None,
+}),
+	("betternether:willow_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_crafting_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 68, 40]) },
+		sign_material: None,
+}),
+	("betternether:willow_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 51, 47]) },
+		sign_material: None,
+}),
+	("betternether:willow_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 53, 48]) },
+		sign_material: None,
+}),
+	("betternether:willow_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 28, 49]) },
+		sign_material: None,
+}),
+	("betternether:willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 56, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_roof", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 46, 42]) },
+		sign_material: None,
+}),
+	("betternether:willow_roof_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 46, 42]) },
+		sign_material: None,
+}),
+	("betternether:willow_roof_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 46, 42]) },
+		sign_material: None,
+}),
+	("betternether:willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 44, 53]) },
+		sign_material: None,
+}),
+	("betternether:willow_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_stripped_bark", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 76, 70]) },
+		sign_material: None,
+}),
+	("betternether:willow_stripped_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 54, 48]) },
+		sign_material: None,
+}),
+	("betternether:willow_taburet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 178, 194]) },
+		sign_material: None,
+}),
+	("betternether:willow_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_trunk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 60, 45]) },
+		sign_material: None,
+}),
+	("betternether:willow_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("betternether:willow_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 51, 46]) },
+		sign_material: None,
+}),
+	("biomesoplenty:algal_end_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 135, 73]) },
+		sign_material: None,
+}),
+	("biomesoplenty:anomaly", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 126, 128]) },
+		sign_material: None,
+}),
+	("biomesoplenty:barley", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 152, 148]) },
+		sign_material: None,
+}),
+	("biomesoplenty:barnacles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 138, 137]) },
+		sign_material: None,
+}),
+	("biomesoplenty:black_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 37, 39]) },
+		sign_material: None,
+}),
+	("biomesoplenty:black_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:black_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:black_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:black_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 40]) },
+		sign_material: None,
+}),
+	("biomesoplenty:blackstone_bulb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 10, 157]) },
+		sign_material: None,
+}),
+	("biomesoplenty:blackstone_spines", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 52, 63]) },
+		sign_material: None,
+}),
+	("biomesoplenty:blood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 51, 50]) },
+		sign_material: None,
+}),
+	("biomesoplenty:blue_hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 125, 115]) },
+		sign_material: None,
+}),
+	("biomesoplenty:bramble", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 44, 38]) },
+		sign_material: None,
+}),
+	("biomesoplenty:bramble_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 130, 131]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 116, 38]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 108, 36]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 108, 36]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 108, 36]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 108, 36]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_bud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 136, 45]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 142, 51]) },
+		sign_material: None,
+}),
+	("biomesoplenty:brimstone_fumarole", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 20, 4]) },
+		sign_material: None,
+}),
+	("biomesoplenty:burning_blossom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 122, 31]) },
+		sign_material: None,
+}),
+	("biomesoplenty:bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 144, 145]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cattail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 86, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:chiseled_black_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 37, 40]) },
+		sign_material: None,
+}),
+	("biomesoplenty:chiseled_brimstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 128, 46]) },
+		sign_material: None,
+}),
+	("biomesoplenty:chiseled_orange_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 150, 92]) },
+		sign_material: None,
+}),
+	("biomesoplenty:chiseled_white_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([235, 232, 219]) },
+		sign_material: None,
+}),
+	("biomesoplenty:clover", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cut_black_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 38, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cut_black_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cut_orange_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 153, 95]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cut_orange_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cut_white_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 233, 220]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cut_white_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cypress_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 82, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:cypress_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 81, 39]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 68, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 91, 85]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 80, 65]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 129, 120]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 79, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 68, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 69, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 80, 75]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 129, 120]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dead_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 68, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:desert_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 97, 66]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dried_salt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 109, 89]) },
+		sign_material: None,
+}),
+	("biomesoplenty:dune_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 138, 87]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 78, 121]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 88, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 179, 143]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 163, 150]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 177, 153]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 67, 105]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 88, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 81, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:empyreal_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 163, 150]) },
+		sign_material: None,
+}),
+	("biomesoplenty:endbloom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 205, 150]) },
+		sign_material: None,
+}),
+	("biomesoplenty:enderphyte", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 132, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:eyebulb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 55, 45]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 116, 95]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 153, 127]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 84, 58]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 93, 73]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 71, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 104, 86]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 153, 127]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 141, 117]) },
+		sign_material: None,
+}),
+	("biomesoplenty:fir_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 93, 73]) },
+		sign_material: None,
+}),
+	("biomesoplenty:flesh", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 47, 37]) },
+		sign_material: None,
+}),
+	("biomesoplenty:flesh_tendons", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 38, 35]) },
+		sign_material: None,
+}),
+	("biomesoplenty:flesh_tendons_strand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 43, 34]) },
+		sign_material: None,
+}),
+	("biomesoplenty:flowering_oak_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 125, 65]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 187, 158]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowing_moss_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 88, 122]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowing_moss_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 88, 122]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 134, 195]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 120, 215]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowworm_silk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 163, 212]) },
+		sign_material: None,
+}),
+	("biomesoplenty:glowworm_silk_strand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 162, 212]) },
+		sign_material: None,
+}),
+	("biomesoplenty:goldenrod", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 146, 50]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 145, 123]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hanging_cobweb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([237, 235, 230]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hanging_cobweb_strand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([240, 238, 233]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 33, 34]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 44, 45]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 54, 57]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 113, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 64, 65]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 30, 30]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 44, 45]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 41, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:hellbark_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 113, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:high_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 165, 148]) },
+		sign_material: None,
+}),
+	("biomesoplenty:high_grass_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 142, 144]) },
+		sign_material: None,
+}),
+	("biomesoplenty:huge_clover_petal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 158, 158]) },
+		sign_material: None,
+}),
+	("biomesoplenty:huge_lily_pad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("biomesoplenty:icy_iris", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 134, 142]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 192, 198]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 218, 224]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 131, 190]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 105, 96]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 109, 159]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 175, 182]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 218, 224]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 204, 211]) },
+		sign_material: None,
+}),
+	("biomesoplenty:jacaranda_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 105, 96]) },
+		sign_material: None,
+}),
+	("biomesoplenty:large_rose_quartz_bud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 90, 112]) },
+		sign_material: None,
+}),
+	("biomesoplenty:lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 106, 142]) },
+		sign_material: None,
+}),
+	("biomesoplenty:liquid_null", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 0, 124]) },
+		sign_material: None,
+}),
+	("biomesoplenty:lumaloop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 130, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:lumaloop_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 126, 51]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 103, 162]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 108, 184]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 123, 172]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 127, 139]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 133, 168]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 89, 144]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 108, 184]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 105, 173]) },
+		sign_material: None,
+}),
+	("biomesoplenty:magic_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 127, 139]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 127, 128]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 116, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 136, 136]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 75, 69]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 89, 38]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 105, 110]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 116, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 125]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mahogany_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 75, 69]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 96, 70]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 118, 85]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 56, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 88, 64]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 118, 85]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 111, 82]) },
+		sign_material: None,
+}),
+	("biomesoplenty:maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 56, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:medium_rose_quartz_bud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 85, 107]) },
+		sign_material: None,
+}),
+	("biomesoplenty:mossy_black_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 128, 128]) },
+		sign_material: None,
+}),
+	("biomesoplenty:null_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 0, 124]) },
+		sign_material: None,
+}),
+	("biomesoplenty:null_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 0, 0]) },
+		sign_material: None,
+}),
+	("biomesoplenty:null_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 0, 124]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_cosmos", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 151, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 57, 25]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 58, 23]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 154, 97]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:orange_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 150, 91]) },
+		sign_material: None,
+}),
+	("biomesoplenty:origin_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 177, 74]) },
+		sign_material: None,
+}),
+	("biomesoplenty:origin_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 189, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:origin_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 121, 26]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 106, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 136, 58]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 146]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 85, 50]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 110, 51]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 93, 40]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 136, 58]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 123, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:palm_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 85, 50]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 95, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 121, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 77, 60]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 72, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 87, 44]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 121, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 110, 56]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 77, 60]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pink_daffodil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 133, 156]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pink_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 137, 77]) },
+		sign_material: None,
+}),
+	("biomesoplenty:porous_flesh", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 39, 31]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_burning_blossom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 122, 31]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_cypress_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 81, 39]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_dead_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 69, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_empyreal_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 177, 153]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_endbloom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 205, 148]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_fir_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 71, 53]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_flowering_oak_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 125, 65]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_glowflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 187, 158]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_glowshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 141, 198]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_hellbark_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 64, 65]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_jacaranda_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 109, 159]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 107, 144]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_magic_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 133, 168]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_mahogany_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 89, 38]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_orange_cosmos", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 151, 41]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_orange_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 58, 23]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_origin_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 121, 26]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_palm_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 110, 51]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 72, 47]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_pink_daffodil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 133, 156]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_pink_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 137, 77]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_rainbow_birch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 158, 102]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_red_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 50, 40]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_redwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 76, 19]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_rose", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 66, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_snowblossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 138, 137]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_tiny_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 112, 44]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_toadstool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 119, 81]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_umbran_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 44, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_violet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 88, 115]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_white_lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 164, 162]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 102, 69]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_wilted_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 130, 88]) },
+		sign_material: None,
+}),
+	("biomesoplenty:potted_yellow_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 84, 20]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pus_bubble", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 88, 75]) },
+		sign_material: None,
+}),
+	("biomesoplenty:rainbow_birch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 158, 102]) },
+		sign_material: None,
+}),
+	("biomesoplenty:red_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 44, 43]) },
+		sign_material: None,
+}),
+	("biomesoplenty:red_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 50, 40]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 32, 30]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 53, 46]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 95, 43]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 54, 29]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 76, 19]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 29, 27]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 53, 46]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 48, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:redwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 54, 29]) },
+		sign_material: None,
+}),
+	("biomesoplenty:reed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 73, 49]) },
+		sign_material: None,
+}),
+	("biomesoplenty:rose", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 66, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:rose_quartz_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 84, 109]) },
+		sign_material: None,
+}),
+	("biomesoplenty:rose_quartz_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 87, 109]) },
+		sign_material: None,
+}),
+	("biomesoplenty:sea_oats", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 145, 98]) },
+		sign_material: None,
+}),
+	("biomesoplenty:small_rose_quartz_bud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 57, 91]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_black_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_black_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_black_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 40, 42]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_orange_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_orange_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_orange_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 155, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_white_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_white_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:smooth_white_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:snowblossom_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 200, 188]) },
+		sign_material: None,
+}),
+	("biomesoplenty:snowblossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 138, 137]) },
+		sign_material: None,
+}),
+	("biomesoplenty:spanish_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 182, 132]) },
+		sign_material: None,
+}),
+	("biomesoplenty:spanish_moss_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 184, 134]) },
+		sign_material: None,
+}),
+	("biomesoplenty:spider_egg", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 203, 198]) },
+		sign_material: None,
+}),
+	("biomesoplenty:sprout", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 148, 148]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stringy_cobweb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 243, 240]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_dead_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 129, 120]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_dead_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 129, 120]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_empyreal_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 88, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_empyreal_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 88, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_fir_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 153, 127]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_fir_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 153, 127]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_hellbark_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 44, 45]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_hellbark_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 44, 45]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_jacaranda_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 218, 224]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_jacaranda_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 218, 224]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_magic_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 108, 184]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_magic_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 108, 184]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_mahogany_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 116, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_mahogany_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 116, 135]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 118, 85]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 118, 85]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_palm_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 136, 58]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_palm_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 136, 58]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_pine_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 121, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_pine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 121, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_redwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 53, 46]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_redwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 53, 46]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_umbran_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 70, 109]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_umbran_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 70, 109]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 160, 119]) },
+		sign_material: None,
+}),
+	("biomesoplenty:stripped_willow_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 160, 119]) },
+		sign_material: None,
+}),
+	("biomesoplenty:tall_lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 108, 69]) },
+		sign_material: None,
+}),
+	("biomesoplenty:tall_white_lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 116, 79]) },
+		sign_material: None,
+}),
+	("biomesoplenty:thermal_calcite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 183, 67]) },
+		sign_material: None,
+}),
+	("biomesoplenty:thermal_calcite_vent", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 173, 64]) },
+		sign_material: None,
+}),
+	("biomesoplenty:tiny_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 112, 44]) },
+		sign_material: None,
+}),
+	("biomesoplenty:toadstool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 119, 81]) },
+		sign_material: None,
+}),
+	("biomesoplenty:toadstool_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 104, 43]) },
+		sign_material: None,
+}),
+	("biomesoplenty:tundra_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 73, 36]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 57, 90]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 70, 109]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 35, 54]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 49, 64]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 44, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 50, 80]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 70, 109]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 64, 100]) },
+		sign_material: None,
+}),
+	("biomesoplenty:umbran_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 49, 64]) },
+		sign_material: None,
+}),
+	("biomesoplenty:violet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 87, 115]) },
+		sign_material: None,
+}),
+	("biomesoplenty:waterlily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([248, 136, 118]) },
+		sign_material: None,
+}),
+	("biomesoplenty:webbing", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 190, 191]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 162, 160]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_petals", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 216, 206]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([237, 234, 222]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 240, 228]) },
+		sign_material: None,
+}),
+	("biomesoplenty:white_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 230, 217]) },
+		sign_material: None,
+}),
+	("biomesoplenty:wildflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 106, 218]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 122, 86]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 160, 119]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 130, 130]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 100, 72]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 102, 69]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 116, 87]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 127, 127]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 160, 119]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 111]) },
+		sign_material: None,
+}),
+	("biomesoplenty:willow_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 100, 72]) },
+		sign_material: None,
+}),
+	("biomesoplenty:wilted_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 130, 88]) },
+		sign_material: None,
+}),
+	("biomesoplenty:wispjelly", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 183, 180]) },
+		sign_material: None,
+}),
+	("biomesoplenty:yellow_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 95, 0]) },
+		sign_material: None,
+}),
+	("biomesoplenty:yellow_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 84, 20]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:argillite_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 73, 36]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_slab_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_stairs_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_brick_wall_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_column", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 37, 40]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_column_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 37, 40]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_column_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 37, 40]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_column_slab_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 37, 40]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_slab_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_stairs_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillite_wall_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:black_argillitepressureplate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 42, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:bundle_of_bones", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 206, 198]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:c_black_argillite_brick_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 38, 41]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:carved_black_argillite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 41, 44]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:carved_black_argillite_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 41, 44]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:chipped_black_argillite_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 38, 41]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:closed_hound_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 117, 125]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:cobweb_cover", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 237, 237]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:creepy_nutcracker", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 79, 66]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:cultivated_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 114, 23]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:cursed_scarlet_ornate_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 11, 30]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:dark_grid", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 56, 65]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:dark_ice", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 59, 67]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:dark_metal_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 79, 89]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:dark_metal_deposit", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 52, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:dark_stained_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 20, 27]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:dark_stained_glass_panel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 20, 27]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:evil_carved_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 114, 23]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:fel_soil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 105, 26]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:fel_soil_destructible", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 105, 26]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:fired_black_argillite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 43, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:fired_black_argillite_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 43, 46]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:flaming_evil_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 114, 23]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:fragile_scorched_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 54, 54]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:gnawed_bones", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 183, 174]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:green_stained_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 63, 14]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:green_stained_glass_panel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 63, 14]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:hound_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 117, 125]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:infernal_evil_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 114, 23]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:infernal_evil_pumpkin_s", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 114, 23]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:lifestealer_skull", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 14, 17]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:marigolds", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 78, 29]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:mesh_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 140, 137]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:mossy_black_argillite_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 48, 44]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:mossy_black_argillite_brick_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 48, 44]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:nightmare_stalker_skull", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 73, 72]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:orange_stained_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 39, 15]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:orange_stained_glass_panel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 39, 15]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:pile_of_skulls", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 162, 153]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:puddleof_stimulation", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 140, 55]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:puddleofintoxication", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 24, 134]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:purple_stained_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 11, 70]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:purple_stained_glass_panel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 11, 70]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:river_mint", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 119, 58]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:rotten_infernal_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 122, 24]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:rotten_soil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 79, 58]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scarlet_stained_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 11, 30]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scarlet_stained_glass_panel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 11, 30]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 42, 42]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 44, 44]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_pressure_plates", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 57, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_planks_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 49, 49]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:scorched_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 37, 37]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:smoldering_scorched_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 42, 42]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:smoldering_scorched_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 30, 29]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:spiny_shell_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 154, 164]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:spooky_snowman_head", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([232, 239, 239]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:stained_black_argillite_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 35, 39]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:stained_black_argillite_brick_n", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 35, 39]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:stripped_scorched_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 43, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:stripped_scorched_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 50, 50]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_2003wise", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 47, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_2_dling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 44, 58]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_carrion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 175, 169]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_dark_titan_066", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 36, 42]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_derivas", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 44]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_euthymia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 39, 43]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_feral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 50, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_fubuki_banzai", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 58, 62]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_memesus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 38, 40]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_mike_rory", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 47, 57]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_orion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 38, 40]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_petasi", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 189, 164]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_somfunambulist", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 100, 103]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:tombstone_tem_187", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 184, 161]) },
+		sign_material: None,
+}),
+	("born_in_chaos_v1:webbed_cobblestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 154, 154]) },
+		sign_material: None,
+}),
+	("bountiful:bountyboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 83, 50]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ah_puch_idol", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 124, 97]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ancient_gold", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 179, 110]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ancient_gold_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 163, 101]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ancient_gold_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 179, 110]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ancient_gold_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 179, 110]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ancient_gold_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 179, 110]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:bone_torch_ground", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 189, 117]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:bone_torch_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 189, 117]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:chili_pepper_seeds", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 133, 40]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:chiseled_jade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 124, 97]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:chiseled_red_limestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 78, 75]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:deepslate_jade_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 97, 90]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:golden_torch_ground", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 181, 135]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:golden_torch_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 181, 135]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:hematite_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 52, 52]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 158, 113]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 130, 121]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 124, 97]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 124, 97]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 125, 98]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 125, 98]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 125, 98]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:jade_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 124, 97]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:kukulkan_idol", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 179, 110]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:mossy_limestone_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 87, 71]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:mossy_red_limestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 81, 67]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:mossy_ritual_rock_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 95, 90]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:mossy_ritual_rocks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 95, 87]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:mystic_vine_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 119, 53]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:overgrown_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 119, 53]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_jade_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 124, 97]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_red_limestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 78, 75]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_red_limestone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 78, 75]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_red_limestone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 78, 75]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_red_limestone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 78, 75]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_ritual_rock", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 96, 102]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_ritual_rock_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 96, 102]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_ritual_rock_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 96, 102]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:polished_ritual_rock_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 96, 102]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 74, 72]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 77, 74]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 74, 72]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 74, 72]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 77, 74]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 77, 74]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 77, 74]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:red_limestone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 74, 72]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:reflector", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 74, 71]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ritual_rock_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 87, 92]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ritual_rock_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 93, 99]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ritual_rock_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 93, 99]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ritual_rock_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 94, 100]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ritual_rock_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 93, 99]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:ritual_rocks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 93, 99]) },
+		sign_material: None,
+}),
+	("call_of_yucutan:solar_projector", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 136, 98]) },
+		sign_material: None,
+}),
+	("cataclysm:ancient_metal_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 114, 70]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 211, 210]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 209, 208]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 209, 208]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 209, 208]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 209, 208]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 211, 210]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 212, 211]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_pillar_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 212, 211]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 211, 210]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 211, 210]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 203, 202]) },
+		sign_material: None,
+}),
+	("cataclysm:azure_seastone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 211, 210]) },
+		sign_material: None,
+}),
+	("cataclysm:black_steel_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 49, 59]) },
+		sign_material: None,
+}),
+	("cataclysm:black_steel_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 49, 59]) },
+		sign_material: None,
+}),
+	("cataclysm:black_steel_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 49, 59]) },
+		sign_material: None,
+}),
+	("cataclysm:blackstone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 29, 33]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_azure_seastone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 202, 201]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_azure_seastone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 207, 206]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_azure_seastone_pillar_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 207, 206]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_end_stone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 207, 148]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_obsidian_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 19, 43]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_purpur_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 121, 165]) },
+		sign_material: None,
+}),
+	("cataclysm:chiseled_stone_brick_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 119, 120]) },
+		sign_material: None,
+}),
+	("cataclysm:chorus_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 65, 100]) },
+		sign_material: None,
+}),
+	("cataclysm:chorus_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 65, 100]) },
+		sign_material: None,
+}),
+	("cataclysm:chorus_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 65, 100]) },
+		sign_material: None,
+}),
+	("cataclysm:chorus_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 65, 100]) },
+		sign_material: None,
+}),
+	("cataclysm:chorus_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 83, 124]) },
+		sign_material: None,
+}),
+	("cataclysm:cursed_tombstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 49, 59]) },
+		sign_material: None,
+}),
+	("cataclysm:cursium_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 138, 117]) },
+		sign_material: None,
+}),
+	("cataclysm:door_of_seal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 75, 77]) },
+		sign_material: None,
+}),
+	("cataclysm:door_of_seal_part", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 75, 77]) },
+		sign_material: None,
+}),
+	("cataclysm:dungeon_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 75, 77]) },
+		sign_material: None,
+}),
+	("cataclysm:end_stone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 195, 139]) },
+		sign_material: None,
+}),
+	("cataclysm:end_stone_teleport_trap_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 214, 155]) },
+		sign_material: None,
+}),
+	("cataclysm:enderite_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 27, 56]) },
+		sign_material: None,
+}),
+	("cataclysm:frosted_stone_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 141, 142]) },
+		sign_material: None,
+}),
+	("cataclysm:frosted_stone_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 141, 142]) },
+		sign_material: None,
+}),
+	("cataclysm:frosted_stone_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 141, 141]) },
+		sign_material: None,
+}),
+	("cataclysm:frosted_stone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 141, 141]) },
+		sign_material: None,
+}),
+	("cataclysm:ignitium_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 90, 27]) },
+		sign_material: None,
+}),
+	("cataclysm:melting_netherrack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 47, 41]) },
+		sign_material: None,
+}),
+	("cataclysm:obsidian_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 15, 36]) },
+		sign_material: None,
+}),
+	("cataclysm:obsidian_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 15, 36]) },
+		sign_material: None,
+}),
+	("cataclysm:obsidian_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 15, 36]) },
+		sign_material: None,
+}),
+	("cataclysm:obsidian_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 15, 36]) },
+		sign_material: None,
+}),
+	("cataclysm:obsidian_explosion_trap_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 17, 41]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_azure_seastone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 207, 205]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_azure_seastone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 207, 205]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_azure_seastone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 207, 205]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_azure_seastone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 207, 205]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_end_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 212, 154]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_end_stone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 212, 154]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_end_stone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 212, 154]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([23, 16, 38]) },
+		sign_material: None,
+}),
+	("cataclysm:polished_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 206, 159]) },
+		sign_material: None,
+}),
+	("cataclysm:purpur_void_rune_trap_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 122, 166]) },
+		sign_material: None,
+}),
+	("cataclysm:sandstone_falling_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 201, 152]) },
+		sign_material: None,
+}),
+	("cataclysm:sandstone_ignite_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 192, 143]) },
+		sign_material: None,
+}),
+	("cataclysm:sandstone_poison_dart_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 206, 159]) },
+		sign_material: None,
+}),
+	("cataclysm:stone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 112, 113]) },
+		sign_material: None,
+}),
+	("cataclysm:stone_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 117, 118]) },
+		sign_material: None,
+}),
+	("cataclysm:stone_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 117, 118]) },
+		sign_material: None,
+}),
+	("cataclysm:stone_tile_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 117, 118]) },
+		sign_material: None,
+}),
+	("cataclysm:stone_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 117, 118]) },
+		sign_material: None,
+}),
+	("cataclysm:void_crystal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 32, 226]) },
+		sign_material: None,
+}),
+	("cataclysm:void_infused_end_stone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 151, 181]) },
+		sign_material: None,
+}),
+	("cataclysm:void_lantern_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 51, 221]) },
+		sign_material: None,
+}),
+	("cataclysm:void_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 28, 180]) },
+		sign_material: None,
+}),
+	("cataclysm:witherite_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 71, 70]) },
+		sign_material: None,
+}),
+	("crockpot:asparagus_soup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 69, 43]) },
+		sign_material: None,
+}),
+	("crockpot:asparaguses", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 124, 69]) },
+		sign_material: None,
+}),
+	("crockpot:avaj", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 160, 172]) },
+		sign_material: None,
+}),
+	("crockpot:bacon_eggs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 139, 125]) },
+		sign_material: None,
+}),
+	("crockpot:birdcage", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 176, 61]) },
+		sign_material: None,
+}),
+	("crockpot:bone_soup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 124, 94]) },
+		sign_material: None,
+}),
+	("crockpot:bone_stew", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 146, 154]) },
+		sign_material: None,
+}),
+	("crockpot:breakfast_skillet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 104, 95]) },
+		sign_material: None,
+}),
+	("crockpot:bunny_stew", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 163, 155]) },
+		sign_material: None,
+}),
+	("crockpot:california_roll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 136, 101]) },
+		sign_material: None,
+}),
+	("crockpot:candy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 187, 165]) },
+		sign_material: None,
+}),
+	("crockpot:ceviche", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 152, 155]) },
+		sign_material: None,
+}),
+	("crockpot:corns", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([9, 100, 0]) },
+		sign_material: None,
+}),
+	("crockpot:crock_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 96, 89]) },
+		sign_material: None,
+}),
+	("crockpot:eggplants", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 143, 38]) },
+		sign_material: None,
+}),
+	("crockpot:fish_sticks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 152, 95]) },
+		sign_material: None,
+}),
+	("crockpot:fish_tacos", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 160, 120]) },
+		sign_material: None,
+}),
+	("crockpot:flower_salad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 128, 124]) },
+		sign_material: None,
+}),
+	("crockpot:froggle_bunwich", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 127, 82]) },
+		sign_material: None,
+}),
+	("crockpot:fruit_medley", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 139, 135]) },
+		sign_material: None,
+}),
+	("crockpot:garlics", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 116, 10]) },
+		sign_material: None,
+}),
+	("crockpot:gazpacho", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 174, 119]) },
+		sign_material: None,
+}),
+	("crockpot:glow_berry_mousse", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 187, 128]) },
+		sign_material: None,
+}),
+	("crockpot:honey_ham", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 143, 105]) },
+		sign_material: None,
+}),
+	("crockpot:honey_nuggets", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 119, 35]) },
+		sign_material: None,
+}),
+	("crockpot:hot_chili", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 135, 62]) },
+		sign_material: None,
+}),
+	("crockpot:hot_cocoa", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		sign_material: None,
+}),
+	("crockpot:ice_cream", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 132, 182]) },
+		sign_material: None,
+}),
+	("crockpot:iced_tea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 147, 121]) },
+		sign_material: None,
+}),
+	("crockpot:jammy_preserves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 107, 110]) },
+		sign_material: None,
+}),
+	("crockpot:kabobs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 110, 85]) },
+		sign_material: None,
+}),
+	("crockpot:mashed_potatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 207, 170]) },
+		sign_material: None,
+}),
+	("crockpot:meat_balls", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 88, 77]) },
+		sign_material: None,
+}),
+	("crockpot:monster_lasagna", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 127, 94]) },
+		sign_material: None,
+}),
+	("crockpot:monster_tartare", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 154, 163]) },
+		sign_material: None,
+}),
+	("crockpot:moqueca", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 71]) },
+		sign_material: None,
+}),
+	("crockpot:mushy_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 100, 93]) },
+		sign_material: None,
+}),
+	("crockpot:onions", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 128, 19]) },
+		sign_material: None,
+}),
+	("crockpot:pepper_popper", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 117, 99]) },
+		sign_material: None,
+}),
+	("crockpot:peppers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 110, 13]) },
+		sign_material: None,
+}),
+	("crockpot:perogies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 153, 138]) },
+		sign_material: None,
+}),
+	("crockpot:plain_omelette", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 158, 111]) },
+		sign_material: None,
+}),
+	("crockpot:portable_crock_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 45, 44]) },
+		sign_material: None,
+}),
+	("crockpot:potato_souffle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 111, 94]) },
+		sign_material: None,
+}),
+	("crockpot:potato_tornado", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 131, 80]) },
+		sign_material: None,
+}),
+	("crockpot:pow_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 155, 65]) },
+		sign_material: None,
+}),
+	("crockpot:pumpkin_cookie", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 112, 96]) },
+		sign_material: None,
+}),
+	("crockpot:ratatouille", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 146, 135]) },
+		sign_material: None,
+}),
+	("crockpot:salmon_sushi", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 133, 126]) },
+		sign_material: None,
+}),
+	("crockpot:salsa", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 99, 93]) },
+		sign_material: None,
+}),
+	("crockpot:scotch_egg", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 136, 119]) },
+		sign_material: None,
+}),
+	("crockpot:seafood_gumbo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 126, 119]) },
+		sign_material: None,
+}),
+	("crockpot:stuffed_eggplant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 104, 104]) },
+		sign_material: None,
+}),
+	("crockpot:surf_n_turf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 129, 117]) },
+		sign_material: None,
+}),
+	("crockpot:taffy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 183, 199]) },
+		sign_material: None,
+}),
+	("crockpot:tea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 192, 164]) },
+		sign_material: None,
+}),
+	("crockpot:tomatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 129, 46]) },
+		sign_material: None,
+}),
+	("crockpot:tropical_bouillabaisse", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 205, 185]) },
+		sign_material: None,
+}),
+	("crockpot:turkey_dinner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 124, 77]) },
+		sign_material: None,
+}),
+	("crockpot:unknown_crops", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 167, 74]) },
+		sign_material: None,
+}),
+	("crockpot:veg_stinger", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 118, 125]) },
+		sign_material: None,
+}),
+	("crockpot:volt_goat_jelly", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 101, 154]) },
+		sign_material: None,
+}),
+	("crockpot:watermelon_icle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 142, 146]) },
+		sign_material: None,
+}),
+	("crockpot:wet_goop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 135, 113]) },
+		sign_material: None,
+}),
+	("decorative_blocks:acacia_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 91, 55]) },
+		sign_material: None,
+}),
+	("decorative_blocks:acacia_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 89, 49]) },
+		sign_material: None,
+}),
+	("decorative_blocks:acacia_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 91, 54]) },
+		sign_material: None,
+}),
+	("decorative_blocks:acacia_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 91, 50]) },
+		sign_material: None,
+}),
+	("decorative_blocks:bamboo_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 176, 80]) },
+		sign_material: None,
+}),
+	("decorative_blocks:bamboo_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 180, 85]) },
+		sign_material: None,
+}),
+	("decorative_blocks:bamboo_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 179, 83]) },
+		sign_material: None,
+}),
+	("decorative_blocks:bar_panel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 108, 110]) },
+		sign_material: None,
+}),
+	("decorative_blocks:birch_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 167, 115]) },
+		sign_material: None,
+}),
+	("decorative_blocks:birch_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 174, 120]) },
+		sign_material: None,
+}),
+	("decorative_blocks:birch_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 170, 117]) },
+		sign_material: None,
+}),
+	("decorative_blocks:birch_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 177, 122]) },
+		sign_material: None,
+}),
+	("decorative_blocks:bonfire", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 198, 88]) },
+		sign_material: None,
+}),
+	("decorative_blocks:brazier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 68, 81]) },
+		sign_material: None,
+}),
+	("decorative_blocks:chain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 88, 91]) },
+		sign_material: None,
+}),
+	("decorative_blocks:chandelier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 76, 48]) },
+		sign_material: None,
+}),
+	("decorative_blocks:cherry_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([238, 187, 180]) },
+		sign_material: None,
+}),
+	("decorative_blocks:cherry_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 178, 172]) },
+		sign_material: None,
+}),
+	("decorative_blocks:cherry_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([238, 189, 182]) },
+		sign_material: None,
+}),
+	("decorative_blocks:cherry_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 180, 174]) },
+		sign_material: None,
+}),
+	("decorative_blocks:crimson_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 55, 79]) },
+		sign_material: None,
+}),
+	("decorative_blocks:crimson_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 48, 69]) },
+		sign_material: None,
+}),
+	("decorative_blocks:crimson_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 54, 77]) },
+		sign_material: None,
+}),
+	("decorative_blocks:crimson_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 49, 72]) },
+		sign_material: None,
+}),
+	("decorative_blocks:dark_oak_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 38, 23]) },
+		sign_material: None,
+}),
+	("decorative_blocks:dark_oak_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 42, 20]) },
+		sign_material: None,
+}),
+	("decorative_blocks:dark_oak_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 40, 22]) },
+		sign_material: None,
+}),
+	("decorative_blocks:dark_oak_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 43, 20]) },
+		sign_material: None,
+}),
+	("decorative_blocks:jungle_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 114, 81]) },
+		sign_material: None,
+}),
+	("decorative_blocks:jungle_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 114, 79]) },
+		sign_material: None,
+}),
+	("decorative_blocks:jungle_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 116, 83]) },
+		sign_material: None,
+}),
+	("decorative_blocks:jungle_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 117, 82]) },
+		sign_material: None,
+}),
+	("decorative_blocks:lattice", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 78, 50]) },
+		sign_material: None,
+}),
+	("decorative_blocks:mangrove_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 55, 47]) },
+		sign_material: None,
+}),
+	("decorative_blocks:mangrove_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 52, 48]) },
+		sign_material: None,
+}),
+	("decorative_blocks:mangrove_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 55, 48]) },
+		sign_material: None,
+}),
+	("decorative_blocks:mangrove_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 55, 49]) },
+		sign_material: None,
+}),
+	("decorative_blocks:oak_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 134, 79]) },
+		sign_material: None,
+}),
+	("decorative_blocks:oak_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 130, 78]) },
+		sign_material: None,
+}),
+	("decorative_blocks:oak_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 136, 80]) },
+		sign_material: None,
+}),
+	("decorative_blocks:oak_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 133, 80]) },
+		sign_material: None,
+}),
+	("decorative_blocks:rocky_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 117, 104]) },
+		sign_material: None,
+}),
+	("decorative_blocks:soul_bonfire", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 228, 232]) },
+		sign_material: None,
+}),
+	("decorative_blocks:soul_brazier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 68, 81]) },
+		sign_material: None,
+}),
+	("decorative_blocks:soul_chandelier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 76, 48]) },
+		sign_material: None,
+}),
+	("decorative_blocks:spruce_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 78, 44]) },
+		sign_material: None,
+}),
+	("decorative_blocks:spruce_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 84, 48]) },
+		sign_material: None,
+}),
+	("decorative_blocks:spruce_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 81, 46]) },
+		sign_material: None,
+}),
+	("decorative_blocks:spruce_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 86, 49]) },
+		sign_material: None,
+}),
+	("decorative_blocks:stone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 126, 127]) },
+		sign_material: None,
+}),
+	("decorative_blocks:thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 167, 68]) },
+		sign_material: None,
+}),
+	("decorative_blocks:warped_beam", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 113, 106]) },
+		sign_material: None,
+}),
+	("decorative_blocks:warped_palisade", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 101, 94]) },
+		sign_material: None,
+}),
+	("decorative_blocks:warped_seat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 112, 106]) },
+		sign_material: None,
+}),
+	("decorative_blocks:warped_support", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 105, 99]) },
+		sign_material: None,
+}),
+	("disenchanting:disenchanter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 91, 64]) },
+		sign_material: None,
+}),
+	("easy_npc:easy_npc_spawner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 40, 54]) },
+		sign_material: None,
+}),
+	("endermanoverhaul:tiny_skull", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 60, 57]) },
+		sign_material: None,
+}),
+	("endrem:ancient_portal_frame", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 54, 116]) },
+		sign_material: None,
+}),
+	("environmental:bird_of_paradise", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 115, 26]) },
+		sign_material: None,
+}),
+	("environmental:blue_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 145, 115]) },
+		sign_material: None,
+}),
+	("environmental:blue_wisteria_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 189, 247]) },
+		sign_material: None,
+}),
+	("environmental:blue_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 51]) },
+		sign_material: None,
+}),
+	("environmental:blue_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 145, 137]) },
+		sign_material: None,
+}),
+	("environmental:bluebell", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 101, 88]) },
+		sign_material: None,
+}),
+	("environmental:buried_truffle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 77, 56]) },
+		sign_material: None,
+}),
+	("environmental:cactus_bobble", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 169, 125]) },
+		sign_material: None,
+}),
+	("environmental:cartwheel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 202, 131]) },
+		sign_material: None,
+}),
+	("environmental:cattail_fluff_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 131, 110]) },
+		sign_material: None,
+}),
+	("environmental:cattail_thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 78, 28]) },
+		sign_material: None,
+}),
+	("environmental:cattail_thatch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 78, 28]) },
+		sign_material: None,
+}),
+	("environmental:cattail_thatch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 78, 28]) },
+		sign_material: None,
+}),
+	("environmental:cheerful_plum_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 136, 167]) },
+		sign_material: None,
+}),
+	("environmental:cheerful_plum_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 136, 167]) },
+		sign_material: None,
+}),
+	("environmental:cheerful_plum_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 119, 135]) },
+		sign_material: None,
+}),
+	("environmental:cherry_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 80, 76]) },
+		sign_material: None,
+}),
+	("environmental:chiseled_mud_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 101, 78]) },
+		sign_material: None,
+}),
+	("environmental:chiseled_pine_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 138, 102]) },
+		sign_material: None,
+}),
+	("environmental:chiseled_plum_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:chiseled_willow_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 114, 72]) },
+		sign_material: None,
+}),
+	("environmental:chiseled_wisteria_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 187, 156]) },
+		sign_material: None,
+}),
+	("environmental:cup_lichen", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 167, 137]) },
+		sign_material: None,
+}),
+	("environmental:dianthus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 129, 53]) },
+		sign_material: None,
+}),
+	("environmental:dirt_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 106, 80]) },
+		sign_material: None,
+}),
+	("environmental:dirt_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_tile_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:dirt_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 97, 70]) },
+		sign_material: None,
+}),
+	("environmental:duck_egg_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 164, 131]) },
+		sign_material: None,
+}),
+	("environmental:duckweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 71, 34]) },
+		sign_material: None,
+}),
+	("environmental:duckweed_thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 64, 33]) },
+		sign_material: None,
+}),
+	("environmental:duckweed_thatch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 64, 33]) },
+		sign_material: None,
+}),
+	("environmental:duckweed_thatch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 64, 33]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 71, 43]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_cupric_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 100, 59]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_ender_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 90, 80]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 72, 43]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_plant_cupric_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 90, 53]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_plant_ender_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 83, 67]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_plant_redstone_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 67, 41]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_plant_soul_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 90, 65]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_plant_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 89, 50]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_redstone_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 63, 39]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_soul_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 100, 77]) },
+		sign_material: None,
+}),
+	("environmental:dwarf_spruce_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 98, 54]) },
+		sign_material: None,
+}),
+	("environmental:giant_lily_pad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 136, 136]) },
+		sign_material: None,
+}),
+	("environmental:giant_tall_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 149, 151]) },
+		sign_material: None,
+}),
+	("environmental:grass_thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 141, 75]) },
+		sign_material: None,
+}),
+	("environmental:grass_thatch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 141, 75]) },
+		sign_material: None,
+}),
+	("environmental:grass_thatch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 141, 75]) },
+		sign_material: None,
+}),
+	("environmental:hanging_willow_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 108, 101]) },
+		sign_material: None,
+}),
+	("environmental:hibiscus_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 128, 44]) },
+		sign_material: None,
+}),
+	("environmental:hibiscus_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 128, 44]) },
+		sign_material: None,
+}),
+	("environmental:large_lily_pad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 135, 135]) },
+		sign_material: None,
+}),
+	("environmental:magenta_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 103, 144]) },
+		sign_material: None,
+}),
+	("environmental:moody_plum_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 106, 109]) },
+		sign_material: None,
+}),
+	("environmental:moody_plum_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 106, 109]) },
+		sign_material: None,
+}),
+	("environmental:moody_plum_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 104, 105]) },
+		sign_material: None,
+}),
+	("environmental:mycelium_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 108, 102]) },
+		sign_material: None,
+}),
+	("environmental:mycelium_sprouts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 98, 97]) },
+		sign_material: None,
+}),
+	("environmental:orange_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 130, 54]) },
+		sign_material: None,
+}),
+	("environmental:pine_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 150, 109]) },
+		sign_material: None,
+}),
+	("environmental:pine_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 142, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 142, 113]) },
+		sign_material: None,
+}),
+	("environmental:pine_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 134, 99]) },
+		sign_material: None,
+}),
+	("environmental:pine_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 133, 99]) },
+		sign_material: None,
+}),
+	("environmental:pine_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 102]) },
+		sign_material: None,
+}),
+	("environmental:pine_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 145, 145]) },
+		sign_material: None,
+}),
+	("environmental:pine_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 145, 145]) },
+		sign_material: None,
+}),
+	("environmental:pine_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 89, 72]) },
+		sign_material: None,
+}),
+	("environmental:pine_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 90, 45]) },
+		sign_material: None,
+}),
+	("environmental:pine_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 129, 95]) },
+		sign_material: None,
+}),
+	("environmental:pine_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 133, 99]) },
+		sign_material: None,
+}),
+	("environmental:pine_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:pine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 89, 72]) },
+		sign_material: None,
+}),
+	("environmental:pinecone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 83, 64]) },
+		sign_material: None,
+}),
+	("environmental:pink_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 137, 101]) },
+		sign_material: None,
+}),
+	("environmental:pink_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 116, 119]) },
+		sign_material: None,
+}),
+	("environmental:pink_wisteria_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 157, 192]) },
+		sign_material: None,
+}),
+	("environmental:pink_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 51]) },
+		sign_material: None,
+}),
+	("environmental:pink_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 132, 113]) },
+		sign_material: None,
+}),
+	("environmental:plum_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 35, 29]) },
+		sign_material: None,
+}),
+	("environmental:plum_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 34, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 46, 37]) },
+		sign_material: None,
+}),
+	("environmental:plum_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 53, 68]) },
+		sign_material: None,
+}),
+	("environmental:plum_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 32, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 31, 27]) },
+		sign_material: None,
+}),
+	("environmental:plum_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 32, 27]) },
+		sign_material: None,
+}),
+	("environmental:plum_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 128, 149]) },
+		sign_material: None,
+}),
+	("environmental:plum_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 128, 149]) },
+		sign_material: None,
+}),
+	("environmental:plum_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 78, 72]) },
+		sign_material: None,
+}),
+	("environmental:plum_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 112, 126]) },
+		sign_material: None,
+}),
+	("environmental:plum_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 30, 25]) },
+		sign_material: None,
+}),
+	("environmental:plum_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 31, 27]) },
+		sign_material: None,
+}),
+	("environmental:plum_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:plum_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 78, 72]) },
+		sign_material: None,
+}),
+	("environmental:podzol_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 92, 46]) },
+		sign_material: None,
+}),
+	("environmental:potted_bird_of_paradise", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 107, 32]) },
+		sign_material: None,
+}),
+	("environmental:potted_blue_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 149, 158]) },
+		sign_material: None,
+}),
+	("environmental:potted_blue_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 145, 137]) },
+		sign_material: None,
+}),
+	("environmental:potted_bluebell", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 101, 88]) },
+		sign_material: None,
+}),
+	("environmental:potted_cartwheel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 202, 131]) },
+		sign_material: None,
+}),
+	("environmental:potted_cattail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 57, 30]) },
+		sign_material: None,
+}),
+	("environmental:potted_cheerful_plum_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 119, 135]) },
+		sign_material: None,
+}),
+	("environmental:potted_cup_lichen", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 160, 128]) },
+		sign_material: None,
+}),
+	("environmental:potted_dianthus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 129, 53]) },
+		sign_material: None,
+}),
+	("environmental:potted_dwarf_spruce", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 71, 43]) },
+		sign_material: None,
+}),
+	("environmental:potted_magenta_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 103, 144]) },
+		sign_material: None,
+}),
+	("environmental:potted_moody_plum_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 104, 105]) },
+		sign_material: None,
+}),
+	("environmental:potted_orange_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 130, 54]) },
+		sign_material: None,
+}),
+	("environmental:potted_pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 90, 45]) },
+		sign_material: None,
+}),
+	("environmental:potted_pink_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 140, 128]) },
+		sign_material: None,
+}),
+	("environmental:potted_pink_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 116, 119]) },
+		sign_material: None,
+}),
+	("environmental:potted_pink_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 132, 113]) },
+		sign_material: None,
+}),
+	("environmental:potted_plum_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 112, 126]) },
+		sign_material: None,
+}),
+	("environmental:potted_purple_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 136, 161]) },
+		sign_material: None,
+}),
+	("environmental:potted_purple_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 119, 153]) },
+		sign_material: None,
+}),
+	("environmental:potted_purple_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 130, 130]) },
+		sign_material: None,
+}),
+	("environmental:potted_red_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 88, 59]) },
+		sign_material: None,
+}),
+	("environmental:potted_red_lotus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 77, 54]) },
+		sign_material: None,
+}),
+	("environmental:potted_tasselflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 26]) },
+		sign_material: None,
+}),
+	("environmental:potted_violet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 92, 115]) },
+		sign_material: None,
+}),
+	("environmental:potted_white_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 168, 123]) },
+		sign_material: None,
+}),
+	("environmental:potted_white_lotus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 190, 188]) },
+		sign_material: None,
+}),
+	("environmental:potted_white_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 157, 123]) },
+		sign_material: None,
+}),
+	("environmental:potted_willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 86, 46]) },
+		sign_material: None,
+}),
+	("environmental:potted_yellow_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 168, 76]) },
+		sign_material: None,
+}),
+	("environmental:purple_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 134, 117]) },
+		sign_material: None,
+}),
+	("environmental:purple_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 119, 153]) },
+		sign_material: None,
+}),
+	("environmental:purple_wisteria_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 135, 235]) },
+		sign_material: None,
+}),
+	("environmental:purple_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 51]) },
+		sign_material: None,
+}),
+	("environmental:purple_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 130, 130]) },
+		sign_material: None,
+}),
+	("environmental:red_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 88, 59]) },
+		sign_material: None,
+}),
+	("environmental:red_lotus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 77, 54]) },
+		sign_material: None,
+}),
+	("environmental:slabfish_effigy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 98, 77]) },
+		sign_material: None,
+}),
+	("environmental:smooth_mud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 111, 83]) },
+		sign_material: None,
+}),
+	("environmental:smooth_mud_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 111, 83]) },
+		sign_material: None,
+}),
+	("environmental:stripped_pine_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 133, 99]) },
+		sign_material: None,
+}),
+	("environmental:stripped_pine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 133, 99]) },
+		sign_material: None,
+}),
+	("environmental:stripped_plum_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 31, 27]) },
+		sign_material: None,
+}),
+	("environmental:stripped_plum_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 31, 27]) },
+		sign_material: None,
+}),
+	("environmental:stripped_willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 119, 73]) },
+		sign_material: None,
+}),
+	("environmental:stripped_willow_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 119, 73]) },
+		sign_material: None,
+}),
+	("environmental:stripped_wisteria_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 200, 169]) },
+		sign_material: None,
+}),
+	("environmental:stripped_wisteria_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 200, 169]) },
+		sign_material: None,
+}),
+	("environmental:tasselflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 26]) },
+		sign_material: None,
+}),
+	("environmental:trapped_pine_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 140, 103]) },
+		sign_material: None,
+}),
+	("environmental:trapped_plum_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 33, 28]) },
+		sign_material: None,
+}),
+	("environmental:trapped_willow_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:trapped_wisteria_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:violet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 92, 115]) },
+		sign_material: None,
+}),
+	("environmental:waxed_pinecone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 83, 64]) },
+		sign_material: None,
+}),
+	("environmental:white_delphinium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 153, 93]) },
+		sign_material: None,
+}),
+	("environmental:white_lotus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 190, 188]) },
+		sign_material: None,
+}),
+	("environmental:white_wisteria_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 220, 194]) },
+		sign_material: None,
+}),
+	("environmental:white_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 51]) },
+		sign_material: None,
+}),
+	("environmental:white_wisteria_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 157, 123]) },
+		sign_material: None,
+}),
+	("environmental:willow_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 121, 77]) },
+		sign_material: None,
+}),
+	("environmental:willow_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 117, 76]) },
+		sign_material: None,
+}),
+	("environmental:willow_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 106, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 113, 73]) },
+		sign_material: None,
+}),
+	("environmental:willow_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 119, 73]) },
+		sign_material: None,
+}),
+	("environmental:willow_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 107, 69]) },
+		sign_material: None,
+}),
+	("environmental:willow_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 115, 110]) },
+		sign_material: None,
+}),
+	("environmental:willow_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 115, 110]) },
+		sign_material: None,
+}),
+	("environmental:willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 83, 57]) },
+		sign_material: None,
+}),
+	("environmental:willow_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 86, 46]) },
+		sign_material: None,
+}),
+	("environmental:willow_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 110, 71]) },
+		sign_material: None,
+}),
+	("environmental:willow_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 119, 73]) },
+		sign_material: None,
+}),
+	("environmental:willow_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 117, 75]) },
+		sign_material: None,
+}),
+	("environmental:willow_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 83, 57]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 212, 183]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 195, 164]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 146, 137]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 194, 166]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 200, 169]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 178, 155]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 51]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 51]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 91, 102]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 186, 159]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 200, 169]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 193, 163]) },
+		sign_material: None,
+}),
+	("environmental:wisteria_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 91, 102]) },
+		sign_material: None,
+}),
+	("environmental:yak_hair_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 88, 55]) },
+		sign_material: None,
+}),
+	("environmental:yak_hair_rug", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 88, 55]) },
+		sign_material: None,
+}),
+	("environmental:yellow_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 168, 76]) },
+		sign_material: None,
+}),
+	("farmersdelight:acacia_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 97, 54]) },
+		sign_material: None,
+}),
+	("farmersdelight:apple_pie", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 138, 83]) },
+		sign_material: None,
+}),
+	("farmersdelight:bamboo_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 183, 88]) },
+		sign_material: None,
+}),
+	("farmersdelight:basket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 152, 76]) },
+		sign_material: None,
+}),
+	("farmersdelight:beetroot_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 58, 42]) },
+		sign_material: None,
+}),
+	("farmersdelight:birch_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 187, 128]) },
+		sign_material: None,
+}),
+	("farmersdelight:brown_mushroom_colony", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 120, 94]) },
+		sign_material: None,
+}),
+	("farmersdelight:cabbage_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 116, 57]) },
+		sign_material: None,
+}),
+	("farmersdelight:canvas_rug", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 142, 97]) },
+		sign_material: None,
+}),
+	("farmersdelight:carrot_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 82, 24]) },
+		sign_material: None,
+}),
+	("farmersdelight:cherry_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 177, 171]) },
+		sign_material: None,
+}),
+	("farmersdelight:chocolate_pie", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 89, 64]) },
+		sign_material: None,
+}),
+	("farmersdelight:cooking_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 53, 55]) },
+		sign_material: None,
+}),
+	("farmersdelight:crimson_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 58, 84]) },
+		sign_material: None,
+}),
+	("farmersdelight:cutting_board", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 94, 54]) },
+		sign_material: None,
+}),
+	("farmersdelight:dark_oak_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 49, 22]) },
+		sign_material: None,
+}),
+	("farmersdelight:full_tatami_mat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 67, 67]) },
+		sign_material: None,
+}),
+	("farmersdelight:half_tatami_mat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 67, 67]) },
+		sign_material: None,
+}),
+	("farmersdelight:honey_glazed_ham_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 73, 30]) },
+		sign_material: None,
+}),
+	("farmersdelight:jungle_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 121, 83]) },
+		sign_material: None,
+}),
+	("farmersdelight:mangrove_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 45, 44]) },
+		sign_material: None,
+}),
+	("farmersdelight:oak_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 112, 64]) },
+		sign_material: None,
+}),
+	("farmersdelight:onion_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 99, 54]) },
+		sign_material: None,
+}),
+	("farmersdelight:onions", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 121, 63]) },
+		sign_material: None,
+}),
+	("farmersdelight:organic_compost", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 84, 43]) },
+		sign_material: None,
+}),
+	("farmersdelight:potato_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 102, 45]) },
+		sign_material: None,
+}),
+	("farmersdelight:red_mushroom_colony", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 99, 65]) },
+		sign_material: None,
+}),
+	("farmersdelight:rice", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 99, 35]) },
+		sign_material: None,
+}),
+	("farmersdelight:rice_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 162, 141]) },
+		sign_material: None,
+}),
+	("farmersdelight:rice_bale", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 151, 23]) },
+		sign_material: None,
+}),
+	("farmersdelight:rice_panicles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 109, 42]) },
+		sign_material: None,
+}),
+	("farmersdelight:rice_roll_medley_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 62, 16]) },
+		sign_material: None,
+}),
+	("farmersdelight:rich_soil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 43, 24]) },
+		sign_material: None,
+}),
+	("farmersdelight:rich_soil_farmland", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 53, 29]) },
+		sign_material: None,
+}),
+	("farmersdelight:roast_chicken_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 154, 137]) },
+		sign_material: None,
+}),
+	("farmersdelight:rope", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 63, 25]) },
+		sign_material: None,
+}),
+	("farmersdelight:safety_net", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 67, 28]) },
+		sign_material: None,
+}),
+	("farmersdelight:sandy_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 141, 76]) },
+		sign_material: None,
+}),
+	("farmersdelight:shepherds_pie_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 54, 10]) },
+		sign_material: None,
+}),
+	("farmersdelight:skillet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 55, 55]) },
+		sign_material: None,
+}),
+	("farmersdelight:spruce_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 87, 50]) },
+		sign_material: None,
+}),
+	("farmersdelight:stove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 61, 62]) },
+		sign_material: None,
+}),
+	("farmersdelight:straw_bale", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 35]) },
+		sign_material: None,
+}),
+	("farmersdelight:stuffed_pumpkin_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 115, 41]) },
+		sign_material: None,
+}),
+	("farmersdelight:sweet_berry_cheesecake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 68, 42]) },
+		sign_material: None,
+}),
+	("farmersdelight:tatami", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 139, 92]) },
+		sign_material: None,
+}),
+	("farmersdelight:tomato_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 54, 39]) },
+		sign_material: None,
+}),
+	("farmersdelight:warped_cabinet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 117, 112]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_beetroots", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 112, 53]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_cabbages", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 129, 59]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_carrots", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 139, 95]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_onions", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 136, 119]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_potatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 107, 93]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_rice", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 73, 24]) },
+		sign_material: None,
+}),
+	("farmersdelight:wild_tomatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 90, 44]) },
+		sign_material: None,
+}),
+	("ftbquests:aux_task_screen", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 57]) },
+		sign_material: None,
+}),
+	("ftbquests:barrier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 226, 255]) },
+		sign_material: None,
+}),
+	("ftbquests:detector", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 49, 49]) },
+		sign_material: None,
+}),
+	("ftbquests:loot_crate_opener", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 56, 32]) },
+		sign_material: None,
+}),
+	("ftbquests:screen_1", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 57]) },
+		sign_material: None,
+}),
+	("ftbquests:screen_3", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 57]) },
+		sign_material: None,
+}),
+	("ftbquests:screen_5", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 57]) },
+		sign_material: None,
+}),
+	("ftbquests:screen_7", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 57]) },
+		sign_material: None,
+}),
+	("ftbquests:stage_barrier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 226, 255]) },
+		sign_material: None,
+}),
+	("geckolib:fertilizer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 111, 96]) },
+		sign_material: None,
+}),
+	("geckolib:gecko_habitat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 111, 96]) },
+		sign_material: None,
+}),
+	("grapplemod:block_grapple_modifier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 76, 47]) },
+		sign_material: None,
+}),
+	("graveyard:acacia_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 82, 46]) },
+		sign_material: None,
+}),
+	("graveyard:altar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 45, 45]) },
+		sign_material: None,
+}),
+	("graveyard:altar_center", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 27, 27]) },
+		sign_material: None,
+}),
+	("graveyard:altar_corner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 74, 76]) },
+		sign_material: None,
+}),
+	("graveyard:altar_side", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 60, 62]) },
+		sign_material: None,
+}),
+	("graveyard:bamboo_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 157, 74]) },
+		sign_material: None,
+}),
+	("graveyard:birch_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 157, 109]) },
+		sign_material: None,
+}),
+	("graveyard:black_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 30, 32]) },
+		sign_material: None,
+}),
+	("graveyard:blue_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 64, 139]) },
+		sign_material: None,
+}),
+	("graveyard:bone_remains", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:brown_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 106, 85]) },
+		sign_material: None,
+}),
+	("graveyard:candle_holder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([26, 26, 26]) },
+		sign_material: None,
+}),
+	("graveyard:cherry_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 160, 155]) },
+		sign_material: None,
+}),
+	("graveyard:creeper_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 190, 173]) },
+		sign_material: None,
+}),
+	("graveyard:crimson_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 44, 63]) },
+		sign_material: None,
+}),
+	("graveyard:cyan_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 118, 125]) },
+		sign_material: None,
+}),
+	("graveyard:dark_iron_bars", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 34, 31]) },
+		sign_material: None,
+}),
+	("graveyard:dark_iron_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 56, 56]) },
+		sign_material: None,
+}),
+	("graveyard:dark_iron_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 35, 35]) },
+		sign_material: None,
+}),
+	("graveyard:dark_iron_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 39, 39]) },
+		sign_material: None,
+}),
+	("graveyard:dark_oak_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 39, 20]) },
+		sign_material: None,
+}),
+	("graveyard:fire_brazier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 49, 49]) },
+		sign_material: None,
+}),
+	("graveyard:gloom_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 60, 60]) },
+		sign_material: None,
+}),
+	("graveyard:gray_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 90, 93]) },
+		sign_material: None,
+}),
+	("graveyard:great_scarlet_heart", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 86, 17]) },
+		sign_material: None,
+}),
+	("graveyard:green_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 142, 67]) },
+		sign_material: None,
+}),
+	("graveyard:hanged_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 154, 148]) },
+		sign_material: None,
+}),
+	("graveyard:hanged_wither_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 51, 44]) },
+		sign_material: None,
+}),
+	("graveyard:jungle_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 102, 72]) },
+		sign_material: None,
+}),
+	("graveyard:laterally_lying_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:laterally_lying_wither_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:leaning_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:leaning_wither_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:light_blue_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 164, 208]) },
+		sign_material: None,
+}),
+	("graveyard:light_gray_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 166, 167]) },
+		sign_material: None,
+}),
+	("graveyard:lime_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 197, 55]) },
+		sign_material: None,
+}),
+	("graveyard:lower_bone_staff", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 192, 193]) },
+		sign_material: None,
+}),
+	("graveyard:lying_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:lying_wither_skeleton", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:magenta_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 99, 186]) },
+		sign_material: None,
+}),
+	("graveyard:mangrove_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 49, 44]) },
+		sign_material: None,
+}),
+	("graveyard:middle_bone_staff", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 192, 193]) },
+		sign_material: None,
+}),
+	("graveyard:oak_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 117, 70]) },
+		sign_material: None,
+}),
+	("graveyard:orange_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 147, 91]) },
+		sign_material: None,
+}),
+	("graveyard:ossuary", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 97, 97]) },
+		sign_material: None,
+}),
+	("graveyard:pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 67, 68]) },
+		sign_material: None,
+}),
+	("graveyard:pink_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([235, 154, 181]) },
+		sign_material: None,
+}),
+	("graveyard:purple_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 47, 153]) },
+		sign_material: None,
+}),
+	("graveyard:red_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 59, 53]) },
+		sign_material: None,
+}),
+	("graveyard:rotten_spruce_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 88, 50]) },
+		sign_material: None,
+}),
+	("graveyard:rotten_spruce_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 88, 50]) },
+		sign_material: None,
+}),
+	("graveyard:rotten_spruce_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 88, 50]) },
+		sign_material: None,
+}),
+	("graveyard:sarcophagus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 44, 45]) },
+		sign_material: None,
+}),
+	("graveyard:scarlet_heart", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 31]) },
+		sign_material: None,
+}),
+	("graveyard:skeleton_hand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:skull_on_pike", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:skull_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:skull_with_rib_cage", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:soil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 43, 43]) },
+		sign_material: None,
+}),
+	("graveyard:soul_fire_brazier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 49, 49]) },
+		sign_material: None,
+}),
+	("graveyard:spruce_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 76, 44]) },
+		sign_material: None,
+}),
+	("graveyard:torso_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		sign_material: None,
+}),
+	("graveyard:turf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 156, 156]) },
+		sign_material: None,
+}),
+	("graveyard:upper_bone_staff", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 192, 193]) },
+		sign_material: None,
+}),
+	("graveyard:vase_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 134, 119]) },
+		sign_material: None,
+}),
+	("graveyard:warped_coffin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 93, 88]) },
+		sign_material: None,
+}),
+	("graveyard:white_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 212, 202]) },
+		sign_material: None,
+}),
+	("graveyard:wither_bone_remains", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:wither_skeleton_hand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:wither_skull_on_pike", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:wither_skull_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:wither_skull_with_rib_cage", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:wither_torso_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
+		sign_material: None,
+}),
+	("graveyard:yellow_urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 192, 88]) },
+		sign_material: None,
+}),
+	("handcrafted:acacia_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 89, 49]) },
+		sign_material: None,
+}),
+	("handcrafted:acacia_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:acacia_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 90, 49]) },
+		sign_material: None,
+}),
+	("handcrafted:acacia_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:acacia_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:andesite_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 143, 140]) },
+		sign_material: None,
+}),
+	("handcrafted:andesite_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 144, 141]) },
+		sign_material: None,
+}),
+	("handcrafted:bamboo_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 150, 62]) },
+		sign_material: None,
+}),
+	("handcrafted:bamboo_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:bamboo_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 184, 91]) },
+		sign_material: None,
+}),
+	("handcrafted:bamboo_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 151, 60]) },
+		sign_material: None,
+}),
+	("handcrafted:bamboo_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 151, 63]) },
+		sign_material: None,
+}),
+	("handcrafted:bear_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:bench", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 65, 65]) },
+		sign_material: None,
+}),
+	("handcrafted:berry_jam_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 150, 151]) },
+		sign_material: None,
+}),
+	("handcrafted:birch_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 176, 120]) },
+		sign_material: None,
+}),
+	("handcrafted:birch_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:birch_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 181, 122]) },
+		sign_material: None,
+}),
+	("handcrafted:birch_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 178, 121]) },
+		sign_material: None,
+}),
+	("handcrafted:birch_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 178, 121]) },
+		sign_material: None,
+}),
+	("handcrafted:black_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 22, 26]) },
+		sign_material: None,
+}),
+	("handcrafted:blackstone_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 52, 60]) },
+		sign_material: None,
+}),
+	("handcrafted:blackstone_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 53, 62]) },
+		sign_material: None,
+}),
+	("handcrafted:blaze_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([18, 149, 172]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_crockery_combo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 167, 185]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_cup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 167, 185]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 54, 152]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_glazed_medium_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 51, 104]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_glazed_thick_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 48, 98]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_glazed_thin_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 40, 78]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_glazed_wide_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 43, 90]) },
+		sign_material: None,
+}),
+	("handcrafted:blue_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 167, 185]) },
+		sign_material: None,
+}),
+	("handcrafted:bricks_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 81, 64]) },
+		sign_material: None,
+}),
+	("handcrafted:bricks_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 82, 64]) },
+		sign_material: None,
+}),
+	("handcrafted:brown_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 69, 38]) },
+		sign_material: None,
+}),
+	("handcrafted:calcite_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 222, 219]) },
+		sign_material: None,
+}),
+	("handcrafted:calcite_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 221]) },
+		sign_material: None,
+}),
+	("handcrafted:cherry_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 178, 173]) },
+		sign_material: None,
+}),
+	("handcrafted:cherry_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:cherry_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 189, 184]) },
+		sign_material: None,
+}),
+	("handcrafted:cherry_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 180, 174]) },
+		sign_material: None,
+}),
+	("handcrafted:cherry_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 179, 173]) },
+		sign_material: None,
+}),
+	("handcrafted:creeper_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 161, 106]) },
+		sign_material: None,
+}),
+	("handcrafted:crimson_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 47, 70]) },
+		sign_material: None,
+}),
+	("handcrafted:crimson_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:crimson_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 49, 72]) },
+		sign_material: None,
+}),
+	("handcrafted:crimson_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 48, 71]) },
+		sign_material: None,
+}),
+	("handcrafted:crimson_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 48, 71]) },
+		sign_material: None,
+}),
+	("handcrafted:cyan_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([20, 126, 142]) },
+		sign_material: None,
+}),
+	("handcrafted:dark_oak_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 42, 19]) },
+		sign_material: None,
+}),
+	("handcrafted:dark_oak_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:dark_oak_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 43, 20]) },
+		sign_material: None,
+}),
+	("handcrafted:dark_oak_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 43, 20]) },
+		sign_material: None,
+}),
+	("handcrafted:dark_oak_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 43, 20]) },
+		sign_material: None,
+}),
+	("handcrafted:deepslate_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 71, 72]) },
+		sign_material: None,
+}),
+	("handcrafted:deepslate_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 73]) },
+		sign_material: None,
+}),
+	("handcrafted:diorite_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 187]) },
+		sign_material: None,
+}),
+	("handcrafted:diorite_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 188, 189]) },
+		sign_material: None,
+}),
+	("handcrafted:dripstone_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 99, 86]) },
+		sign_material: None,
+}),
+	("handcrafted:dripstone_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 100, 87]) },
+		sign_material: None,
+}),
+	("handcrafted:evoker_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 123, 124]) },
+		sign_material: None,
+}),
+	("handcrafted:fox_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:frozen_bench", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 80, 85]) },
+		sign_material: None,
+}),
+	("handcrafted:goat_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:golden_medium_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 168, 55]) },
+		sign_material: None,
+}),
+	("handcrafted:golden_thick_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 169, 55]) },
+		sign_material: None,
+}),
+	("handcrafted:golden_thin_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 179, 60]) },
+		sign_material: None,
+}),
+	("handcrafted:golden_wide_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 161, 53]) },
+		sign_material: None,
+}),
+	("handcrafted:granite_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 113, 95]) },
+		sign_material: None,
+}),
+	("handcrafted:granite_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 115, 97]) },
+		sign_material: None,
+}),
+	("handcrafted:gray_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 64, 68]) },
+		sign_material: None,
+}),
+	("handcrafted:green_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 103, 29]) },
+		sign_material: None,
+}),
+	("handcrafted:jungle_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 120, 83]) },
+		sign_material: None,
+}),
+	("handcrafted:jungle_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:jungle_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 120, 84]) },
+		sign_material: None,
+}),
+	("handcrafted:jungle_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 117, 82]) },
+		sign_material: None,
+}),
+	("handcrafted:jungle_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 121, 84]) },
+		sign_material: None,
+}),
+	("handcrafted:kitchen_hood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 73, 74]) },
+		sign_material: None,
+}),
+	("handcrafted:kitchen_hood_pipe", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 74, 75]) },
+		sign_material: None,
+}),
+	("handcrafted:light_blue_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([34, 127, 159]) },
+		sign_material: None,
+}),
+	("handcrafted:light_gray_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 137, 129]) },
+		sign_material: None,
+}),
+	("handcrafted:lime_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 179, 25]) },
+		sign_material: None,
+}),
+	("handcrafted:magenta_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 64, 174]) },
+		sign_material: None,
+}),
+	("handcrafted:mangrove_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 49, 43]) },
+		sign_material: None,
+}),
+	("handcrafted:mangrove_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:mangrove_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 51, 44]) },
+		sign_material: None,
+}),
+	("handcrafted:mangrove_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 50, 44]) },
+		sign_material: None,
+}),
+	("handcrafted:mangrove_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 50, 44]) },
+		sign_material: None,
+}),
+	("handcrafted:oak_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 132, 80]) },
+		sign_material: None,
+}),
+	("handcrafted:oak_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:oak_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 134, 83]) },
+		sign_material: None,
+}),
+	("handcrafted:oak_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 133, 81]) },
+		sign_material: None,
+}),
+	("handcrafted:oak_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 133, 81]) },
+		sign_material: None,
+}),
+	("handcrafted:orange_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([239, 113, 20]) },
+		sign_material: None,
+}),
+	("handcrafted:oven", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 99, 87]) },
+		sign_material: None,
+}),
+	("handcrafted:phantom_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 82, 98]) },
+		sign_material: None,
+}),
+	("handcrafted:pillager_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 120, 121]) },
+		sign_material: None,
+}),
+	("handcrafted:pink_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 135, 167]) },
+		sign_material: None,
+}),
+	("handcrafted:pufferfish_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:purple_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 46, 176]) },
+		sign_material: None,
+}),
+	("handcrafted:quartz_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([232, 227, 218]) },
+		sign_material: None,
+}),
+	("handcrafted:quartz_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 227, 219]) },
+		sign_material: None,
+}),
+	("handcrafted:red_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 36, 44]) },
+		sign_material: None,
+}),
+	("handcrafted:red_sandstone_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 102, 32]) },
+		sign_material: None,
+}),
+	("handcrafted:red_sandstone_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 102, 32]) },
+		sign_material: None,
+}),
+	("handcrafted:salmon_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:sandstone_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 206, 161]) },
+		sign_material: None,
+}),
+	("handcrafted:sandstone_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 207, 162]) },
+		sign_material: None,
+}),
+	("handcrafted:silverfish_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:skeleton_horse_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:skeleton_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 97, 53]) },
+		sign_material: None,
+}),
+	("handcrafted:spider_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:spruce_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 83, 47]) },
+		sign_material: None,
+}),
+	("handcrafted:spruce_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:spruce_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 86, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:spruce_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 84, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:spruce_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 83, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:stone_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 122, 123]) },
+		sign_material: None,
+}),
+	("handcrafted:stone_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 122, 124]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 89, 66]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_crockery_combo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 95, 69]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_cup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 95, 69]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_medium_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 60, 47]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 95, 69]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_thick_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 60, 47]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_thin_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 63, 49]) },
+		sign_material: None,
+}),
+	("handcrafted:terracotta_wide_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 45]) },
+		sign_material: None,
+}),
+	("handcrafted:tropical_fish_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:vindicator_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 123, 124]) },
+		sign_material: None,
+}),
+	("handcrafted:warped_corner_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 106, 99]) },
+		sign_material: None,
+}),
+	("handcrafted:warped_counter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 90, 50]) },
+		sign_material: None,
+}),
+	("handcrafted:warped_cupboard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 107, 102]) },
+		sign_material: None,
+}),
+	("handcrafted:warped_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 104, 98]) },
+		sign_material: None,
+}),
+	("handcrafted:warped_pillar_trim", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 107, 100]) },
+		sign_material: None,
+}),
+	("handcrafted:white_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 199, 201]) },
+		sign_material: None,
+}),
+	("handcrafted:white_crockery_combo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 210, 211]) },
+		sign_material: None,
+}),
+	("handcrafted:white_cup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 210, 211]) },
+		sign_material: None,
+}),
+	("handcrafted:white_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 203, 209]) },
+		sign_material: None,
+}),
+	("handcrafted:white_glazed_medium_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 180, 193]) },
+		sign_material: None,
+}),
+	("handcrafted:white_glazed_thick_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 180, 194]) },
+		sign_material: None,
+}),
+	("handcrafted:white_glazed_thin_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 192, 205]) },
+		sign_material: None,
+}),
+	("handcrafted:white_glazed_wide_pot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 181, 181]) },
+		sign_material: None,
+}),
+	("handcrafted:white_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 210, 211]) },
+		sign_material: None,
+}),
+	("handcrafted:witch_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 123, 124]) },
+		sign_material: None,
+}),
+	("handcrafted:wither_skeleton_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:wolf_trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:wood_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 63, 35]) },
+		sign_material: None,
+}),
+	("handcrafted:wood_crockery_combo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 75, 39]) },
+		sign_material: None,
+}),
+	("handcrafted:wood_cup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 75, 39]) },
+		sign_material: None,
+}),
+	("handcrafted:wood_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 75, 39]) },
+		sign_material: None,
+}),
+	("handcrafted:yellow_bowl", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 201, 177]) },
+		sign_material: None,
+}),
+	("handcrafted:yellow_crockery_combo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 196, 201]) },
+		sign_material: None,
+}),
+	("handcrafted:yellow_cup", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 196, 201]) },
+		sign_material: None,
+}),
+	("handcrafted:yellow_cushion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([238, 178, 31]) },
+		sign_material: None,
+}),
+	("handcrafted:yellow_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 196, 201]) },
+		sign_material: None,
+}),
+	("iceandfire:ash", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 41, 41]) },
+		sign_material: None,
+}),
+	("iceandfire:burnt_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 77, 53]) },
+		sign_material: None,
+}),
+	("iceandfire:burnt_torch_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 77, 53]) },
+		sign_material: None,
+}),
+	("iceandfire:chared_cobblestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 44, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:chared_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 33, 24]) },
+		sign_material: None,
+}),
+	("iceandfire:chared_dirt_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 42, 23]) },
+		sign_material: None,
+}),
+	("iceandfire:chared_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 39, 32]) },
+		sign_material: None,
+}),
+	("iceandfire:chared_gravel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 44, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:chared_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 48, 48]) },
+		sign_material: None,
+}),
+	("iceandfire:copper_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 99, 74]) },
+		sign_material: None,
+}),
+	("iceandfire:crackled_cobblestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 49, 49]) },
+		sign_material: None,
+}),
+	("iceandfire:crackled_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 38, 30]) },
+		sign_material: None,
+}),
+	("iceandfire:crackled_dirt_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 54, 35]) },
+		sign_material: None,
+}),
+	("iceandfire:crackled_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 36, 31]) },
+		sign_material: None,
+}),
+	("iceandfire:crackled_gravel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 61, 61]) },
+		sign_material: None,
+}),
+	("iceandfire:crackled_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 57]) },
+		sign_material: None,
+}),
+	("iceandfire:deepslate_silver_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 93, 104]) },
+		sign_material: None,
+}),
+	("iceandfire:desert_myrmex_cocoon", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 145, 99]) },
+		sign_material: None,
+}),
+	("iceandfire:dragon_bone_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 140, 130]) },
+		sign_material: None,
+}),
+	("iceandfire:dragon_bone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 138, 132]) },
+		sign_material: None,
+}),
+	("iceandfire:dragon_ice", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 229, 255]) },
+		sign_material: None,
+}),
+	("iceandfire:dragon_ice_spikes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 233, 255]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_fire_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 59, 58]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_fire_core", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 79, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_fire_core_disabled", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 44, 43]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_fire_input", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 90, 72]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_ice_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 110, 117]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_ice_core", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 154, 166]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_ice_core_disabled", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 73, 78]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_ice_input", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 120, 129]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_lightning_brick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 58, 100]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_lightning_core", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 44, 151]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_lightning_core_disabled", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 43, 65]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonforge_lightning_input", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 72, 130]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_amythest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 9, 79]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 25, 25]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 206, 243]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_bronze", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 50, 15]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_copper", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 46, 32]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_electric", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 9, 79]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 43, 40]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([22, 64, 23]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 11, 9]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_sapphire", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 52, 115]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_silver", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 166, 181]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonscale_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 224, 224]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonsteel_fire_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 77, 94]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonsteel_ice_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 219, 224]) },
+		sign_material: None,
+}),
+	("iceandfire:dragonsteel_lightning_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 74, 132]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_spawner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 59, 63]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 40, 45]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 38, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_bricks_chiseled", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([34, 36, 42]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_bricks_cracked", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 35, 41]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_bricks_mossy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 46, 48]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_face", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 46, 52]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 38, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_slab_double", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 38, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 38, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_stone_tile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 40, 46]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 104, 124]) },
+		sign_material: None,
+}),
+	("iceandfire:dread_torch_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 104, 124]) },
+		sign_material: None,
+}),
+	("iceandfire:dreadwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([23, 26, 27]) },
+		sign_material: None,
+}),
+	("iceandfire:dreadwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 37, 35]) },
+		sign_material: None,
+}),
+	("iceandfire:dreadwood_planks_lock", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 42, 41]) },
+		sign_material: None,
+}),
+	("iceandfire:fire_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 57, 9]) },
+		sign_material: None,
+}),
+	("iceandfire:frost_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 166, 171]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_cobblestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 217, 238]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 213, 230]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_dirt_path", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 217, 233]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 235, 254]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_gravel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 216, 237]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_splinters", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 216, 231]) },
+		sign_material: None,
+}),
+	("iceandfire:frozen_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 216, 237]) },
+		sign_material: None,
+}),
+	("iceandfire:ghost_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 78, 35]) },
+		sign_material: None,
+}),
+	("iceandfire:gold_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 200, 70]) },
+		sign_material: None,
+}),
+	("iceandfire:graveyard_soil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 42, 35]) },
+		sign_material: None,
+}),
+	("iceandfire:jungle_myrmex_cocoon", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 70, 41]) },
+		sign_material: None,
+}),
+	("iceandfire:lectern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 76, 42]) },
+		sign_material: None,
+}),
+	("iceandfire:lightning_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 63, 163]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_desert_biolight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 173, 93]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_desert_resin_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 137, 3]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_desert_resin_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 121, 10]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_jungle_biolight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 215, 106]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_jungle_resin_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 82, 7]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_jungle_resin_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 57, 18]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_resin_desert", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 165, 129]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_resin_jungle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 53, 36]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_resin_sticky_desert", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 145, 99]) },
+		sign_material: None,
+}),
+	("iceandfire:myrmex_resin_sticky_jungle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 70, 41]) },
+		sign_material: None,
+}),
+	("iceandfire:nest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 96, 96]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_0", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_1", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_2", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_3", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_4", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_5", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:pixie_jar_empty", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
+		sign_material: None,
+}),
+	("iceandfire:raw_silver_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 118, 149]) },
+		sign_material: None,
+}),
+	("iceandfire:sapphire_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 94, 220]) },
+		sign_material: None,
+}),
+	("iceandfire:sapphire_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 120, 131]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 105, 174]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_bronze", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 83, 44]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_deepblue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([18, 38, 106]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 96, 31]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 13, 102]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 39, 54]) },
+		sign_material: None,
+}),
+	("iceandfire:sea_serpent_scale_block_teal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 147, 174]) },
+		sign_material: None,
+}),
+	("iceandfire:silver_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 213, 223]) },
+		sign_material: None,
+}),
+	("iceandfire:silver_ore", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 124, 133]) },
+		sign_material: None,
+}),
+	("iceandfire:silver_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 202, 211]) },
+		sign_material: None,
+}),
+	("ironchest:copper_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 184, 154]) },
+		sign_material: None,
+}),
+	("ironchest:crystal_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([22, 184, 234]) },
+		sign_material: None,
+}),
+	("ironchest:diamond_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 222, 245]) },
+		sign_material: None,
+}),
+	("ironchest:gold_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 212, 61]) },
+		sign_material: None,
+}),
+	("ironchest:iron_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 213, 214]) },
+		sign_material: None,
+}),
+	("ironchest:trapped_copper_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 184, 154]) },
+		sign_material: None,
+}),
+	("ironchest:trapped_crystal_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([22, 184, 234]) },
+		sign_material: None,
+}),
+	("ironchest:trapped_diamond_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 222, 245]) },
+		sign_material: None,
+}),
+	("ironchest:trapped_gold_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 212, 61]) },
+		sign_material: None,
+}),
+	("ironchest:trapped_iron_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 213, 214]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:alchemist_cauldron", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 47, 46]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:arcane_anvil", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 116, 195]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:arcane_debris", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 204, 204]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:armor_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 57, 64]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:firefly_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 181, 171]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:inscription_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 56, 47]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 111, 110]) },
+		sign_material: None,
+}),
+	("irons_spellbooks:scroll_forge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 13, 59]) },
+		sign_material: None,
+}),
+	("legendary_additions:acacia_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 84, 49]) },
+		sign_material: None,
+}),
+	("legendary_additions:ancestral_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 81, 62]) },
+		sign_material: None,
+}),
+	("legendary_additions:birch_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 171, 119]) },
+		sign_material: None,
+}),
+	("legendary_additions:captain_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 62, 53]) },
+		sign_material: None,
+}),
+	("legendary_additions:captain_chair_top", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 62, 53]) },
+		sign_material: None,
+}),
+	("legendary_additions:carved_acacia_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 79, 44]) },
+		sign_material: None,
+}),
+	("legendary_additions:carved_birch_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 164, 108]) },
+		sign_material: None,
+}),
+	("legendary_additions:carved_dark_oak_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 51, 33]) },
+		sign_material: None,
+}),
+	("legendary_additions:carved_jungle_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 88, 53]) },
+		sign_material: None,
+}),
+	("legendary_additions:carved_oak_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 121, 73]) },
+		sign_material: None,
+}),
+	("legendary_additions:carved_spruce_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 76, 43]) },
+		sign_material: None,
+}),
+	("legendary_additions:crimson_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 39, 57]) },
+		sign_material: None,
+}),
+	("legendary_additions:dark_oak_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 36, 16]) },
+		sign_material: None,
+}),
+	("legendary_additions:glowing_bulb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 95, 30]) },
+		sign_material: None,
+}),
+	("legendary_additions:hive_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 129, 64]) },
+		sign_material: None,
+}),
+	("legendary_additions:honey_pond", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 103, 97]) },
+		sign_material: None,
+}),
+	("legendary_additions:jungle_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 93, 61]) },
+		sign_material: None,
+}),
+	("legendary_additions:meat_rack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 88, 62]) },
+		sign_material: None,
+}),
+	("legendary_additions:moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 110, 54]) },
+		sign_material: None,
+}),
+	("legendary_additions:mud_trap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 96, 75]) },
+		sign_material: None,
+}),
+	("legendary_additions:oak_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 110, 65]) },
+		sign_material: None,
+}),
+	("legendary_additions:obelisk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 132, 49]) },
+		sign_material: None,
+}),
+	("legendary_additions:ornate_iron_window", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 101, 101]) },
+		sign_material: None,
+}),
+	("legendary_additions:ornate_iron_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 62, 62]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 65, 61]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 87, 122]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 70, 55]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 107, 90]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 83, 79]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 115, 47]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 98, 106]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 118, 114]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 115, 47]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 58, 75]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 80, 51]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 79, 102]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 64, 100]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 56, 51]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 118, 114]) },
+		sign_material: None,
+}),
+	("legendary_additions:quartz_lamp_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 98, 51]) },
+		sign_material: None,
+}),
+	("legendary_additions:spider_eggs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 224, 226]) },
+		sign_material: None,
+}),
+	("legendary_additions:spruce_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 45, 21]) },
+		sign_material: None,
+}),
+	("legendary_additions:tribal_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 100, 65]) },
+		sign_material: None,
+}),
+	("legendary_additions:tribal_torch_down", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 100, 65]) },
+		sign_material: None,
+}),
+	("legendary_additions:tribal_torch_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 100, 65]) },
+		sign_material: None,
+}),
+	("legendary_additions:warped_window_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 125, 119]) },
+		sign_material: None,
+}),
+	("legendarycreatures:doom_fire", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 173, 172]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:cooler", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 124, 119]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:heater", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 43, 46]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:heater_top", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 43, 46]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:ice_fern_crop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 140, 113]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:ice_fern_gold", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 171, 21]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:sewing_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 87, 67]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:sun_fern_crop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 152, 66]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:sun_fern_gold", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 147, 20]) },
+		sign_material: None,
+}),
+	("legendarysurvivaloverhaul:water_plant_crop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 136, 124]) },
+		sign_material: None,
+}),
+	("lootr:lootr_barrel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 84, 27]) },
+		sign_material: None,
+}),
+	("mobs_of_mythology:bronze_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 141, 71]) },
+		sign_material: None,
+}),
+	("mobs_of_mythology:cut_bronze_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 147, 76]) },
+		sign_material: None,
+}),
+	("mowziesmobs:clawed_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 122, 77]) },
+		sign_material: None,
+}),
+	("mowziesmobs:gong", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 90, 52]) },
+		sign_material: None,
+}),
+	("mowziesmobs:gong_part", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 90, 52]) },
+		sign_material: None,
+}),
+	("mowziesmobs:painted_acacia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 114, 75]) },
+		sign_material: None,
+}),
+	("mowziesmobs:painted_acacia_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 114, 75]) },
+		sign_material: None,
+}),
+	("mowziesmobs:raked_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([218, 205, 161]) },
+		sign_material: None,
+}),
+	("mowziesmobs:red_raked_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 95, 29]) },
+		sign_material: None,
+}),
+	("mowziesmobs:thatch_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 127, 74]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:budding_peony_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 152, 123]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:bundled_spring_bamboo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 163, 82]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:butterfly_nest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 131, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 157, 181]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 119, 151]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 82, 83]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_pie", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 101, 66]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 131, 57]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 152, 178]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 119, 151]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 128, 160]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cherry_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 82, 83]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chiseled_lush_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 199, 166]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:chocolate_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 115, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cut_lush_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 200, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cut_lush_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:cyan_frosted_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 235, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:desert_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 122, 82]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:glass_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 190, 187]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:grassy_lush_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 142, 66]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:hydrangea_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 153, 151]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:hydrangea_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 156, 154]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_blossoms", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 132, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 168, 228]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 171, 242]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 121, 131]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 124, 121]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 136, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 164, 227]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 171, 242]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 157, 218]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:jacaranda_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 124, 121]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 124, 156]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lime_frosted_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 228, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lush_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 185, 153]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lush_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lush_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lush_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:lush_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 197, 164]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 170, 110]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 184, 107]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 120, 35]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 120, 35]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 92, 61]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 107, 41]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 169, 110]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 184, 107]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 162, 102]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 92, 61]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:milkweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 142, 176]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_frosted_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 192, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 82, 32]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 82, 32]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:orange_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 85, 40]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([247, 200, 165]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 181, 145]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 122, 26]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 114, 93]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_pie", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 122, 64]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 150, 55]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 140, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 195, 164]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 181, 145]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 173, 144]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peach_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 114, 93]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peony_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 137, 100]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:peony_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 115, 38]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_cherry_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 137, 155]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_cherry_blossoms", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 160, 184]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:pink_frosted_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 181, 190]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_hydrangea_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 170, 162]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_jacaranda_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 136, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_lavender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 121, 142]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 107, 41]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_orange_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 85, 40]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_peach_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 140, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_peony_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 157, 115]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_pink_cherry_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 137, 155]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_sea_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 119, 29]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_strawberry_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 150, 130]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_tropical_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 108, 66]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_white_cherry_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 159, 161]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_wildflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 130, 135]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:potted_yellow_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 145, 81]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:purple_frosted_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 175, 231]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:saguaro_blossom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 163, 165]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:saguaro_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 159, 91]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 219, 182]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 223, 182]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 223, 214]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 209, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 223, 182]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 201, 167]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_foam_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 223, 214]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_oats", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 141, 91]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 124, 30]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:sea_shrub_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 124, 30]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:smooth_lush_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:smooth_lush_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:smooth_lush_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 208, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:spring_bamboo", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 161, 93]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_blossoms", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 163, 166]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 137, 78]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 168]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([239, 165, 164]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 170, 172]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 98, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 150, 130]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([239, 165, 165]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 170, 172]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 154, 158]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:strawberry_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 98, 87]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_cherry_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 119, 151]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_cherry_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 119, 151]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_jacaranda_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 171, 242]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_jacaranda_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 171, 242]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 184, 107]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 184, 107]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_peach_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 181, 145]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_peach_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 181, 145]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_sea_foam_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 223, 182]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_sea_foam_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 223, 182]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_strawberry_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 170, 172]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_strawberry_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 170, 172]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_tropical_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 194, 191]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:stripped_tropical_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 194, 191]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 189, 173]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 194, 191]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 117, 66]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 94, 60]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 108, 66]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 184, 172]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 194, 191]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 171, 174]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:tropical_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 94, 60]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([244, 225, 204]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:vanilla_orchid", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 169, 67]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:white_cherry_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 159, 161]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:white_cherry_blossoms", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([231, 203, 205]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:white_maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 217, 206]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:white_maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 217, 206]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:wildflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 130, 135]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_frosted_candle_cake_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 219, 86]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 113, 32]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 113, 32]) },
+		sign_material: None,
+}),
+	("mysticsbiomes:yellow_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 145, 81]) },
+		sign_material: None,
+}),
+	("paraglider:goddess_statue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 81, 71]) },
+		sign_material: None,
+}),
+	("paraglider:goron_goddess_statue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 81, 71]) },
+		sign_material: None,
+}),
+	("paraglider:horned_statue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 77, 68]) },
+		sign_material: None,
+}),
+	("paraglider:kakariko_goddess_statue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 81, 70]) },
+		sign_material: None,
+}),
+	("paraglider:rito_goddess_statue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 81, 71]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:bark_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 84, 64]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:beach_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 138, 81]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:beached_kelp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 141, 44]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:blue_wildflowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 135, 216]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:cattail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 77, 50]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:cindercane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 47, 29]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:crimson_nettle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 16, 16]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:dead_fallen_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 59, 26]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:dried_beached_kelp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 69, 58]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:ferrous_gravel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 129, 123]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:gilded_gravel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 134, 113]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:gilded_red_sand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 118, 36]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:glowcap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 197, 38]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:glowing_blue_fungus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 174, 193]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:icicle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 183, 253]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:light_brown_bark_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 126, 77]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:mixed_wildflowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 136, 144]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:muddy_bones", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 89, 92]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:orange_bark_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 108, 63]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:orange_wildflowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 122, 4]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:pink_lotus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 119, 30]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:pink_vines", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 174, 190]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:pink_vines_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 166, 168]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:potted_cindercane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 47, 29]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:potted_crimson_nettle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 16, 16]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:potted_glowcap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 197, 38]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:potted_prickly_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 89, 41]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:potted_small_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 119, 34]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:potted_warped_nettle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 95, 78]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:prickly_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 89, 41]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:purple_wildflowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 102, 238]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:reeds", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 73]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:sea_oats", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 175, 100]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:small_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 119, 34]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:warped_nettle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([14, 95, 78]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:white_wildflowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([242, 233, 194]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:yellow_wildflowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([251, 217, 66]) },
+		sign_material: None,
+}),
+	("quality_equipment:reforging_station", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 158, 158]) },
+		sign_material: None,
+}),
+	("quark:acacia_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 92, 61]) },
+		sign_material: None,
+}),
+	("quark:acacia_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 101, 59]) },
+		sign_material: None,
+}),
+	("quark:ancient_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 180, 152]) },
+		sign_material: None,
+}),
+	("quark:ancient_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([232, 231, 231]) },
+		sign_material: None,
+}),
+	("quark:ancient_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 242, 238]) },
+		sign_material: None,
+}),
+	("quark:ancient_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 205, 206]) },
+		sign_material: None,
+}),
+	("quark:ancient_leaf_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 198, 60]) },
+		sign_material: None,
+}),
+	("quark:ancient_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 198, 60]) },
+		sign_material: None,
+}),
+	("quark:ancient_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 162, 167]) },
+		sign_material: None,
+}),
+	("quark:ancient_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_planks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_planks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_planks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 162, 167]) },
+		sign_material: None,
+}),
+	("quark:ancient_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 191, 80]) },
+		sign_material: None,
+}),
+	("quark:ancient_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 215, 216]) },
+		sign_material: None,
+}),
+	("quark:ancient_trapped_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 242, 238]) },
+		sign_material: None,
+}),
+	("quark:ancient_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:ancient_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 162, 167]) },
+		sign_material: None,
+}),
+	("quark:andesite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 129]) },
+		sign_material: None,
+}),
+	("quark:andesite_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 129]) },
+		sign_material: None,
+}),
+	("quark:andesite_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 129]) },
+		sign_material: None,
+}),
+	("quark:andesite_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 129]) },
+		sign_material: None,
+}),
+	("quark:andesite_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 129]) },
+		sign_material: None,
+}),
+	("quark:andesite_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 132, 129]) },
+		sign_material: None,
+}),
+	("quark:apple_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 68, 52]) },
+		sign_material: None,
+}),
+	("quark:azalea_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 148, 101]) },
+		sign_material: None,
+}),
+	("quark:azalea_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 177, 94]) },
+		sign_material: None,
+}),
+	("quark:azalea_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 185, 94]) },
+		sign_material: None,
+}),
+	("quark:azalea_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 166, 87]) },
+		sign_material: None,
+}),
+	("quark:azalea_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 61, 27]) },
+		sign_material: None,
+}),
+	("quark:azalea_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_planks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_planks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_planks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 61, 27]) },
+		sign_material: None,
+}),
+	("quark:azalea_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 160, 85]) },
+		sign_material: None,
+}),
+	("quark:azalea_trapped_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 185, 94]) },
+		sign_material: None,
+}),
+	("quark:azalea_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:azalea_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 61, 27]) },
+		sign_material: None,
+}),
+	("quark:bamboo_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 134, 71]) },
+		sign_material: None,
+}),
+	("quark:bamboo_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 154, 74]) },
+		sign_material: None,
+}),
+	("quark:bamboo_mat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 147, 83]) },
+		sign_material: None,
+}),
+	("quark:bamboo_mat_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 147, 83]) },
+		sign_material: None,
+}),
+	("quark:bamboo_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 143, 58]) },
+		sign_material: None,
+}),
+	("quark:beetroot_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 69, 57]) },
+		sign_material: None,
+}),
+	("quark:berry_sack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 28, 28]) },
+		sign_material: None,
+}),
+	("quark:birch_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 140, 96]) },
+		sign_material: None,
+}),
+	("quark:birch_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 166, 114]) },
+		sign_material: None,
+}),
+	("quark:black_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 76, 86]) },
+		sign_material: None,
+}),
+	("quark:black_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 92, 101]) },
+		sign_material: None,
+}),
+	("quark:black_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 76, 86]) },
+		sign_material: None,
+}),
+	("quark:black_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 42, 44]) },
+		sign_material: None,
+}),
+	("quark:black_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 47, 47]) },
+		sign_material: None,
+}),
+	("quark:black_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:black_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 17, 13]) },
+		sign_material: None,
+}),
+	("quark:black_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 17, 13]) },
+		sign_material: None,
+}),
+	("quark:black_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 17, 13]) },
+		sign_material: None,
+}),
+	("quark:black_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 17, 13]) },
+		sign_material: None,
+}),
+	("quark:blackstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 41]) },
+		sign_material: None,
+}),
+	("quark:blackstone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 41]) },
+		sign_material: None,
+}),
+	("quark:blackstone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 41]) },
+		sign_material: None,
+}),
+	("quark:blackstone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 41]) },
+		sign_material: None,
+}),
+	("quark:blackstone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 41]) },
+		sign_material: None,
+}),
+	("quark:blackstone_furnace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 29, 33]) },
+		sign_material: None,
+}),
+	("quark:blaze_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([254, 248, 165]) },
+		sign_material: None,
+}),
+	("quark:blossom_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 65, 52]) },
+		sign_material: None,
+}),
+	("quark:blossom_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 74, 64]) },
+		sign_material: None,
+}),
+	("quark:blossom_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 41, 33]) },
+		sign_material: None,
+}),
+	("quark:blossom_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 45, 32]) },
+		sign_material: None,
+}),
+	("quark:blossom_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 36, 25]) },
+		sign_material: None,
+}),
+	("quark:blossom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_planks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_planks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_planks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 36, 25]) },
+		sign_material: None,
+}),
+	("quark:blossom_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 66, 57]) },
+		sign_material: None,
+}),
+	("quark:blossom_trapped_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 41, 33]) },
+		sign_material: None,
+}),
+	("quark:blossom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:blossom_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 36, 25]) },
+		sign_material: None,
+}),
+	("quark:blue_blossom_leaf_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 163, 181]) },
+		sign_material: None,
+}),
+	("quark:blue_blossom_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 163, 181]) },
+		sign_material: None,
+}),
+	("quark:blue_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 174, 193]) },
+		sign_material: None,
+}),
+	("quark:blue_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 172, 220]) },
+		sign_material: None,
+}),
+	("quark:blue_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 189, 234]) },
+		sign_material: None,
+}),
+	("quark:blue_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 172, 220]) },
+		sign_material: None,
+}),
+	("quark:blue_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 47, 53]) },
+		sign_material: None,
+}),
+	("quark:blue_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 68, 113]) },
+		sign_material: None,
+}),
+	("quark:blue_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:blue_nether_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([24, 80, 81]) },
+		sign_material: None,
+}),
+	("quark:blue_nether_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([24, 80, 81]) },
+		sign_material: None,
+}),
+	("quark:blue_nether_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([24, 80, 81]) },
+		sign_material: None,
+}),
+	("quark:blue_nether_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([24, 80, 81]) },
+		sign_material: None,
+}),
+	("quark:blue_nether_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([24, 80, 81]) },
+		sign_material: None,
+}),
+	("quark:blue_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 59, 88]) },
+		sign_material: None,
+}),
+	("quark:blue_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 59, 88]) },
+		sign_material: None,
+}),
+	("quark:blue_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 59, 88]) },
+		sign_material: None,
+}),
+	("quark:blue_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 59, 88]) },
+		sign_material: None,
+}),
+	("quark:bonded_leather", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 78, 46]) },
+		sign_material: None,
+}),
+	("quark:bonded_rabbit_hide", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 164, 118]) },
+		sign_material: None,
+}),
+	("quark:bonded_ravager_hide", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 66, 59]) },
+		sign_material: None,
+}),
+	("quark:brown_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 52, 42]) },
+		sign_material: None,
+}),
+	("quark:brown_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:brown_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 48, 33]) },
+		sign_material: None,
+}),
+	("quark:brown_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 48, 33]) },
+		sign_material: None,
+}),
+	("quark:brown_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 48, 33]) },
+		sign_material: None,
+}),
+	("quark:brown_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 48, 33]) },
+		sign_material: None,
+}),
+	("quark:cactus_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 128, 48]) },
+		sign_material: None,
+}),
+	("quark:calcite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 221]) },
+		sign_material: None,
+}),
+	("quark:calcite_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 221]) },
+		sign_material: None,
+}),
+	("quark:calcite_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 221]) },
+		sign_material: None,
+}),
+	("quark:calcite_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 221]) },
+		sign_material: None,
+}),
+	("quark:calcite_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 221]) },
+		sign_material: None,
+}),
+	("quark:calcite_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 222, 218]) },
+		sign_material: None,
+}),
+	("quark:carrot_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 117, 30]) },
+		sign_material: None,
+}),
+	("quark:carved_mud_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 101, 77]) },
+		sign_material: None,
+}),
+	("quark:charcoal_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 15, 13]) },
+		sign_material: None,
+}),
+	("quark:cherry_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 126, 136]) },
+		sign_material: None,
+}),
+	("quark:cherry_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 166, 160]) },
+		sign_material: None,
+}),
+	("quark:chiseled_andesite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 137, 134]) },
+		sign_material: None,
+}),
+	("quark:chiseled_calcite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 224, 222]) },
+		sign_material: None,
+}),
+	("quark:chiseled_diorite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 187, 189]) },
+		sign_material: None,
+}),
+	("quark:chiseled_dripstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 105, 91]) },
+		sign_material: None,
+}),
+	("quark:chiseled_granite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 107, 90]) },
+		sign_material: None,
+}),
+	("quark:chiseled_jasper_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 49]) },
+		sign_material: None,
+}),
+	("quark:chiseled_limestone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 129, 107]) },
+		sign_material: None,
+}),
+	("quark:chiseled_myalite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 174, 174]) },
+		sign_material: None,
+}),
+	("quark:chiseled_shale_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 99, 103]) },
+		sign_material: None,
+}),
+	("quark:chiseled_soul_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 31, 23]) },
+		sign_material: None,
+}),
+	("quark:chiseled_tuff_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 113, 106]) },
+		sign_material: None,
+}),
+	("quark:chorus_fruit_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 53, 90]) },
+		sign_material: None,
+}),
+	("quark:chorus_twist", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 101, 111]) },
+		sign_material: None,
+}),
+	("quark:chorus_weeds", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 113, 118]) },
+		sign_material: None,
+}),
+	("quark:chute", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 81, 51]) },
+		sign_material: None,
+}),
+	("quark:cobblestone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("quark:cobblestone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("quark:cobblestone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("quark:cobblestone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("quark:cobblestone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("quark:cocoa_beans_sack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 74, 43]) },
+		sign_material: None,
+}),
+	("quark:crafter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 98, 99]) },
+		sign_material: None,
+}),
+	("quark:crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 106, 90]) },
+		sign_material: None,
+}),
+	("quark:crimson_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 43, 47]) },
+		sign_material: None,
+}),
+	("quark:crimson_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 39, 58]) },
+		sign_material: None,
+}),
+	("quark:cut_soul_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:cut_soul_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:cut_soul_sandstone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:cut_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 118, 118]) },
+		sign_material: None,
+}),
+	("quark:cyan_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 94, 105]) },
+		sign_material: None,
+}),
+	("quark:cyan_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:cyan_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 88, 92]) },
+		sign_material: None,
+}),
+	("quark:cyan_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 88, 92]) },
+		sign_material: None,
+}),
+	("quark:cyan_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 88, 92]) },
+		sign_material: None,
+}),
+	("quark:cyan_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 88, 92]) },
+		sign_material: None,
+}),
+	("quark:dark_oak_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 45, 38]) },
+		sign_material: None,
+}),
+	("quark:dark_oak_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 47, 21]) },
+		sign_material: None,
+}),
+	("quark:deepslate_furnace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 67, 70]) },
+		sign_material: None,
+}),
+	("quark:diorite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 187]) },
+		sign_material: None,
+}),
+	("quark:diorite_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 187]) },
+		sign_material: None,
+}),
+	("quark:diorite_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 187]) },
+		sign_material: None,
+}),
+	("quark:diorite_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 187]) },
+		sign_material: None,
+}),
+	("quark:diorite_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 187]) },
+		sign_material: None,
+}),
+	("quark:diorite_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 169, 170]) },
+		sign_material: None,
+}),
+	("quark:dirt_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 93, 64]) },
+		sign_material: None,
+}),
+	("quark:dirt_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 93, 64]) },
+		sign_material: None,
+}),
+	("quark:dirt_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 93, 64]) },
+		sign_material: None,
+}),
+	("quark:dirt_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 93, 64]) },
+		sign_material: None,
+}),
+	("quark:dirt_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 93, 64]) },
+		sign_material: None,
+}),
+	("quark:dirty_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 74, 71]) },
+		sign_material: None,
+}),
+	("quark:dirty_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 66, 53]) },
+		sign_material: None,
+}),
+	("quark:dripstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 113, 96]) },
+		sign_material: None,
+}),
+	("quark:dripstone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 113, 96]) },
+		sign_material: None,
+}),
+	("quark:dripstone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 113, 96]) },
+		sign_material: None,
+}),
+	("quark:dripstone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 113, 96]) },
+		sign_material: None,
+}),
+	("quark:dripstone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 113, 96]) },
+		sign_material: None,
+}),
+	("quark:dripstone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 105, 91]) },
+		sign_material: None,
+}),
+	("quark:duskbound_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 113, 157]) },
+		sign_material: None,
+}),
+	("quark:duskbound_block_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 113, 157]) },
+		sign_material: None,
+}),
+	("quark:duskbound_block_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 113, 157]) },
+		sign_material: None,
+}),
+	("quark:duskbound_block_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 113, 157]) },
+		sign_material: None,
+}),
+	("quark:duskbound_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 144]) },
+		sign_material: None,
+}),
+	("quark:dusky_myalite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 27, 56]) },
+		sign_material: None,
+}),
+	("quark:ender_watcher", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 47, 45]) },
+		sign_material: None,
+}),
+	("quark:feeding_trough", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 53, 29]) },
+		sign_material: None,
+}),
+	("quark:framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 57, 56]) },
+		sign_material: None,
+}),
+	("quark:framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:glow_lichen_growth", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 138, 122]) },
+		sign_material: None,
+}),
+	("quark:glow_shroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 191, 157]) },
+		sign_material: None,
+}),
+	("quark:glow_shroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 224, 191]) },
+		sign_material: None,
+}),
+	("quark:glow_shroom_ring", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 165, 150]) },
+		sign_material: None,
+}),
+	("quark:glow_shroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 153, 145]) },
+		sign_material: None,
+}),
+	("quark:glowberry_sack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 148, 70]) },
+		sign_material: None,
+}),
+	("quark:gold_bars", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([235, 179, 62]) },
+		sign_material: None,
+}),
+	("quark:golden_apple_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 155, 60]) },
+		sign_material: None,
+}),
+	("quark:golden_carrot_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 157, 60]) },
+		sign_material: None,
+}),
+	("quark:granite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 104, 87]) },
+		sign_material: None,
+}),
+	("quark:granite_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 104, 87]) },
+		sign_material: None,
+}),
+	("quark:granite_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 104, 87]) },
+		sign_material: None,
+}),
+	("quark:granite_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 104, 87]) },
+		sign_material: None,
+}),
+	("quark:granite_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 104, 87]) },
+		sign_material: None,
+}),
+	("quark:granite_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 103, 86]) },
+		sign_material: None,
+}),
+	("quark:grate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 99, 101]) },
+		sign_material: None,
+}),
+	("quark:gravisand", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 159, 146]) },
+		sign_material: None,
+}),
+	("quark:gray_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 80, 80]) },
+		sign_material: None,
+}),
+	("quark:gray_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:gray_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 43, 41]) },
+		sign_material: None,
+}),
+	("quark:gray_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 43, 41]) },
+		sign_material: None,
+}),
+	("quark:gray_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 43, 41]) },
+		sign_material: None,
+}),
+	("quark:gray_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 43, 41]) },
+		sign_material: None,
+}),
+	("quark:green_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 199, 41]) },
+		sign_material: None,
+}),
+	("quark:green_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 219, 60]) },
+		sign_material: None,
+}),
+	("quark:green_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 199, 41]) },
+		sign_material: None,
+}),
+	("quark:green_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 110, 69]) },
+		sign_material: None,
+}),
+	("quark:green_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 89, 60]) },
+		sign_material: None,
+}),
+	("quark:green_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:green_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 78, 39]) },
+		sign_material: None,
+}),
+	("quark:green_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 78, 39]) },
+		sign_material: None,
+}),
+	("quark:green_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 78, 39]) },
+		sign_material: None,
+}),
+	("quark:green_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 78, 39]) },
+		sign_material: None,
+}),
+	("quark:gunpowder_sack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 76, 74]) },
+		sign_material: None,
+}),
+	("quark:hollow_ancient_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 162, 167]) },
+		sign_material: None,
+}),
+	("quark:hollow_azalea_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 61, 27]) },
+		sign_material: None,
+}),
+	("quark:hollow_blossom_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 36, 25]) },
+		sign_material: None,
+}),
+	("quark:indigo_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 107, 227]) },
+		sign_material: None,
+}),
+	("quark:indigo_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 127, 239]) },
+		sign_material: None,
+}),
+	("quark:indigo_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 107, 227]) },
+		sign_material: None,
+}),
+	("quark:indigo_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 65, 93]) },
+		sign_material: None,
+}),
+	("quark:iron_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 105]) },
+		sign_material: None,
+}),
+	("quark:iron_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 108, 108]) },
+		sign_material: None,
+}),
+	("quark:iron_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 113, 113]) },
+		sign_material: None,
+}),
+	("quark:iron_plate_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 113, 113]) },
+		sign_material: None,
+}),
+	("quark:iron_plate_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 113, 113]) },
+		sign_material: None,
+}),
+	("quark:iron_plate_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 113, 113]) },
+		sign_material: None,
+}),
+	("quark:iron_rod", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 102, 109]) },
+		sign_material: None,
+}),
+	("quark:jasper", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:jasper_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 49]) },
+		sign_material: None,
+}),
+	("quark:jasper_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 49]) },
+		sign_material: None,
+}),
+	("quark:jasper_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 49]) },
+		sign_material: None,
+}),
+	("quark:jasper_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 49]) },
+		sign_material: None,
+}),
+	("quark:jasper_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 49]) },
+		sign_material: None,
+}),
+	("quark:jasper_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 55, 48]) },
+		sign_material: None,
+}),
+	("quark:jasper_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:jasper_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:jasper_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:jasper_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:jungle_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 94, 56]) },
+		sign_material: None,
+}),
+	("quark:jungle_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 120, 85]) },
+		sign_material: None,
+}),
+	("quark:lavender_blossom_leaf_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 129, 159]) },
+		sign_material: None,
+}),
+	("quark:lavender_blossom_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 129, 159]) },
+		sign_material: None,
+}),
+	("quark:lavender_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 134, 176]) },
+		sign_material: None,
+}),
+	("quark:light_blue_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 87, 116]) },
+		sign_material: None,
+}),
+	("quark:light_blue_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:light_blue_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 126]) },
+		sign_material: None,
+}),
+	("quark:light_blue_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 126]) },
+		sign_material: None,
+}),
+	("quark:light_blue_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 126]) },
+		sign_material: None,
+}),
+	("quark:light_blue_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 126]) },
+		sign_material: None,
+}),
+	("quark:light_gray_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 115, 114]) },
+		sign_material: None,
+}),
+	("quark:light_gray_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:light_gray_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 92]) },
+		sign_material: None,
+}),
+	("quark:light_gray_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 92]) },
+		sign_material: None,
+}),
+	("quark:light_gray_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 92]) },
+		sign_material: None,
+}),
+	("quark:light_gray_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 92]) },
+		sign_material: None,
+}),
+	("quark:lime_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 131, 69]) },
+		sign_material: None,
+}),
+	("quark:lime_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:lime_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 119, 56]) },
+		sign_material: None,
+}),
+	("quark:lime_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 119, 56]) },
+		sign_material: None,
+}),
+	("quark:lime_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 119, 56]) },
+		sign_material: None,
+}),
+	("quark:lime_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 119, 56]) },
+		sign_material: None,
+}),
+	("quark:limestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 141, 118]) },
+		sign_material: None,
+}),
+	("quark:limestone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 125, 104]) },
+		sign_material: None,
+}),
+	("quark:limestone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 125, 104]) },
+		sign_material: None,
+}),
+	("quark:limestone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 125, 104]) },
+		sign_material: None,
+}),
+	("quark:limestone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 125, 104]) },
+		sign_material: None,
+}),
+	("quark:limestone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 125, 104]) },
+		sign_material: None,
+}),
+	("quark:limestone_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 120, 99]) },
+		sign_material: None,
+}),
+	("quark:limestone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 141, 118]) },
+		sign_material: None,
+}),
+	("quark:limestone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 141, 118]) },
+		sign_material: None,
+}),
+	("quark:limestone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 141, 118]) },
+		sign_material: None,
+}),
+	("quark:limestone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 141, 118]) },
+		sign_material: None,
+}),
+	("quark:lootr_ancient_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:lootr_ancient_trapped_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:lootr_azalea_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:lootr_azalea_trapped_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:lootr_blossom_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:lootr_blossom_trapped_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:magenta_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 65, 110]) },
+		sign_material: None,
+}),
+	("quark:magenta_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:magenta_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 80, 94]) },
+		sign_material: None,
+}),
+	("quark:magenta_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 80, 94]) },
+		sign_material: None,
+}),
+	("quark:magenta_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 80, 94]) },
+		sign_material: None,
+}),
+	("quark:magenta_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 80, 94]) },
+		sign_material: None,
+}),
+	("quark:magnet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 80, 87]) },
+		sign_material: None,
+}),
+	("quark:mangrove_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 54, 52]) },
+		sign_material: None,
+}),
+	("quark:mangrove_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 57, 52]) },
+		sign_material: None,
+}),
+	("quark:midori_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 113, 52]) },
+		sign_material: None,
+}),
+	("quark:midori_block_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 113, 52]) },
+		sign_material: None,
+}),
+	("quark:midori_block_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 113, 52]) },
+		sign_material: None,
+}),
+	("quark:midori_block_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 113, 52]) },
+		sign_material: None,
+}),
+	("quark:midori_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 115, 53]) },
+		sign_material: None,
+}),
+	("quark:monster_box", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 13, 19]) },
+		sign_material: None,
+}),
+	("quark:mossy_cobblestone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 106, 91]) },
+		sign_material: None,
+}),
+	("quark:mossy_cobblestone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 106, 91]) },
+		sign_material: None,
+}),
+	("quark:mossy_cobblestone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 106, 91]) },
+		sign_material: None,
+}),
+	("quark:mossy_cobblestone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 106, 91]) },
+		sign_material: None,
+}),
+	("quark:mossy_cobblestone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 106, 91]) },
+		sign_material: None,
+}),
+	("quark:mud_brick_lattice", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 105, 80]) },
+		sign_material: None,
+}),
+	("quark:mud_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 103, 79]) },
+		sign_material: None,
+}),
+	("quark:myalite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("quark:myalite_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 176, 176]) },
+		sign_material: None,
+}),
+	("quark:myalite_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 176, 176]) },
+		sign_material: None,
+}),
+	("quark:myalite_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 176, 176]) },
+		sign_material: None,
+}),
+	("quark:myalite_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 176, 176]) },
+		sign_material: None,
+}),
+	("quark:myalite_crystal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 255, 255]) },
+		sign_material: None,
+}),
+	("quark:myalite_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 167, 167]) },
+		sign_material: None,
+}),
+	("quark:myalite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("quark:myalite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("quark:myalite_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("quark:nether_wart_sack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 27, 30]) },
+		sign_material: None,
+}),
+	("quark:netherrack_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 38, 38]) },
+		sign_material: None,
+}),
+	("quark:netherrack_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 38, 38]) },
+		sign_material: None,
+}),
+	("quark:netherrack_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 38, 38]) },
+		sign_material: None,
+}),
+	("quark:netherrack_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 38, 38]) },
+		sign_material: None,
+}),
+	("quark:netherrack_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 38, 38]) },
+		sign_material: None,
+}),
+	("quark:orange_blossom_leaf_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 130, 55]) },
+		sign_material: None,
+}),
+	("quark:orange_blossom_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 130, 55]) },
+		sign_material: None,
+}),
+	("quark:orange_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 139, 75]) },
+		sign_material: None,
+}),
+	("quark:orange_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 122, 43]) },
+		sign_material: None,
+}),
+	("quark:orange_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([232, 143, 50]) },
+		sign_material: None,
+}),
+	("quark:orange_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 122, 43]) },
+		sign_material: None,
+}),
+	("quark:orange_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 50, 44]) },
+		sign_material: None,
+}),
+	("quark:orange_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 91, 54]) },
+		sign_material: None,
+}),
+	("quark:orange_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:orange_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 82, 43]) },
+		sign_material: None,
+}),
+	("quark:orange_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 82, 43]) },
+		sign_material: None,
+}),
+	("quark:orange_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 82, 43]) },
+		sign_material: None,
+}),
+	("quark:orange_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 82, 43]) },
+		sign_material: None,
+}),
+	("quark:paper_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 226, 231]) },
+		sign_material: None,
+}),
+	("quark:paper_lantern_sakura", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 169, 171]) },
+		sign_material: None,
+}),
+	("quark:paper_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 52, 5]) },
+		sign_material: None,
+}),
+	("quark:paper_wall_big", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 52, 5]) },
+		sign_material: None,
+}),
+	("quark:paper_wall_sakura", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 52, 5]) },
+		sign_material: None,
+}),
+	("quark:permafrost", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 180, 222]) },
+		sign_material: None,
+}),
+	("quark:permafrost_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 189, 226]) },
+		sign_material: None,
+}),
+	("quark:permafrost_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 189, 226]) },
+		sign_material: None,
+}),
+	("quark:permafrost_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 189, 226]) },
+		sign_material: None,
+}),
+	("quark:permafrost_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 189, 226]) },
+		sign_material: None,
+}),
+	("quark:permafrost_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 189, 226]) },
+		sign_material: None,
+}),
+	("quark:permafrost_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 180, 222]) },
+		sign_material: None,
+}),
+	("quark:permafrost_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 180, 222]) },
+		sign_material: None,
+}),
+	("quark:permafrost_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 180, 222]) },
+		sign_material: None,
+}),
+	("quark:permafrost_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 180, 222]) },
+		sign_material: None,
+}),
+	("quark:pink_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 88, 108]) },
+		sign_material: None,
+}),
+	("quark:pink_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:pink_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 78, 78]) },
+		sign_material: None,
+}),
+	("quark:pink_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 78, 78]) },
+		sign_material: None,
+}),
+	("quark:pink_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 78, 78]) },
+		sign_material: None,
+}),
+	("quark:pink_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 78, 78]) },
+		sign_material: None,
+}),
+	("quark:pipe", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 110, 83]) },
+		sign_material: None,
+}),
+	("quark:polished_calcite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 228, 224]) },
+		sign_material: None,
+}),
+	("quark:polished_calcite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 228, 224]) },
+		sign_material: None,
+}),
+	("quark:polished_calcite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 228, 224]) },
+		sign_material: None,
+}),
+	("quark:polished_calcite_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 228, 224]) },
+		sign_material: None,
+}),
+	("quark:polished_dripstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 115, 97]) },
+		sign_material: None,
+}),
+	("quark:polished_dripstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 115, 97]) },
+		sign_material: None,
+}),
+	("quark:polished_dripstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 115, 97]) },
+		sign_material: None,
+}),
+	("quark:polished_dripstone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 115, 97]) },
+		sign_material: None,
+}),
+	("quark:polished_jasper", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:polished_jasper_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:polished_jasper_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:polished_jasper_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 61, 51]) },
+		sign_material: None,
+}),
+	("quark:polished_limestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 134, 112]) },
+		sign_material: None,
+}),
+	("quark:polished_limestone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 134, 112]) },
+		sign_material: None,
+}),
+	("quark:polished_limestone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 134, 112]) },
+		sign_material: None,
+}),
+	("quark:polished_limestone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 134, 112]) },
+		sign_material: None,
+}),
+	("quark:polished_myalite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		sign_material: None,
+}),
+	("quark:polished_myalite_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		sign_material: None,
+}),
+	("quark:polished_myalite_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		sign_material: None,
+}),
+	("quark:polished_myalite_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		sign_material: None,
+}),
+	("quark:polished_shale", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 101, 105]) },
+		sign_material: None,
+}),
+	("quark:polished_shale_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 101, 105]) },
+		sign_material: None,
+}),
+	("quark:polished_shale_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 101, 105]) },
+		sign_material: None,
+}),
+	("quark:polished_shale_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 101, 105]) },
+		sign_material: None,
+}),
+	("quark:polished_tuff", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 104, 99]) },
+		sign_material: None,
+}),
+	("quark:polished_tuff_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 104, 99]) },
+		sign_material: None,
+}),
+	("quark:polished_tuff_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 104, 99]) },
+		sign_material: None,
+}),
+	("quark:polished_tuff_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 104, 99]) },
+		sign_material: None,
+}),
+	("quark:potato_crate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 145, 68]) },
+		sign_material: None,
+}),
+	("quark:potted_ancient_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 191, 80]) },
+		sign_material: None,
+}),
+	("quark:potted_beetroot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 89, 31]) },
+		sign_material: None,
+}),
+	("quark:potted_berries", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 82, 53]) },
+		sign_material: None,
+}),
+	("quark:potted_blue_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 174, 193]) },
+		sign_material: None,
+}),
+	("quark:potted_carrot", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 117, 33]) },
+		sign_material: None,
+}),
+	("quark:potted_cave_vines", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 118, 43]) },
+		sign_material: None,
+}),
+	("quark:potted_chorus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 120, 125]) },
+		sign_material: None,
+}),
+	("quark:potted_chorus_twist", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 127, 123]) },
+		sign_material: None,
+}),
+	("quark:potted_chorus_weeds", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 176, 146]) },
+		sign_material: None,
+}),
+	("quark:potted_cocoa_bean", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 74, 27]) },
+		sign_material: None,
+}),
+	("quark:potted_glow_lichen_growth", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 139, 123]) },
+		sign_material: None,
+}),
+	("quark:potted_glow_shroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 191, 157]) },
+		sign_material: None,
+}),
+	("quark:potted_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 157, 158]) },
+		sign_material: None,
+}),
+	("quark:potted_lavender_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 134, 176]) },
+		sign_material: None,
+}),
+	("quark:potted_lilac", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 128, 123]) },
+		sign_material: None,
+}),
+	("quark:potted_melon", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 127, 30]) },
+		sign_material: None,
+}),
+	("quark:potted_nether_sprouts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 149, 133]) },
+		sign_material: None,
+}),
+	("quark:potted_nether_wart", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 21, 23]) },
+		sign_material: None,
+}),
+	("quark:potted_orange_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 139, 75]) },
+		sign_material: None,
+}),
+	("quark:potted_peony", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 134, 147]) },
+		sign_material: None,
+}),
+	("quark:potted_pitcher_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 145, 163]) },
+		sign_material: None,
+}),
+	("quark:potted_potato", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 133, 49]) },
+		sign_material: None,
+}),
+	("quark:potted_pumpkin", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 108, 22]) },
+		sign_material: None,
+}),
+	("quark:potted_red_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 88, 84]) },
+		sign_material: None,
+}),
+	("quark:potted_rose", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 53, 12]) },
+		sign_material: None,
+}),
+	("quark:potted_sea_pickle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 98, 36]) },
+		sign_material: None,
+}),
+	("quark:potted_sugar_cane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 188, 95]) },
+		sign_material: None,
+}),
+	("quark:potted_sunflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 145, 35]) },
+		sign_material: None,
+}),
+	("quark:potted_tall_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 150, 151]) },
+		sign_material: None,
+}),
+	("quark:potted_wheat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 153, 76]) },
+		sign_material: None,
+}),
+	("quark:potted_yellow_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 191, 103]) },
+		sign_material: None,
+}),
+	("quark:purple_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 63, 128]) },
+		sign_material: None,
+}),
+	("quark:purple_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:purple_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 72, 93]) },
+		sign_material: None,
+}),
+	("quark:purple_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 72, 93]) },
+		sign_material: None,
+}),
+	("quark:purple_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 72, 93]) },
+		sign_material: None,
+}),
+	("quark:purple_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 72, 93]) },
+		sign_material: None,
+}),
+	("quark:raw_copper_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 114, 87]) },
+		sign_material: None,
+}),
+	("quark:raw_copper_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 114, 87]) },
+		sign_material: None,
+}),
+	("quark:raw_copper_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 114, 87]) },
+		sign_material: None,
+}),
+	("quark:raw_copper_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 114, 87]) },
+		sign_material: None,
+}),
+	("quark:raw_copper_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 114, 87]) },
+		sign_material: None,
+}),
+	("quark:raw_gold_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 177, 45]) },
+		sign_material: None,
+}),
+	("quark:raw_gold_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 177, 45]) },
+		sign_material: None,
+}),
+	("quark:raw_gold_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 177, 45]) },
+		sign_material: None,
+}),
+	("quark:raw_gold_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 177, 45]) },
+		sign_material: None,
+}),
+	("quark:raw_gold_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 177, 45]) },
+		sign_material: None,
+}),
+	("quark:raw_iron_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 144, 116]) },
+		sign_material: None,
+}),
+	("quark:raw_iron_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 144, 116]) },
+		sign_material: None,
+}),
+	("quark:raw_iron_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 144, 116]) },
+		sign_material: None,
+}),
+	("quark:raw_iron_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 144, 116]) },
+		sign_material: None,
+}),
+	("quark:raw_iron_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 144, 116]) },
+		sign_material: None,
+}),
+	("quark:red_blossom_leaf_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 88, 77]) },
+		sign_material: None,
+}),
+	("quark:red_blossom_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 88, 77]) },
+		sign_material: None,
+}),
+	("quark:red_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 88, 84]) },
+		sign_material: None,
+}),
+	("quark:red_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 40, 85]) },
+		sign_material: None,
+}),
+	("quark:red_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 67, 101]) },
+		sign_material: None,
+}),
+	("quark:red_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 40, 85]) },
+		sign_material: None,
+}),
+	("quark:red_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 34, 42]) },
+		sign_material: None,
+}),
+	("quark:red_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 67, 66]) },
+		sign_material: None,
+}),
+	("quark:red_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:red_sandstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 96, 27]) },
+		sign_material: None,
+}),
+	("quark:red_sandstone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 96, 27]) },
+		sign_material: None,
+}),
+	("quark:red_sandstone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 96, 27]) },
+		sign_material: None,
+}),
+	("quark:red_sandstone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 96, 27]) },
+		sign_material: None,
+}),
+	("quark:red_sandstone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 96, 27]) },
+		sign_material: None,
+}),
+	("quark:red_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 48, 40]) },
+		sign_material: None,
+}),
+	("quark:red_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 48, 40]) },
+		sign_material: None,
+}),
+	("quark:red_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 48, 40]) },
+		sign_material: None,
+}),
+	("quark:red_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 48, 40]) },
+		sign_material: None,
+}),
+	("quark:redstone_randomizer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 154, 152]) },
+		sign_material: None,
+}),
+	("quark:rope", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 65, 46]) },
+		sign_material: None,
+}),
+	("quark:rusty_iron_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 106, 102]) },
+		sign_material: None,
+}),
+	("quark:rusty_iron_plate_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 106, 102]) },
+		sign_material: None,
+}),
+	("quark:rusty_iron_plate_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 106, 102]) },
+		sign_material: None,
+}),
+	("quark:rusty_iron_plate_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 106, 102]) },
+		sign_material: None,
+}),
+	("quark:sandstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 199, 150]) },
+		sign_material: None,
+}),
+	("quark:sandstone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 199, 150]) },
+		sign_material: None,
+}),
+	("quark:sandstone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 199, 150]) },
+		sign_material: None,
+}),
+	("quark:sandstone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 199, 150]) },
+		sign_material: None,
+}),
+	("quark:sandstone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 199, 150]) },
+		sign_material: None,
+}),
+	("quark:shale", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 104]) },
+		sign_material: None,
+}),
+	("quark:shale_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 97, 101]) },
+		sign_material: None,
+}),
+	("quark:shale_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 97, 101]) },
+		sign_material: None,
+}),
+	("quark:shale_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 97, 101]) },
+		sign_material: None,
+}),
+	("quark:shale_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 97, 101]) },
+		sign_material: None,
+}),
+	("quark:shale_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 97, 101]) },
+		sign_material: None,
+}),
+	("quark:shale_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 96, 100]) },
+		sign_material: None,
+}),
+	("quark:shale_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 104]) },
+		sign_material: None,
+}),
+	("quark:shale_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 104]) },
+		sign_material: None,
+}),
+	("quark:shale_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 104]) },
+		sign_material: None,
+}),
+	("quark:shale_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 104]) },
+		sign_material: None,
+}),
+	("quark:shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 90, 67]) },
+		sign_material: None,
+}),
+	("quark:shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 90, 67]) },
+		sign_material: None,
+}),
+	("quark:shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 90, 67]) },
+		sign_material: None,
+}),
+	("quark:shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 90, 67]) },
+		sign_material: None,
+}),
+	("quark:smooth_soul_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:smooth_soul_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:smooth_soul_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:smooth_soul_sandstone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:smooth_stone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 167, 167]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 34, 26]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:soul_sandstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 33, 25]) },
+		sign_material: None,
+}),
+	("quark:spruce_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 70, 47]) },
+		sign_material: None,
+}),
+	("quark:spruce_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 76, 52]) },
+		sign_material: None,
+}),
+	("quark:stick_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 87, 30]) },
+		sign_material: None,
+}),
+	("quark:stone_brick_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 151, 98]) },
+		sign_material: None,
+}),
+	("quark:stone_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 152, 99]) },
+		sign_material: None,
+}),
+	("quark:stripped_ancient_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 242, 238]) },
+		sign_material: None,
+}),
+	("quark:stripped_ancient_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 242, 238]) },
+		sign_material: None,
+}),
+	("quark:stripped_ancient_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 242, 238]) },
+		sign_material: None,
+}),
+	("quark:stripped_azalea_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 185, 94]) },
+		sign_material: None,
+}),
+	("quark:stripped_azalea_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 185, 94]) },
+		sign_material: None,
+}),
+	("quark:stripped_azalea_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 185, 94]) },
+		sign_material: None,
+}),
+	("quark:stripped_bamboo_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 170, 79]) },
+		sign_material: None,
+}),
+	("quark:stripped_blossom_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 41, 33]) },
+		sign_material: None,
+}),
+	("quark:stripped_blossom_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 41, 33]) },
+		sign_material: None,
+}),
+	("quark:stripped_blossom_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 41, 33]) },
+		sign_material: None,
+}),
+	("quark:sugar_cane_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 168, 31]) },
+		sign_material: None,
+}),
+	("quark:thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 147, 39]) },
+		sign_material: None,
+}),
+	("quark:thatch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 147, 39]) },
+		sign_material: None,
+}),
+	("quark:thatch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 147, 39]) },
+		sign_material: None,
+}),
+	("quark:thatch_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 147, 39]) },
+		sign_material: None,
+}),
+	("quark:tiny_potato", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 149, 143]) },
+		sign_material: None,
+}),
+	("quark:tuff_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 102, 95]) },
+		sign_material: None,
+}),
+	("quark:tuff_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 102, 95]) },
+		sign_material: None,
+}),
+	("quark:tuff_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 102, 95]) },
+		sign_material: None,
+}),
+	("quark:tuff_bricks_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 102, 95]) },
+		sign_material: None,
+}),
+	("quark:tuff_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 102, 95]) },
+		sign_material: None,
+}),
+	("quark:tuff_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 94, 86]) },
+		sign_material: None,
+}),
+	("quark:vertical_ancient_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 222, 224]) },
+		sign_material: None,
+}),
+	("quark:vertical_azalea_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 172, 89]) },
+		sign_material: None,
+}),
+	("quark:vertical_blossom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 39, 31]) },
+		sign_material: None,
+}),
+	("quark:violet_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 39, 150]) },
+		sign_material: None,
+}),
+	("quark:violet_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 64, 162]) },
+		sign_material: None,
+}),
+	("quark:violet_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 39, 150]) },
+		sign_material: None,
+}),
+	("quark:violet_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 52, 77]) },
+		sign_material: None,
+}),
+	("quark:warped_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 94, 82]) },
+		sign_material: None,
+}),
+	("quark:warped_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 114, 109]) },
+		sign_material: None,
+}),
+	("quark:waxed_black_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 76, 86]) },
+		sign_material: None,
+}),
+	("quark:waxed_blue_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 172, 220]) },
+		sign_material: None,
+}),
+	("quark:waxed_green_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 199, 41]) },
+		sign_material: None,
+}),
+	("quark:waxed_indigo_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 107, 227]) },
+		sign_material: None,
+}),
+	("quark:waxed_orange_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 122, 43]) },
+		sign_material: None,
+}),
+	("quark:waxed_red_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 40, 85]) },
+		sign_material: None,
+}),
+	("quark:waxed_violet_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 39, 150]) },
+		sign_material: None,
+}),
+	("quark:waxed_white_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 193, 195]) },
+		sign_material: None,
+}),
+	("quark:waxed_yellow_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 196, 41]) },
+		sign_material: None,
+}),
+	("quark:white_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 193, 195]) },
+		sign_material: None,
+}),
+	("quark:white_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 210, 212]) },
+		sign_material: None,
+}),
+	("quark:white_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 193, 195]) },
+		sign_material: None,
+}),
+	("quark:white_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 62, 65]) },
+		sign_material: None,
+}),
+	("quark:white_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 151, 151]) },
+		sign_material: None,
+}),
+	("quark:white_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:white_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 174, 153]) },
+		sign_material: None,
+}),
+	("quark:white_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 174, 153]) },
+		sign_material: None,
+}),
+	("quark:white_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 174, 153]) },
+		sign_material: None,
+}),
+	("quark:white_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 174, 153]) },
+		sign_material: None,
+}),
+	("quark:yellow_blossom_leaf_carpet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 180, 70]) },
+		sign_material: None,
+}),
+	("quark:yellow_blossom_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 180, 70]) },
+		sign_material: None,
+}),
+	("quark:yellow_blossom_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 191, 103]) },
+		sign_material: None,
+}),
+	("quark:yellow_corundum", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 196, 41]) },
+		sign_material: None,
+}),
+	("quark:yellow_corundum_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 217, 62]) },
+		sign_material: None,
+}),
+	("quark:yellow_corundum_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 196, 41]) },
+		sign_material: None,
+}),
+	("quark:yellow_crystal_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 68, 43]) },
+		sign_material: None,
+}),
+	("quark:yellow_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 133, 73]) },
+		sign_material: None,
+}),
+	("quark:yellow_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 56, 55]) },
+		sign_material: None,
+}),
+	("quark:yellow_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 131, 41]) },
+		sign_material: None,
+}),
+	("quark:yellow_shingles_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 131, 41]) },
+		sign_material: None,
+}),
+	("quark:yellow_shingles_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 131, 41]) },
+		sign_material: None,
+}),
+	("quark:yellow_shingles_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 131, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:acacia_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:acacia_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 132, 26]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_dandelion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 162, 0]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 176, 73]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 190, 40]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 125, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 127, 78]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_rose", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 43, 13]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 110, 18]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 127, 78]) },
+		sign_material: None,
+}),
+	("regions_unexplored:alpha_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 127, 78]) },
+		sign_material: None,
+}),
+	("regions_unexplored:apple_oak_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 145, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:apple_oak_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 109, 46]) },
+		sign_material: None,
+}),
+	("regions_unexplored:argillite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 108, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:argillite_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ash", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 99, 94]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ash_vent", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 59, 57]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 68, 56]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 90, 67]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 110, 106]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 103, 98]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 118, 113]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 119, 114]) },
+		sign_material: None,
+}),
+	("regions_unexplored:ashen_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 99, 96]) },
+		sign_material: None,
+}),
+	("regions_unexplored:aster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 226, 200]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bamboo_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 144, 36]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bamboo_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 157, 32]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bamboo_log_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 117, 25]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bamboo_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 138, 26]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 191, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 143, 143]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 130, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 125, 61]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 131, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 176, 155]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 162, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:baobab_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 79, 57]) },
+		sign_material: None,
+}),
+	("regions_unexplored:barley", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 168, 98]) },
+		sign_material: None,
+}),
+	("regions_unexplored:barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 125, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:birch_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:birch_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 147, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:black_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 17, 15]) },
+		sign_material: None,
+}),
+	("regions_unexplored:black_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 17, 15]) },
+		sign_material: None,
+}),
+	("regions_unexplored:black_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([21, 17, 15]) },
+		sign_material: None,
+}),
+	("regions_unexplored:black_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 80, 52]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 25, 18]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 56, 20]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([18, 14, 12]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 46, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 52, 20]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([33, 25, 18]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 24, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blackwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([26, 20, 14]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bladed_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 158, 144]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bladed_tall_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 176, 174]) },
+		sign_material: None,
+}),
+	("regions_unexplored:bleeding_heart", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 121, 105]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 191, 252]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 144, 218]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 185, 205]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 236, 235]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 192, 207]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 166, 187]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_bioshroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 180, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 123, 118]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_magnolia_flowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 214, 224]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_magnolia_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 172, 185]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 142, 145]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_magnolia_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 152, 177]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 59, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 59, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 59, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:blue_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 120, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimsprout", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 52, 26]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimsprout_nylium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([34, 18, 12]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 41, 24]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 45, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 46, 23]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_log_magma", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 46, 23]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 48, 31]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 48, 37]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 41, 24]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 31, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brimwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 36, 27]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brown_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 50, 33]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brown_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 50, 33]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brown_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 50, 33]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brown_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 91, 53]) },
+		sign_material: None,
+}),
+	("regions_unexplored:brown_wall_mushroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 116, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cactus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 47, 194]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cattail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 43]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cave_hyssop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 111, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 206, 206]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_pillar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 197, 197]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 206, 206]) },
+		sign_material: None,
+}),
+	("regions_unexplored:chalk_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 206, 206]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cherry_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cherry_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 160, 176]) },
+		sign_material: None,
+}),
+	("regions_unexplored:clover", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 187, 187]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([23, 43, 104]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_earlight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 110, 161]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 30, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_nylium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 59, 187]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_obsidian", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 33, 97]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_roots", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 71, 213]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 41, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([28, 50, 119]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 27, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_webbing", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 66, 201]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cobalt_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([11, 13, 32]) },
+		sign_material: None,
+}),
+	("regions_unexplored:corpse_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 77, 148]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cyan_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 132, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cyan_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 132, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cyan_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 132, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cyan_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 158, 104]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 107, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 126, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 105, 63]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 104, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 107, 63]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 113, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:cypress_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 74, 46]) },
+		sign_material: None,
+}),
+	("regions_unexplored:daisy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 184, 150]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dark_oak_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dark_oak_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 99, 29]) },
+		sign_material: None,
+}),
+	("regions_unexplored:day_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 131, 49]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 78, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 71, 49]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 85, 79]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_pine_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 67, 51]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 72, 52]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_pine_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 74, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 69, 39]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 70, 40]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_steppe_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 116, 100]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 77, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 80, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dead_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 74, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:deepslate_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:deepslate_prismoss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 148, 148]) },
+		sign_material: None,
+}),
+	("regions_unexplored:deepslate_viridescent_nylium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 130, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dirt_placement", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 172, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dorcel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 40, 33]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dropleaf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 133, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dropleaf_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 133, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:duckweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 139, 71]) },
+		sign_material: None,
+}),
+	("regions_unexplored:duskmelon", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 180, 192]) },
+		sign_material: None,
+}),
+	("regions_unexplored:dusktrap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 142, 164]) },
+		sign_material: None,
+}),
+	("regions_unexplored:enchanted_birch_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:enchanted_birch_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 203, 204]) },
+		sign_material: None,
+}),
+	("regions_unexplored:enchanted_birch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 161, 198]) },
+		sign_material: None,
+}),
+	("regions_unexplored:enchanted_birch_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 136, 192]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 98, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 116, 98]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 141, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 138, 37]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 100, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 108, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:eucalyptus_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 141, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:felicia_daisy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 140, 139]) },
+		sign_material: None,
+}),
+	("regions_unexplored:fireweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 114, 110]) },
+		sign_material: None,
+}),
+	("regions_unexplored:flowering_lily_pad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 109, 36]) },
+		sign_material: None,
+}),
+	("regions_unexplored:flowering_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 124, 55]) },
+		sign_material: None,
+}),
+	("regions_unexplored:flowering_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 116, 50]) },
+		sign_material: None,
+}),
+	("regions_unexplored:frozen_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 220, 209]) },
+		sign_material: None,
+}),
+	("regions_unexplored:giant_lily_pad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 124, 43]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glister_bulb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 161, 252]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glister_spire", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 155, 236]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_bloom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 158, 237]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_fern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 149, 241]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_ivy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 161, 252]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_ivy_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 54, 196]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_nylium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 76, 143]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_sprout", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 143, 241]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glistering_wart", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 76, 143]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glowing_blue_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 239, 255]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glowing_green_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 250, 161]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glowing_pink_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([254, 185, 240]) },
+		sign_material: None,
+}),
+	("regions_unexplored:glowing_yellow_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 142, 22]) },
+		sign_material: None,
+}),
+	("regions_unexplored:golden_larch_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 119, 57]) },
+		sign_material: None,
+}),
+	("regions_unexplored:golden_larch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 133, 36]) },
+		sign_material: None,
+}),
+	("regions_unexplored:golden_larch_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 136, 32]) },
+		sign_material: None,
+}),
+	("regions_unexplored:grass_placement", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 172, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:gray_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 96, 95]) },
+		sign_material: None,
+}),
+	("regions_unexplored:gray_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 96, 95]) },
+		sign_material: None,
+}),
+	("regions_unexplored:gray_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 96, 95]) },
+		sign_material: None,
+}),
+	("regions_unexplored:gray_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 124, 98]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 219, 97]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 167, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 203, 88]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 237, 198]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 207, 112]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 202, 87]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_bioshroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 197, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 93, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 93, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 93, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:green_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 139, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hanging_earlight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 74, 218]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hanging_earlight_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 74, 218]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hanging_prismarite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 213, 213]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 151, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hyacinth_bloom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 245, 238]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hyacinth_flowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 226, 210]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hyacinth_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 181, 166]) },
+		sign_material: None,
+}),
+	("regions_unexplored:hyssop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 94, 124]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_beard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 106, 73]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 124, 95]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 109, 80]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 130, 72]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 145, 72]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 122, 93]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 118, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:joshua_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 101, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:jungle_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:jungle_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 88, 18]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 107, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 158, 158]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 106, 71]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 114, 39]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 113, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 102, 71]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_vines", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 116, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_vines_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 127, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 105, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:kapok_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 92, 51]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 138, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 101, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 125, 106]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 126, 55]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 128, 53]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 138, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 142, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:larch_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 78, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:large_prismarite_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 222, 222]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_blue_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 104, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_blue_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 104, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_blue_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 104, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_blue_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 146, 125]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_gray_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 130]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_gray_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 130]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_gray_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 130]) },
+		sign_material: None,
+}),
+	("regions_unexplored:light_gray_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 150, 121]) },
+		sign_material: None,
+}),
+	("regions_unexplored:lime_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 151, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:lime_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 151, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:lime_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 151, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:lime_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 152, 60]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magenta_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 52, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magenta_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 52, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magenta_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 52, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magenta_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 88, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 133, 136]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 187, 187]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 49, 53]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 128, 46]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 143, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 89, 93]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 47, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:magnolia_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 66, 61]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mallow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 141, 38]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mangrove_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mangrove_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 98, 26]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 138, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 151, 151]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 114, 55]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 111, 22]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 116, 22]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 137, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 136, 66]) },
+		sign_material: None,
+}),
+	("regions_unexplored:maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 84, 51]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 91, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 85, 177]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 90, 109]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 82, 141]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 80, 156]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 86, 121]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 90, 126]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mauve_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 79, 50]) },
+		sign_material: None,
+}),
+	("regions_unexplored:meadow_sage", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 139, 168]) },
+		sign_material: None,
+}),
+	("regions_unexplored:medium_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 155, 155]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mossy_stone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 125, 111]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mud_placement", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 172, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mycotoxic_daisy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 222, 113]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mycotoxic_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([230, 184, 7]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mycotoxic_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 141, 0]) },
+		sign_material: None,
+}),
+	("regions_unexplored:mycotoxic_mushrooms", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 201, 120]) },
+		sign_material: None,
+}),
+	("regions_unexplored:oak_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:oak_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 113, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_coneflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 121, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 89, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 84, 30]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_maple_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 85, 30]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 78, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 78, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 78, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:orange_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 119, 56]) },
+		sign_material: None,
+}),
+	("regions_unexplored:overgrown_bone_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 76, 143]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_beard", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 106, 73]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 180, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 128, 128]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 133, 89]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 135, 38]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 149, 38]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 175, 124]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:palm_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 64, 36]) },
+		sign_material: None,
+}),
+	("regions_unexplored:peat_coarse_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 63, 53]) },
+		sign_material: None,
+}),
+	("regions_unexplored:peat_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 70, 60]) },
+		sign_material: None,
+}),
+	("regions_unexplored:peat_farmland", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 74, 63]) },
+		sign_material: None,
+}),
+	("regions_unexplored:peat_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:peat_mud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 56, 45]) },
+		sign_material: None,
+}),
+	("regions_unexplored:peat_podzol", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 55, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 147, 100]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 105, 105]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 127, 84]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_log_transition", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 127, 84]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 89, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 90, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 146, 100]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 149, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 74, 55]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 103, 197]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([217, 80, 166]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 87, 178]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([236, 197, 235]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 113, 186]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 88, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_bioshroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 90, 179]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 124, 105]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_magnolia_flowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 196, 196]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_magnolia_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 150, 124]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 126, 104]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_magnolia_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 129, 114]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 77, 149]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 77, 149]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 77, 149]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pink_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 111, 117]) },
+		sign_material: None,
+}),
+	("regions_unexplored:polished_chalk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 212, 212]) },
+		sign_material: None,
+}),
+	("regions_unexplored:polished_chalk_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 212, 212]) },
+		sign_material: None,
+}),
+	("regions_unexplored:polished_chalk_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 212, 212]) },
+		sign_material: None,
+}),
+	("regions_unexplored:poppy_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 67, 38]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_alpha_dandelion", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 162, 0]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_alpha_rose", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 43, 13]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_alpha_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 110, 18]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_apple_oak_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 109, 46]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_ashen_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 118, 113]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_aster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 226, 200]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_bamboo_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 138, 26]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_baobab_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 125, 61]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_barrel_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 125, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_black_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 80, 52]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_blackwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([35, 46, 19]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_bleeding_heart", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 121, 105]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_blue_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 191, 252]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_blue_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 123, 118]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_blue_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 142, 145]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_blue_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 120, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_brimwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 48, 31]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_brown_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 91, 53]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_cactus_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 47, 194]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_cave_hyssop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 111, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_cobalt_earlight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 110, 161]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_cobalt_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 41, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_corpse_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 124, 115]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_cyan_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 158, 104]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_cypress_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 104, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_daisy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 192, 158]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_day_lily", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 137, 49]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_dead_pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 72, 52]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_dead_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 69, 39]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_dorcel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 40, 33]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_dusktrap", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 128, 162]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_enchanted_birch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 161, 198]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_eucalyptus_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 141, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_felicia_daisy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 138, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_fireweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 109, 122]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_flowering_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 124, 55]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_glister_spire", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 155, 237]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_glistering_bloom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 161, 237]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_golden_larch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 133, 36]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_gray_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 124, 98]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_green_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 219, 97]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_green_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 139, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 151, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_hyssop", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 102, 145]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_joshua_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 130, 72]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_kapok_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 114, 39]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_larch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 126, 55]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_light_blue_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 146, 125]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_light_gray_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 150, 121]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_lime_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 152, 60]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_magenta_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 88, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 128, 46]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_mallow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 141, 38]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 111, 22]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_mauve_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 82, 141]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_meadow_sage", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 137, 162]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_mycotoxic_daisy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([245, 219, 105]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_orange_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 84, 30]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_orange_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 119, 56]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_palm_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 135, 38]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_pine_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 89, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_pink_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 103, 197]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_pink_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 124, 105]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_pink_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 126, 104]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_pink_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 111, 117]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_poppy_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 66, 39]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_purple_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 112, 113]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_purple_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 93, 118]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_red_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 110, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_red_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 48, 28]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_red_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 87, 61]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_redwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 95, 30]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_salmon_poppy_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 108, 74]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_silver_birch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 171, 79]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_small_oak_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 106, 42]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_socotra_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 131, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_tall_blue_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 191, 252]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_tall_cobalt_earlight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 110, 161]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_tall_green_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 219, 97]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_tall_pink_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 103, 197]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_tall_yellow_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 229, 109]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_tsubaki", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 68, 54]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_waratah", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 57, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_white_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 166, 175]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_white_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 167, 136]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_white_trillium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 190, 130]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 104, 60]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_wilting_trillium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 122, 79]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_yellow_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 229, 109]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_yellow_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 148, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:potted_yellow_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 145, 56]) },
+		sign_material: None,
+}),
+	("regions_unexplored:prismarite_cluster", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 216, 216]) },
+		sign_material: None,
+}),
+	("regions_unexplored:prismoss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 148, 148]) },
+		sign_material: None,
+}),
+	("regions_unexplored:prismoss_sprout", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 172, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:purple_coneflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 121, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:purple_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 112, 113]) },
+		sign_material: None,
+}),
+	("regions_unexplored:purple_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 43, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:purple_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 43, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:purple_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 43, 116]) },
+		sign_material: None,
+}),
+	("regions_unexplored:purple_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 93, 118]) },
+		sign_material: None,
+}),
+	("regions_unexplored:raw_redstone_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 3, 3]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 110, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_maple_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 37, 31]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_maple_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 48, 28]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_maple_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 43, 28]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 48, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 48, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 48, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:red_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 87, 61]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redstone_bud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 0, 0]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redstone_bulb", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 34, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 94, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 149, 149]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 70, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 95, 30]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 100, 29]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 85, 69]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 68, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:redwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:saguaro_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 130, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:saguaro_cactus_corner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 130, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:salmon_poppy_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 103, 68]) },
+		sign_material: None,
+}),
+	("regions_unexplored:salmonberry_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 138, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:sand_placement", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 172, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:sandy_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 189, 145]) },
+		sign_material: None,
+}),
+	("regions_unexplored:sandy_tall_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 180, 135]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silt_coarse_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 127, 78]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silt_dirt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 131, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silt_farmland", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 138, 82]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silt_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silt_mud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 84, 53]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silt_podzol", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 83, 52]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silver_birch_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silver_birch_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silver_birch_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 203, 204]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silver_birch_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 171, 79]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silver_birch_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 169, 50]) },
+		sign_material: None,
+}),
+	("regions_unexplored:silver_birch_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 193, 178]) },
+		sign_material: None,
+}),
+	("regions_unexplored:small_desert_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 93, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:small_oak_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 96, 56]) },
+		sign_material: None,
+}),
+	("regions_unexplored:small_oak_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 106, 42]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 118, 72]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 155, 154]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 74, 45]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 131, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 138, 57]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 116, 71]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 101, 58]) },
+		sign_material: None,
+}),
+	("regions_unexplored:socotra_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 93, 72]) },
+		sign_material: None,
+}),
+	("regions_unexplored:spanish_moss", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 135, 91]) },
+		sign_material: None,
+}),
+	("regions_unexplored:spanish_moss_plant", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 131, 87]) },
+		sign_material: None,
+}),
+	("regions_unexplored:spruce_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:spruce_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 67, 41]) },
+		sign_material: None,
+}),
+	("regions_unexplored:steppe_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 148, 148]) },
+		sign_material: None,
+}),
+	("regions_unexplored:steppe_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 148, 148]) },
+		sign_material: None,
+}),
+	("regions_unexplored:steppe_tall_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 156, 158]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stone_bud", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 172, 172]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stone_grass_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_bamboo_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 188, 94]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_baobab_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 142, 112]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_baobab_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 131, 102]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_blackwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([15, 12, 10]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_blackwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 15, 12]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_blue_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 159, 180]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_blue_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 174, 194]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_brimwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 47, 25]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_brimwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 31, 23]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_cobalt_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 32, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_cobalt_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([15, 30, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_cypress_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 111, 64]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_cypress_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 116, 63]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_dead_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 85, 80]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_dead_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 77, 73]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_eucalyptus_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 107, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_eucalyptus_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 109, 82]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_green_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 185, 76]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_green_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 194, 83]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_joshua_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 115, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_joshua_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 115, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_kapok_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 107, 75]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_kapok_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 118, 88]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_larch_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 134, 114]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_larch_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 122, 101]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_magnolia_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 42, 50]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_magnolia_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 37, 45]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_maple_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 131, 62]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_maple_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 128, 59]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_mauve_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 94, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_mauve_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 93, 127]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_palm_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 151, 102]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_palm_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 163, 112]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_pine_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 135, 86]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_pine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 129, 78]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_pink_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 78, 163]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_pink_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 83, 165]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_redwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 69, 47]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_redwood_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 69, 48]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_small_oak_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 122, 71]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_socotra_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 60, 33]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_socotra_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 15, 6]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 172, 149]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_willow_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 154, 129]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_yellow_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 163, 73]) },
+		sign_material: None,
+}),
+	("regions_unexplored:stripped_yellow_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 164, 78]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tall_blue_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 168, 251]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tall_cobalt_earlight", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 116, 164]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tall_green_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 209, 79]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tall_hyacinth_stock", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 245, 238]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tall_pink_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 99, 194]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tall_yellow_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([253, 224, 111]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tassel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 245, 239]) },
+		sign_material: None,
+}),
+	("regions_unexplored:tsubaki", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 71, 52]) },
+		sign_material: None,
+}),
+	("regions_unexplored:viridescent_nylium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 130, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:volcanic_ash", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 34, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:waratah", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 57, 21]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_magnolia_flowers", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 239, 242]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_magnolia_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 191, 175]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_magnolia_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 166, 175]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_magnolia_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 189, 199]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 183, 182]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 183, 182]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 183, 182]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 167, 136]) },
+		sign_material: None,
+}),
+	("regions_unexplored:white_trillium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 190, 130]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_branch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 151, 134]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 122, 122]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 157, 136]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 104, 60]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_shrub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 118, 63]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 152, 134]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 132]) },
+		sign_material: None,
+}),
+	("regions_unexplored:willow_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 97, 77]) },
+		sign_material: None,
+}),
+	("regions_unexplored:wilting_trillium", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 122, 79]) },
+		sign_material: None,
+}),
+	("regions_unexplored:windswept_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 186, 186]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 229, 109]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 142, 22]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 176, 83]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_hyphae", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 229, 195]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_stem", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 183, 109]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 174, 81]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_bioshroom_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 175, 85]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 148, 70]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_painted_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 125, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_painted_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 125, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_painted_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 125, 44]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_snowbelle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 145, 56]) },
+		sign_material: None,
+}),
+	("regions_unexplored:yellow_wall_bioshroom", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 172, 33]) },
+		sign_material: None,
+}),
+	("relics:researching_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 63, 18]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:blanketflower_1_flower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 136, 61]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:blanketflower_double", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 136, 61]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:blanketflower_quad", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 136, 61]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:blanketflower_triple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 136, 61]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:blue_frost_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 163, 124]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:blue_liverwort", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 165, 135]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:butterfly_bush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 119, 89]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:candy_mountain_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 138, 76]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:fireweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 148, 100]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:golden_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 175, 80]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:halloween_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 74, 26]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:halloween_hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 65, 28]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:halloween_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 78, 50]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:halloween_pansy_basket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 53, 54]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 169, 92]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:lavender_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 164, 104]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:lupine_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 162, 126]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:lupine_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 188, 134]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:manhattan_lights_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 149, 108]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:orange_crown_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 176, 92]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:orange_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 133, 43]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:panola_pink_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 156, 100]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:peach_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 172, 95]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:pink_crown_cactus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 190, 122]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:pink_hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 151, 84]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:pink_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 122, 74]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:purple_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 147, 94]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:purple_hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 154, 100]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:purple_liverwort", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 154, 131]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:purple_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 146, 137]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:purple_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 103, 84]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:red_hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 75, 27]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:red_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 99, 36]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:sky_blue_lupine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 168, 135]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:sunrise_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 145, 73]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:sunset_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 157, 67]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:twinflower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 127, 81]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:white_foxglove", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 167, 94]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:white_hydrangea", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 171, 81]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:white_liverwort", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 177, 125]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:white_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 159, 124]) },
+		sign_material: None,
+}),
+	("serene_shrubbery:yellow_pansies", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 171, 60]) },
+		sign_material: None,
+}),
+	("sereneseasons:season_sensor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 98, 81]) },
+		sign_material: None,
+}),
+	("structure_gel:blue_gel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 0, 238]) },
+		sign_material: None,
+}),
+	("structure_gel:cyan_gel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 186, 186]) },
+		sign_material: None,
+}),
+	("structure_gel:data_handler", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 61, 62]) },
+		sign_material: None,
+}),
+	("structure_gel:green_gel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 238, 0]) },
+		sign_material: None,
+}),
+	("structure_gel:orange_gel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([238, 137, 0]) },
+		sign_material: None,
+}),
+	("structure_gel:red_gel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([238, 0, 0]) },
+		sign_material: None,
+}),
+	("structure_gel:yellow_gel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 238, 0]) },
+		sign_material: None,
+}),
+	("supplementaries:ash", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 115, 107]) },
+		sign_material: None,
+}),
+	("supplementaries:ash_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 105, 95]) },
+		sign_material: None,
+}),
+	("supplementaries:ash_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 105, 95]) },
+		sign_material: None,
+}),
+	("supplementaries:ash_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 105, 95]) },
+		sign_material: None,
+}),
+	("supplementaries:ash_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 105, 95]) },
+		sign_material: None,
+}),
+	("supplementaries:ashen_basalt", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 115, 107]) },
+		sign_material: None,
+}),
+	("supplementaries:awning", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 158, 130]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 120, 110]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 62, 73]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 97, 68]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 129, 122]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_dark_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 83, 74]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 83, 74]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 132, 101]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([177, 188, 178]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 130, 118]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 158, 43]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 109, 145]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 141, 90]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 150, 143]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 61, 90]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 118, 100]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 179, 166]) },
+		sign_material: None,
+}),
+	("supplementaries:awning_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 153, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:bamboo_spikes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 136, 87]) },
+		sign_material: None,
+}),
+	("supplementaries:bellows", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 35, 22]) },
+		sign_material: None,
+}),
+	("supplementaries:blackstone_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 72, 68]) },
+		sign_material: None,
+}),
+	("supplementaries:blackstone_tile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 34, 40]) },
+		sign_material: None,
+}),
+	("supplementaries:blackstone_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 34, 40]) },
+		sign_material: None,
+}),
+	("supplementaries:blackstone_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 34, 40]) },
+		sign_material: None,
+}),
+	("supplementaries:blackstone_tile_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 34, 40]) },
+		sign_material: None,
+}),
+	("supplementaries:blaze_rod", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 164, 54]) },
+		sign_material: None,
+}),
+	("supplementaries:bubble_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 207, 227]) },
+		sign_material: None,
+}),
+	("supplementaries:cage", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 65]) },
+		sign_material: None,
+}),
+	("supplementaries:cannon", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 36, 32]) },
+		sign_material: None,
+}),
+	("supplementaries:cannonball", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 61, 73]) },
+		sign_material: None,
+}),
+	("supplementaries:checker_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 121, 122]) },
+		sign_material: None,
+}),
+	("supplementaries:checker_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 121, 122]) },
+		sign_material: None,
+}),
+	("supplementaries:clock_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 146, 102]) },
+		sign_material: None,
+}),
+	("supplementaries:cog_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 94, 65]) },
+		sign_material: None,
+}),
+	("supplementaries:crank", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 153, 153]) },
+		sign_material: None,
+}),
+	("supplementaries:crystal_display", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 66, 68]) },
+		sign_material: None,
+}),
+	("supplementaries:daub", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 208, 190]) },
+		sign_material: None,
+}),
+	("supplementaries:daub_brace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 126, 102]) },
+		sign_material: None,
+}),
+	("supplementaries:daub_cross_brace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 110, 85]) },
+		sign_material: None,
+}),
+	("supplementaries:daub_frame", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 145, 123]) },
+		sign_material: None,
+}),
+	("supplementaries:deepslate_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 87, 79]) },
+		sign_material: None,
+}),
+	("supplementaries:doormat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 93, 54]) },
+		sign_material: None,
+}),
+	("supplementaries:edelwood_stick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
+		sign_material: None,
+}),
+	("supplementaries:end_stone_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 194, 157]) },
+		sign_material: None,
+}),
+	("supplementaries:faucet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 69, 69]) },
+		sign_material: None,
+}),
+	("supplementaries:feather_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 185, 178]) },
+		sign_material: None,
+}),
+	("supplementaries:fine_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 73, 48]) },
+		sign_material: None,
+}),
+	("supplementaries:fine_wood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 73, 48]) },
+		sign_material: None,
+}),
+	("supplementaries:fine_wood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 73, 48]) },
+		sign_material: None,
+}),
+	("supplementaries:fire_pit", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 88, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flag_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:flax_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 99, 41]) },
+		sign_material: None,
+}),
+	("supplementaries:flint_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 43, 41]) },
+		sign_material: None,
+}),
+	("supplementaries:fodder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 133, 54]) },
+		sign_material: None,
+}),
+	("supplementaries:globe", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 152, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:globe_sepia", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 152, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:goblet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 130, 126]) },
+		sign_material: None,
+}),
+	("supplementaries:gold_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([223, 173, 53]) },
+		sign_material: None,
+}),
+	("supplementaries:gold_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 140, 136]) },
+		sign_material: None,
+}),
+	("supplementaries:gold_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 179, 60]) },
+		sign_material: None,
+}),
+	("supplementaries:gravel_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 114]) },
+		sign_material: None,
+}),
+	("supplementaries:gunpowder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 219, 219]) },
+		sign_material: None,
+}),
+	("supplementaries:hourglass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 199, 123]) },
+		sign_material: None,
+}),
+	("supplementaries:iron_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 140, 136]) },
+		sign_material: None,
+}),
+	("supplementaries:item_shelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 124, 73]) },
+		sign_material: None,
+}),
+	("supplementaries:jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 226, 230]) },
+		sign_material: None,
+}),
+	("supplementaries:jar_boat", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 226, 230]) },
+		sign_material: None,
+}),
+	("supplementaries:lapis_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 79, 125]) },
+		sign_material: None,
+}),
+	("supplementaries:lapis_bricks_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 79, 125]) },
+		sign_material: None,
+}),
+	("supplementaries:lapis_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 79, 125]) },
+		sign_material: None,
+}),
+	("supplementaries:lapis_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 79, 125]) },
+		sign_material: None,
+}),
+	("supplementaries:lock_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 131, 113]) },
+		sign_material: None,
+}),
+	("supplementaries:lumisene", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([252, 214, 179]) },
+		sign_material: None,
+}),
+	("supplementaries:lunch_basket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 104, 48]) },
+		sign_material: None,
+}),
+	("supplementaries:mob_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 226, 230]) },
+		sign_material: None,
+}),
+	("supplementaries:moving_slidy_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 130]) },
+		sign_material: None,
+}),
+	("supplementaries:moving_slidy_block_source", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 130]) },
+		sign_material: None,
+}),
+	("supplementaries:netherite_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 54, 55]) },
+		sign_material: None,
+}),
+	("supplementaries:netherite_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 50, 50]) },
+		sign_material: None,
+}),
+	("supplementaries:notice_board", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 89, 51]) },
+		sign_material: None,
+}),
+	("supplementaries:pancake", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 114, 43]) },
+		sign_material: None,
+}),
+	("supplementaries:pedestal", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 119, 120]) },
+		sign_material: None,
+}),
+	("supplementaries:planter", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 69, 53]) },
+		sign_material: None,
+}),
+	("supplementaries:potted_flax", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 123, 90]) },
+		sign_material: None,
+}),
+	("supplementaries:present", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 147, 94]) },
+		sign_material: None,
+}),
+	("supplementaries:present_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 95, 56]) },
+		sign_material: None,
+}),
+	("supplementaries:present_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 85, 129]) },
+		sign_material: None,
+}),
+	("supplementaries:present_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 106, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:present_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 149, 144]) },
+		sign_material: None,
+}),
+	("supplementaries:present_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 85, 86]) },
+		sign_material: None,
+}),
+	("supplementaries:present_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 100, 42]) },
+		sign_material: None,
+}),
+	("supplementaries:present_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 197, 217]) },
+		sign_material: None,
+}),
+	("supplementaries:present_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 173, 174]) },
+		sign_material: None,
+}),
+	("supplementaries:present_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 185, 27]) },
+		sign_material: None,
+}),
+	("supplementaries:present_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 121, 203]) },
+		sign_material: None,
+}),
+	("supplementaries:present_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 105, 24]) },
+		sign_material: None,
+}),
+	("supplementaries:present_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 169, 179]) },
+		sign_material: None,
+}),
+	("supplementaries:present_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 38, 174]) },
+		sign_material: None,
+}),
+	("supplementaries:present_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 54, 46]) },
+		sign_material: None,
+}),
+	("supplementaries:present_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 236, 232]) },
+		sign_material: None,
+}),
+	("supplementaries:present_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 202, 87]) },
+		sign_material: None,
+}),
+	("supplementaries:prismarine_rod", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
+		sign_material: None,
+}),
+	("supplementaries:propelplant_cane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
+		sign_material: None,
+}),
+	("supplementaries:pulley_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 40, 18]) },
+		sign_material: None,
+}),
+	("supplementaries:raked_gravel", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 110, 110]) },
+		sign_material: None,
+}),
+	("supplementaries:redstone_illuminator", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 190, 184]) },
+		sign_material: None,
+}),
+	("supplementaries:relayer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 126, 128]) },
+		sign_material: None,
+}),
+	("supplementaries:rope", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:rope_buntings", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:rope_chandelier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:rope_ender_chandelier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:rope_glow_chandelier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:rope_soul_chandelier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
+		sign_material: None,
+}),
+	("supplementaries:rope_tomatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 42, 15]) },
+		sign_material: None,
+}),
+	("supplementaries:sack", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 147, 106]) },
+		sign_material: None,
+}),
+	("supplementaries:safe", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 61, 63]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_ender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_glow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_lever", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_nether_brass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_soul", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_wall_ender", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_wall_glow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_wall_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_wall_nether_brass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:sconce_wall_soul", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		sign_material: None,
+}),
+	("supplementaries:slidy_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 130]) },
+		sign_material: None,
+}),
+	("supplementaries:soap_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([233, 207, 227]) },
+		sign_material: None,
+}),
+	("supplementaries:speaker_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 65, 45]) },
+		sign_material: None,
+}),
+	("supplementaries:spring_launcher", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 64, 59]) },
+		sign_material: None,
+}),
+	("supplementaries:spring_launcher_arm", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 41, 27]) },
+		sign_material: None,
+}),
+	("supplementaries:spring_launcher_head", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 95, 65]) },
+		sign_material: None,
+}),
+	("supplementaries:statue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 110, 110]) },
+		sign_material: None,
+}),
+	("supplementaries:stick", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
+		sign_material: None,
+}),
+	("supplementaries:stick_tomatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 42, 15]) },
+		sign_material: None,
+}),
+	("supplementaries:stone_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 140, 132]) },
+		sign_material: None,
+}),
+	("supplementaries:stone_tile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("supplementaries:stone_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("supplementaries:stone_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("supplementaries:stone_tile_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 109, 109]) },
+		sign_material: None,
+}),
+	("supplementaries:sugar_cube", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 211, 226]) },
+		sign_material: None,
+}),
+	("supplementaries:suspicious_gravel_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 113, 109]) },
+		sign_material: None,
+}),
+	("supplementaries:tater_in_a_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 226, 230]) },
+		sign_material: None,
+}),
+	("supplementaries:timber_brace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 69, 42]) },
+		sign_material: None,
+}),
+	("supplementaries:timber_cross_brace", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 69, 42]) },
+		sign_material: None,
+}),
+	("supplementaries:timber_frame", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 69, 42]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 147, 94]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_black", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 95, 56]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 85, 129]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_brown", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 106, 82]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_cyan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 149, 144]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 85, 86]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_green", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 100, 42]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_light_blue", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 197, 217]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_light_gray", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 173, 174]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_lime", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 185, 27]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_magenta", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 121, 203]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 105, 24]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_pink", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 169, 179]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_purple", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 38, 174]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_red", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 54, 46]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_white", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([229, 236, 232]) },
+		sign_material: None,
+}),
+	("supplementaries:trapped_present_yellow", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 202, 87]) },
+		sign_material: None,
+}),
+	("supplementaries:turn_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 98, 75]) },
+		sign_material: None,
+}),
+	("supplementaries:urn", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 72, 46]) },
+		sign_material: None,
+}),
+	("supplementaries:wicker_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 108, 63]) },
+		sign_material: None,
+}),
+	("supplementaries:wild_flax", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 111, 61]) },
+		sign_material: None,
+}),
+	("supplementaries:wind_vane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 125, 124]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 136, 148]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 135, 146]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 135, 147]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([27, 135, 147]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 98, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 98, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 98, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:acan_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 98, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:beachgrass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 124, 72]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:beachgrass_thatch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 103, 62]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:beachgrass_thatch_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 103, 62]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:beachgrass_thatch_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 103, 62]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 91, 55]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:black_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 36, 42]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:blue_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 121, 182]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:blue_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 167, 175]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:blue_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 167, 175]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:boiled_pickerelweed_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 82, 106]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:brain_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 91, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:brain_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 91, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:brain_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 91, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:brain_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 91, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 42, 50]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 39, 47]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 37, 43]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([37, 37, 43]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 87, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 87, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 87, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:branch_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 87, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:brown_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 98, 79]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:bubble_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 83, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:bubble_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 83, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:bubble_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 83, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:bubble_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 83, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_acan_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 99, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_brain_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 93, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_branch_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 90, 89]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_bubble_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 87, 99]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_chrome_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 97, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 96, 92]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_dead_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 97, 94]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_driftwood_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 93, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_elder_prismarine_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 99, 95]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_finger_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 94, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_fire_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 88, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_horn_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 103, 87]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_moss_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 96, 85]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_petal_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 102, 105]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_pillow_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 103, 100]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_prismarine_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 103, 99]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_river_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 80, 59]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_rock_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 93, 88]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_scute_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 143, 63]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_silk_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 92, 103]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_star_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 104, 88]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_tooth_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 225, 222]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chiseled_tube_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 93, 102]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 107, 121]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 110, 125]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 109, 121]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 109, 121]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 95]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 95]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 95]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:chrome_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 95]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 92, 89]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 92, 89]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 92, 89]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 92, 89]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:cyan_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 162, 163]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_acan_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 114, 111]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_acan_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 111, 108]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_acan_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 112, 109]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_acan_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 112, 109]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_branch_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 118, 115]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_branch_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 116, 112]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_branch_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 112, 109]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_branch_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 112, 109]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_chrome_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 115, 111]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_chrome_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 115]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_chrome_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_chrome_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 117, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 92]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 92]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 92]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 95, 92]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_finger_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 117, 113]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_finger_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 120, 117]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_finger_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 117, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_finger_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 117, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_moss_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 113, 110]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_moss_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 119, 115]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_moss_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 113, 110]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_moss_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 113, 110]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_petal_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 115]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_petal_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_petal_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_petal_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 118, 114]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_pillow_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 130, 126]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_pillow_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 116, 113]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_pillow_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 124, 120]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_pillow_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 124, 120]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_rock_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 122, 118]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_rock_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 123, 119]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_rock_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 120, 117]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_rock_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 120, 117]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_silk_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 125, 121]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_silk_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 115, 112]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_silk_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 120, 116]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_silk_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 120, 116]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_star_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 107, 104]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_star_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 113, 110]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_star_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 110, 107]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:dead_star_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 110, 107]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 79, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 95, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 92, 83]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 78, 70]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 95, 85]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 94, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 79, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 90, 79]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 95, 85]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:driftwood_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_eye", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 149, 130]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 141, 129]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 138, 126]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 142, 130]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coral_shower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 140, 128]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 142, 130]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 98, 94]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 98, 94]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 98, 94]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:elder_prismarine_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 98, 94]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:embedded_ammonite", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 115, 115]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([225, 95, 2]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 99, 4]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 96, 3]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([224, 96, 3]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 92, 77]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 92, 77]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 92, 77]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:finger_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 92, 77]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:fire_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 84, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:fire_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 84, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:fire_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 84, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:fire_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 84, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:flowering_rush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 177, 147]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:glass_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 215, 218]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:glass_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 201, 208]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:gray_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 100, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:green_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 150, 91]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:green_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 173, 113]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:green_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 173, 113]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:horn_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 103, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:horn_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 103, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:horn_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 103, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:horn_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 103, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelp_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 142, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 117, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 115, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 115, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 115, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 115, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 117, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 117, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_tile_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 117, 70]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_tile_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 117, 70]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_tile_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 117, 70]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 117, 70]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_cobblestone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 117, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_stone_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 116, 78]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_stone_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 116, 78]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_stone_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 116, 78]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:kelpy_stone_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 116, 78]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:light_blue_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 179, 184]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:light_gray_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 154, 154]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:lime_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 181, 76]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:luminous_prismarine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 188, 166]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:luminous_prismarine_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 188, 166]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:luminous_prismarine_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 188, 166]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:magenta_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 75, 140]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 101, 28]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 105, 28]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 29]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 100, 29]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 94, 80]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 94, 80]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 94, 80]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:moss_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 94, 80]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:mulberry_jam_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([246, 110, 133]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:mulberry_punnet", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 71, 86]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:mulberry_vine", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 124, 116]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:orange_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 125, 49]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:orange_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 126, 96]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:orange_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 126, 96]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 165, 222]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 164, 221]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 169, 223]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 169, 223]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 101, 106]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 101, 106]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 101, 106]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:petal_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 101, 106]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pickerelweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 122, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pickerelweed_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 123, 214]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 217, 213]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 206, 202]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 213, 209]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([216, 213, 209]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 103, 100]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 103, 100]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 103, 100]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pillow_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 103, 100]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pink_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 113, 143]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pink_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 112, 147]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pink_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 112, 147]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:pink_searocket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 153, 140]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:potted_pickerelweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 124, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:potted_pink_searocket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 154, 141]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:potted_white_searocket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 172, 139]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 179, 171]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 176, 167]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 180, 171]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coral_shower", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 177, 171]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 180, 171]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 102, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 102, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 102, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 102, 98]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:prismarine_rod_bundle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 132, 117]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:purple_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 79, 156]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:purple_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 110, 164]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:purple_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 110, 164]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:red_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 65, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:red_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 105, 108]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:red_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 105, 108]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_beehive", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 59]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_boards", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 61]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_bookshelf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 77, 54]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 82, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 91, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_ladder", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 81, 62]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 139, 130]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 139, 130]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 79, 69]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_sapling", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 95, 59]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 76, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_wall_hanging_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 91, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_wall_sign", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:river_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 79, 69]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 92, 66]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 95, 68]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 89, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 89, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 90, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 90, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 90, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:rock_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 90, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 157, 66]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_pavement", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 143, 63]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_pavement_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 143, 63]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_pavement_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 143, 63]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_pavement_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 143, 63]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_shingle_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 146, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_shingle_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 146, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_shingle_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 146, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:scute_shingles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 146, 64]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 83, 200]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 70, 186]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 77, 196]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 77, 196]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 89, 103]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 89, 103]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 89, 103]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:silk_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 89, 103]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coral", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 176, 33]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coral_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 185, 38]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coral_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 180, 36]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coral_wall_fan", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 180, 36]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 104, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 104, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 104, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:star_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 104, 84]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:stripped_driftwood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 95, 85]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:stripped_driftwood_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 95, 85]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:stripped_river_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 91, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:stripped_river_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 91, 73]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tall_beachgrass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 116, 68]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tall_pickerelweed", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 121, 149]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 231, 229]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_brick_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 228, 225]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_brick_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 228, 225]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_brick_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 228, 225]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_bricks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 228, 225]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 228, 226]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 205, 213]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 226, 224]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 226, 224]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_tiles", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 226, 224]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_trapdoor", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 218, 216]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tooth_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 226, 224]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:trapped_driftwood_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 92, 82]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:trapped_river_chest", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 81, 60]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tube_coralstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 90, 102]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tube_coralstone_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 90, 102]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tube_coralstone_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 90, 102]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:tube_coralstone_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 90, 102]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:white_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 217, 218]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:white_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 163, 157]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:white_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 163, 157]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:white_searocket", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 172, 141]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:yellow_bedroll", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 162, 48]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:yellow_jelly_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 156, 97]) },
+		sign_material: None,
+}),
+	("upgrade_aquatic:yellow_jelly_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 156, 97]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:acacia_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 93, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:acacia_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 93, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:birch_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 181, 125]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:birch_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 181, 125]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 45, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 58, 147]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 72, 43]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cherry_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 182, 176]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cherry_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 182, 176]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:crimson_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 52, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:crimson_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 52, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([18, 134, 135]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:dark_oak_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 47, 23]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:dark_oak_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 47, 23]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 107, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:jungle_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 122, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:jungle_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 122, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 154, 188]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 135, 130]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 172, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 67, 163]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:mangrove_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 56, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:mangrove_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 56, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:oak_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 129, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:oak_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 129, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_black_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 44, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_blue_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 143]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_brown_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 70, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_cyan_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 131, 131]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_gray_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 66, 69]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_green_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 104, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_light_blue_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 150, 183]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_light_gray_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 131, 127]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_lime_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 167, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_magenta_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 65, 159]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_orange_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 107, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_pink_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([198, 116, 143]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_purple_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 41, 155]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_red_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 38, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_white_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 214, 214]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:open_yellow_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 181, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 110, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 120, 147]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 43, 159]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:spruce_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 89, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:spruce_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 89, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:warped_desk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 115, 107]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:warped_desk_drawer", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 115, 107]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 220, 220]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_curtain", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 186, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_fabric_desk_lamp", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:black_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 50, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:black_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:blue_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 103]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:blue_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bone_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 190, 167]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bone_pile_block", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 192, 168]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:brazier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 152, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:brown_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 68, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:brown_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_acacia_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 91, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_birch_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 204, 197]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_crimson_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 25, 29]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_dark_oak_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 44, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_jungle_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 64, 23]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_lapidified_jungle_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 88, 55]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_mangrove_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 62, 39]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_oak_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 79, 47]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_spruce_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 35, 15]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_acacia_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 91, 58]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_birch_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 169, 112]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_crimson_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 56, 89]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_dark_oak_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 76, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_jungle_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 132, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_mangrove_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 52, 47]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_oak_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 143, 85]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_spruce_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 88, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_stripped_warped_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 149, 146]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:bundled_warped_posts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 55, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cyan_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 86, 95]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cyan_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:doused_soul_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 70, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:doused_soul_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 70, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:doused_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 70, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:doused_wall_torch", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 70, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:dungeon_door", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 64]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:dungeon_door_leaf", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 64]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:gray_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 68, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:gray_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:green_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 86, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:green_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:hanging_vines", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 126, 126]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 145, 73]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_button", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_fence", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_fence_gate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_log", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 93, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_planks", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_pressure_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lapidified_jungle_wood", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 93, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:light_blue_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 95, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:light_blue_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:light_gray_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 95, 95]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:light_gray_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lime_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 112, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lime_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:magenta_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 68, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:magenta_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 76, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:orange_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 86, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:orange_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:paper_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 52, 0]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:pink_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 86, 99]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:pink_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:purple_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 63, 103]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:purple_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:red_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 59, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:red_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:soul_brazier", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 152, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:special_spawner", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 60, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:unlit_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 57, 73]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:unlit_soul_lantern", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 64, 81]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:white_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 130, 130]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:white_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:yellow_metal_framed_glass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 121, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:yellow_metal_framed_glass_pane", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("waystones:black_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:blue_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:brown_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:cyan_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:gray_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:green_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:light_blue_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:light_gray_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:lime_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:magenta_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:mossy_waystone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 121, 100]) },
+		sign_material: None,
+}),
+	("waystones:orange_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:pink_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:portstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:purple_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:red_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:sandy_waystone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 210, 165]) },
+		sign_material: None,
+}),
+	("waystones:sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:warp_plate", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:waystone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:white_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
+	("waystones:yellow_sharestone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 135, 134]) },
+		sign_material: None,
+}),
 ];
