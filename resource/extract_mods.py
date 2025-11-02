@@ -137,18 +137,18 @@ class ModExtractor:
 
         return None
 
-    def extract_texture_from_model(
+    def collect_model_textures(
         self,
         jar: zipfile.ZipFile,
         model_path: str,
         visited: Optional[Set[str]] = None
-    ) -> Optional[str]:
-        """Extract texture path from model, resolving parent models recursively."""
+    ) -> Dict[str, str]:
+        """Collect all textures from model and its parents."""
         if visited is None:
             visited = set()
 
         if not model_path or model_path in visited:
-            return None
+            return {}
 
         visited.add(model_path)
 
@@ -163,40 +163,75 @@ class ModExtractor:
         model_file = f'assets/{namespace}/models/{path}.json'
 
         if model_file not in jar.namelist():
-            return None
+            return {}
 
         try:
             model = json.loads(jar.read(model_file))
         except Exception as e:
             self.log(f"Failed to parse model {model_file}: {e}")
-            return None
+            return {}
 
-        # Collect textures from parent
+        # Collect textures from parent first (so child can override)
         textures = {}
         if 'parent' in model:
-            parent_texture = self.extract_texture_from_model(jar, model['parent'], visited)
-            if parent_texture:
-                textures['parent'] = parent_texture
+            parent_textures = self.collect_model_textures(jar, model['parent'], visited)
+            textures.update(parent_textures)
 
         # Update with current model textures
         if 'textures' in model:
             textures.update(model['textures'])
 
-        # Priority order for top-down view
-        for key in ['top', 'up', 'all', 'north', 'side', 'texture']:
-            if key in textures:
-                texture_path = textures[key]
-                # Remove namespace if present
-                if ':' in texture_path:
-                    return texture_path.split(':', 1)[1]
-                return texture_path
+        return textures
 
-        # Return first available texture
-        if textures:
-            first = next(iter(textures.values()))
-            if ':' in first:
-                return first.split(':', 1)[1]
-            return first
+    def resolve_texture_variable(self, textures: Dict[str, str], texture_path: str, depth: int = 0) -> Optional[str]:
+        """Resolve texture variable references like #cross or #particle."""
+        if depth > 10:  # Prevent infinite loops
+            return None
+
+        if not texture_path:
+            return None
+
+        # If texture starts with #, it's a variable reference
+        if texture_path.startswith('#'):
+            var_name = texture_path[1:]  # Remove the #
+            if var_name in textures:
+                # Recursively resolve in case the variable points to another variable
+                return self.resolve_texture_variable(textures, textures[var_name], depth + 1)
+            return None
+
+        # It's a real texture path
+        return texture_path
+
+    def extract_texture_from_model(
+        self,
+        jar: zipfile.ZipFile,
+        model_path: str,
+        visited: Optional[Set[str]] = None
+    ) -> Optional[str]:
+        """Extract texture path from model, resolving parent models and texture variables."""
+        # Collect all textures from model hierarchy
+        textures = self.collect_model_textures(jar, model_path, visited)
+
+        if not textures:
+            return None
+
+        # Priority order for top-down view
+        for key in ['top', 'up', 'all', 'north', 'side', 'texture', 'particle', 'cross']:
+            if key in textures:
+                resolved = self.resolve_texture_variable(textures, textures[key])
+                if resolved:
+                    # Remove namespace if present
+                    if ':' in resolved:
+                        return resolved.split(':', 1)[1]
+                    return resolved
+
+        # Try to resolve any texture
+        for texture_path in textures.values():
+            resolved = self.resolve_texture_variable(textures, texture_path)
+            if resolved and not resolved.startswith('#'):
+                if ':' in resolved:
+                    return resolved.split(':', 1)[1]
+                return resolved
 
         return None
 

@@ -11930,6 +11930,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 102, 52]) },
 		sign_material: None,
 }),
+	("atmospheric:blood_orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 62, 44]) },
+		sign_material: None,
+}),
 	("atmospheric:blood_orange_crate", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 82, 54]) },
 		sign_material: None,
@@ -12274,6 +12278,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 55, 51]) },
 		sign_material: None,
 }),
+	("atmospheric:hot_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 111, 33]) },
+		sign_material: None,
+}),
 	("atmospheric:hot_wall_monkey_brush", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 111, 33]) },
 		sign_material: None,
@@ -12570,6 +12578,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 43, 46]) },
 		sign_material: None,
 }),
+	("atmospheric:orange", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 109, 24]) },
+		sign_material: None,
+}),
 	("atmospheric:orange_crate", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 114, 41]) },
 		sign_material: None,
@@ -12858,6 +12870,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 84, 68]) },
 		sign_material: None,
 }),
+	("atmospheric:scalding_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 95, 40]) },
+		sign_material: None,
+}),
 	("atmospheric:scalding_wall_monkey_brush", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 95, 40]) },
 		sign_material: None,
@@ -13004,6 +13020,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("atmospheric:trapped_yucca_chest", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 95, 79]) },
+		sign_material: None,
+}),
+	("atmospheric:warm_monkey_brush", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 116, 41]) },
 		sign_material: None,
 }),
 	("atmospheric:warm_wall_monkey_brush", ConstBlockType { 
@@ -13171,7 +13191,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("beachparty:coconut_cocktail", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 38, 25]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 217, 196]) },
 		sign_material: None,
 }),
 	("beachparty:hanging_coconut", ConstBlockType { 
@@ -13203,7 +13223,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("beachparty:palm_bar_stool", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 172, 216]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 155, 71]) },
 		sign_material: None,
 }),
 	("beachparty:palm_button", ConstBlockType { 
@@ -13283,7 +13303,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("beachparty:palm_torch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 48]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 160, 80]) },
 		sign_material: None,
 }),
 	("beachparty:palm_trapdoor", ConstBlockType { 
@@ -13299,7 +13319,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("beachparty:palm_wall_torch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([243, 165, 48]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 160, 80]) },
 		sign_material: None,
 }),
 	("beachparty:palm_wood", ConstBlockType { 
@@ -14111,6 +14131,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("betterend:smaragdant_crystal_bricks_stairs", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 148, 130]) },
+		sign_material: None,
+}),
+	("betterend:smaragdant_crystal_bricks_wall", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([0, 148, 130]) },
 		sign_material: None,
 }),
@@ -16646,6 +16670,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 43, 34]) },
 		sign_material: None,
 }),
+	("biomesoplenty:flowering_oak_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 143, 144]) },
+		sign_material: None,
+}),
 	("biomesoplenty:flowering_oak_sapling", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 125, 65]) },
 		sign_material: None,
@@ -17090,6 +17118,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 151, 41]) },
 		sign_material: None,
 }),
+	("biomesoplenty:orange_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 65, 28]) },
+		sign_material: None,
+}),
 	("biomesoplenty:orange_maple_leaves", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 57, 25]) },
 		sign_material: None,
@@ -17216,6 +17248,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("biomesoplenty:pine_hanging_sign", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 121, 61]) },
+		sign_material: None,
+}),
+	("biomesoplenty:pine_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 150, 149]) },
 		sign_material: None,
 }),
 	("biomesoplenty:pine_log", ConstBlockType { 
@@ -17350,10 +17386,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 72, 47]) },
 		sign_material: None,
 }),
-	("biomesoplenty:potted_pink_daffodil", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 133, 156]) },
-		sign_material: None,
-}),
 	("biomesoplenty:potted_pink_hibiscus", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 137, 77]) },
 		sign_material: None,
@@ -17416,6 +17448,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("biomesoplenty:rainbow_birch_sapling", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 158, 102]) },
+		sign_material: None,
+}),
+	("biomesoplenty:red_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 50, 48]) },
 		sign_material: None,
 }),
 	("biomesoplenty:red_maple_leaves", ConstBlockType { 
@@ -17908,6 +17944,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("biomesoplenty:wispjelly", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 183, 180]) },
+		sign_material: None,
+}),
+	("biomesoplenty:yellow_maple_leaf_pile", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 108, 0]) },
 		sign_material: None,
 }),
 	("biomesoplenty:yellow_maple_leaves", ConstBlockType { 
@@ -18750,6 +18790,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([25, 17, 41]) },
 		sign_material: None,
 }),
+	("cataclysm:pointed_icicle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 233, 255]) },
+		sign_material: None,
+}),
 	("cataclysm:polished_azure_seastone", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 207, 205]) },
 		sign_material: None,
@@ -18843,7 +18887,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:asparagus_soup", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 69, 43]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 63, 26]) },
 		sign_material: None,
 }),
 	("crockpot:asparaguses", ConstBlockType { 
@@ -18851,43 +18895,39 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:avaj", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 160, 172]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 120, 131]) },
 		sign_material: None,
 }),
 	("crockpot:bacon_eggs", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 139, 125]) },
-		sign_material: None,
-}),
-	("crockpot:birdcage", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([222, 176, 61]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 131, 92]) },
 		sign_material: None,
 }),
 	("crockpot:bone_soup", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 124, 94]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 119, 91]) },
 		sign_material: None,
 }),
 	("crockpot:bone_stew", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 146, 154]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 109, 118]) },
 		sign_material: None,
 }),
 	("crockpot:breakfast_skillet", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 104, 95]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 98, 83]) },
 		sign_material: None,
 }),
 	("crockpot:bunny_stew", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 163, 155]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 128, 118]) },
 		sign_material: None,
 }),
 	("crockpot:california_roll", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 136, 101]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 148, 100]) },
 		sign_material: None,
 }),
 	("crockpot:candy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 187, 165]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 146, 161]) },
 		sign_material: None,
 }),
 	("crockpot:ceviche", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 152, 155]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 139, 88]) },
 		sign_material: None,
 }),
 	("crockpot:corns", ConstBlockType { 
@@ -18895,7 +18935,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:crock_pot", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 96, 89]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 110, 107]) },
 		sign_material: None,
 }),
 	("crockpot:eggplants", ConstBlockType { 
@@ -18903,23 +18943,23 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:fish_sticks", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 152, 95]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 130, 42]) },
 		sign_material: None,
 }),
 	("crockpot:fish_tacos", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 160, 120]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 109, 67]) },
 		sign_material: None,
 }),
 	("crockpot:flower_salad", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 128, 124]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 160, 144]) },
 		sign_material: None,
 }),
 	("crockpot:froggle_bunwich", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 127, 82]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 108, 30]) },
 		sign_material: None,
 }),
 	("crockpot:fruit_medley", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 139, 135]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 125, 128]) },
 		sign_material: None,
 }),
 	("crockpot:garlics", ConstBlockType { 
@@ -18927,67 +18967,67 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:gazpacho", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 174, 119]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([92, 157, 91]) },
 		sign_material: None,
 }),
 	("crockpot:glow_berry_mousse", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 187, 128]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 148, 103]) },
 		sign_material: None,
 }),
 	("crockpot:honey_ham", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 143, 105]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 103, 34]) },
 		sign_material: None,
 }),
 	("crockpot:honey_nuggets", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 119, 35]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 102, 28]) },
 		sign_material: None,
 }),
 	("crockpot:hot_chili", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 135, 62]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 85, 39]) },
 		sign_material: None,
 }),
 	("crockpot:hot_cocoa", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 179, 179]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 135, 145]) },
 		sign_material: None,
 }),
 	("crockpot:ice_cream", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 132, 182]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 111, 154]) },
 		sign_material: None,
 }),
 	("crockpot:iced_tea", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 147, 121]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 135, 97]) },
 		sign_material: None,
 }),
 	("crockpot:jammy_preserves", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 107, 110]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 33, 33]) },
 		sign_material: None,
 }),
 	("crockpot:kabobs", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 110, 85]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 105, 69]) },
 		sign_material: None,
 }),
 	("crockpot:mashed_potatoes", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 207, 170]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 179, 142]) },
 		sign_material: None,
 }),
 	("crockpot:meat_balls", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 88, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 40, 29]) },
 		sign_material: None,
 }),
 	("crockpot:monster_lasagna", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 127, 94]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 116, 64]) },
 		sign_material: None,
 }),
 	("crockpot:monster_tartare", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 154, 163]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 134, 119]) },
 		sign_material: None,
 }),
 	("crockpot:moqueca", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 71]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 82, 62]) },
 		sign_material: None,
 }),
 	("crockpot:mushy_cake", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 100, 93]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 75, 64]) },
 		sign_material: None,
 }),
 	("crockpot:onions", ConstBlockType { 
@@ -18995,7 +19035,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:pepper_popper", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 117, 99]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 98, 54]) },
 		sign_material: None,
 }),
 	("crockpot:peppers", ConstBlockType { 
@@ -19003,67 +19043,67 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:perogies", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 153, 138]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 154, 116]) },
 		sign_material: None,
 }),
 	("crockpot:plain_omelette", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 158, 111]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 138, 114]) },
 		sign_material: None,
 }),
 	("crockpot:portable_crock_pot", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 45, 44]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 51, 51]) },
 		sign_material: None,
 }),
 	("crockpot:potato_souffle", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 111, 94]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 102, 90]) },
 		sign_material: None,
 }),
 	("crockpot:potato_tornado", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 131, 80]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 135, 52]) },
 		sign_material: None,
 }),
 	("crockpot:pow_cake", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 155, 65]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 168, 72]) },
 		sign_material: None,
 }),
 	("crockpot:pumpkin_cookie", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 112, 96]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 74, 34]) },
 		sign_material: None,
 }),
 	("crockpot:ratatouille", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 146, 135]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 121, 127]) },
 		sign_material: None,
 }),
 	("crockpot:salmon_sushi", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 133, 126]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 97, 80]) },
 		sign_material: None,
 }),
 	("crockpot:salsa", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 99, 93]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 102, 90]) },
 		sign_material: None,
 }),
 	("crockpot:scotch_egg", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 136, 119]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 137, 104]) },
 		sign_material: None,
 }),
 	("crockpot:seafood_gumbo", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 126, 119]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 128, 116]) },
 		sign_material: None,
 }),
 	("crockpot:stuffed_eggplant", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 104, 104]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 80, 89]) },
 		sign_material: None,
 }),
 	("crockpot:surf_n_turf", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 129, 117]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 121, 91]) },
 		sign_material: None,
 }),
 	("crockpot:taffy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 183, 199]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 152, 181]) },
 		sign_material: None,
 }),
 	("crockpot:tea", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 192, 164]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 150, 136]) },
 		sign_material: None,
 }),
 	("crockpot:tomatoes", ConstBlockType { 
@@ -19071,11 +19111,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:tropical_bouillabaisse", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([219, 205, 185]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 117, 92]) },
 		sign_material: None,
 }),
 	("crockpot:turkey_dinner", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([141, 124, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 101, 42]) },
 		sign_material: None,
 }),
 	("crockpot:unknown_crops", ConstBlockType { 
@@ -19083,19 +19123,19 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("crockpot:veg_stinger", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 118, 125]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 79, 96]) },
 		sign_material: None,
 }),
 	("crockpot:volt_goat_jelly", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 101, 154]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 67, 147]) },
 		sign_material: None,
 }),
 	("crockpot:watermelon_icle", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 142, 146]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 152, 165]) },
 		sign_material: None,
 }),
 	("crockpot:wet_goop", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 135, 113]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 179, 135]) },
 		sign_material: None,
 }),
 	("decorative_blocks:acacia_beam", ConstBlockType { 
@@ -19342,6 +19382,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 145, 115]) },
 		sign_material: None,
 }),
+	("environmental:blue_hanging_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 183, 246]) },
+		sign_material: None,
+}),
 	("environmental:blue_wisteria_leaf_pile", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 189, 247]) },
 		sign_material: None,
@@ -19367,11 +19411,23 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("environmental:cartwheel", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 202, 131]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 167, 137]) },
+		sign_material: None,
+}),
+	("environmental:cattail", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 70, 24]) },
 		sign_material: None,
 }),
 	("environmental:cattail_fluff_block", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 131, 110]) },
+		sign_material: None,
+}),
+	("environmental:cattail_sprout", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 94, 56]) },
+		sign_material: None,
+}),
+	("environmental:cattail_stalk", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 67, 24]) },
 		sign_material: None,
 }),
 	("environmental:cattail_thatch", ConstBlockType { 
@@ -19574,6 +19630,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 103, 144]) },
 		sign_material: None,
 }),
+	("environmental:magenta_wall_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 94, 177]) },
+		sign_material: None,
+}),
 	("environmental:moody_plum_leaf_pile", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([182, 106, 109]) },
 		sign_material: None,
@@ -19596,6 +19656,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("environmental:orange_hibiscus", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 130, 54]) },
+		sign_material: None,
+}),
+	("environmental:orange_wall_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 130, 54]) },
 		sign_material: None,
 }),
 	("environmental:pine_beehive", ConstBlockType { 
@@ -19698,8 +19762,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 137, 101]) },
 		sign_material: None,
 }),
+	("environmental:pink_hanging_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 150, 187]) },
+		sign_material: None,
+}),
 	("environmental:pink_hibiscus", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 116, 119]) },
+		sign_material: None,
+}),
+	("environmental:pink_wall_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([201, 113, 134]) },
 		sign_material: None,
 }),
 	("environmental:pink_wisteria_leaf_pile", ConstBlockType { 
@@ -19834,10 +19906,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 202, 131]) },
 		sign_material: None,
 }),
-	("environmental:potted_cattail", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 57, 30]) },
-		sign_material: None,
-}),
 	("environmental:potted_cheerful_plum_sapling", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([178, 119, 135]) },
 		sign_material: None,
@@ -19938,8 +20006,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 134, 117]) },
 		sign_material: None,
 }),
+	("environmental:purple_hanging_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([187, 134, 234]) },
+		sign_material: None,
+}),
 	("environmental:purple_hibiscus", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 119, 153]) },
+		sign_material: None,
+}),
+	("environmental:purple_wall_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 117, 178]) },
 		sign_material: None,
 }),
 	("environmental:purple_wisteria_leaf_pile", ConstBlockType { 
@@ -19960,6 +20036,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("environmental:red_lotus_flower", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 77, 54]) },
+		sign_material: None,
+}),
+	("environmental:red_wall_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 81, 62]) },
 		sign_material: None,
 }),
 	("environmental:slabfish_effigy", ConstBlockType { 
@@ -20036,6 +20116,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("environmental:white_delphinium", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 153, 93]) },
+		sign_material: None,
+}),
+	("environmental:white_hanging_wisteria_leaves", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 216, 184]) },
 		sign_material: None,
 }),
 	("environmental:white_lotus_flower", ConstBlockType { 
@@ -20246,6 +20330,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 168, 76]) },
 		sign_material: None,
 }),
+	("environmental:yellow_wall_hibiscus", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 177, 81]) },
+		sign_material: None,
+}),
 	("farmersdelight:acacia_cabinet", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 97, 54]) },
 		sign_material: None,
@@ -20274,8 +20362,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 120, 94]) },
 		sign_material: None,
 }),
+	("farmersdelight:budding_tomatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 120, 56]) },
+		sign_material: None,
+}),
 	("farmersdelight:cabbage_crate", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 116, 57]) },
+		sign_material: None,
+}),
+	("farmersdelight:cabbages", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 110, 52]) },
 		sign_material: None,
 }),
 	("farmersdelight:canvas_rug", ConstBlockType { 
@@ -20383,7 +20479,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("farmersdelight:roast_chicken_block", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 154, 137]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 66, 17]) },
 		sign_material: None,
 }),
 	("farmersdelight:rope", ConstBlockType { 
@@ -20399,7 +20495,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("farmersdelight:shepherds_pie_block", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 54, 10]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 80, 29]) },
 		sign_material: None,
 }),
 	("farmersdelight:skillet", ConstBlockType { 
@@ -20432,6 +20528,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("farmersdelight:tomato_crate", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 54, 39]) },
+		sign_material: None,
+}),
+	("farmersdelight:tomatoes", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 117, 55]) },
 		sign_material: None,
 }),
 	("farmersdelight:warped_cabinet", ConstBlockType { 
@@ -20503,19 +20603,15 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("geckolib:fertilizer", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 111, 96]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 109, 96]) },
 		sign_material: None,
 }),
 	("geckolib:gecko_habitat", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 111, 96]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 109, 96]) },
 		sign_material: None,
 }),
 	("grapplemod:block_grapple_modifier", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 76, 47]) },
-		sign_material: None,
-}),
-	("graveyard:acacia_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 82, 46]) },
 		sign_material: None,
 }),
 	("graveyard:altar", ConstBlockType { 
@@ -20534,24 +20630,12 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 60, 62]) },
 		sign_material: None,
 }),
-	("graveyard:bamboo_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 157, 74]) },
-		sign_material: None,
-}),
-	("graveyard:birch_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 157, 109]) },
-		sign_material: None,
-}),
 	("graveyard:black_urn", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 30, 32]) },
 		sign_material: None,
 }),
 	("graveyard:blue_urn", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 64, 139]) },
-		sign_material: None,
-}),
-	("graveyard:bone_remains", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
 		sign_material: None,
 }),
 	("graveyard:brown_urn", ConstBlockType { 
@@ -20562,16 +20646,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([26, 26, 26]) },
 		sign_material: None,
 }),
-	("graveyard:cherry_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 160, 155]) },
-		sign_material: None,
-}),
 	("graveyard:creeper_skeleton", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 190, 173]) },
-		sign_material: None,
-}),
-	("graveyard:crimson_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([90, 44, 63]) },
 		sign_material: None,
 }),
 	("graveyard:cyan_urn", ConstBlockType { 
@@ -20594,12 +20670,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 39, 39]) },
 		sign_material: None,
 }),
-	("graveyard:dark_oak_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 39, 20]) },
-		sign_material: None,
-}),
 	("graveyard:fire_brazier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 49, 49]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 34, 31]) },
 		sign_material: None,
 }),
 	("graveyard:gloom_stone", ConstBlockType { 
@@ -20618,34 +20690,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 142, 67]) },
 		sign_material: None,
 }),
-	("graveyard:hanged_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 154, 148]) },
-		sign_material: None,
-}),
-	("graveyard:hanged_wither_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 51, 44]) },
-		sign_material: None,
-}),
-	("graveyard:jungle_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 102, 72]) },
-		sign_material: None,
-}),
-	("graveyard:laterally_lying_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
-		sign_material: None,
-}),
-	("graveyard:laterally_lying_wither_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
-	("graveyard:leaning_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
-		sign_material: None,
-}),
-	("graveyard:leaning_wither_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
 	("graveyard:light_blue_urn", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 164, 208]) },
 		sign_material: None,
@@ -20658,32 +20702,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([162, 197, 55]) },
 		sign_material: None,
 }),
-	("graveyard:lower_bone_staff", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 192, 193]) },
-		sign_material: None,
-}),
-	("graveyard:lying_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
-		sign_material: None,
-}),
-	("graveyard:lying_wither_skeleton", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
 	("graveyard:magenta_urn", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 99, 186]) },
-		sign_material: None,
-}),
-	("graveyard:mangrove_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 49, 44]) },
-		sign_material: None,
-}),
-	("graveyard:middle_bone_staff", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 192, 193]) },
-		sign_material: None,
-}),
-	("graveyard:oak_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 117, 70]) },
 		sign_material: None,
 }),
 	("graveyard:orange_urn", ConstBlockType { 
@@ -20691,11 +20711,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("graveyard:ossuary", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 97, 97]) },
-		sign_material: None,
-}),
-	("graveyard:pedestal", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([67, 67, 68]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 58]) },
 		sign_material: None,
 }),
 	("graveyard:pink_urn", ConstBlockType { 
@@ -20723,27 +20739,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("graveyard:sarcophagus", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 44, 45]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 57, 58]) },
 		sign_material: None,
 }),
 	("graveyard:scarlet_heart", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 31]) },
-		sign_material: None,
-}),
-	("graveyard:skeleton_hand", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
-		sign_material: None,
-}),
-	("graveyard:skull_on_pike", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
-		sign_material: None,
-}),
-	("graveyard:skull_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
-		sign_material: None,
-}),
-	("graveyard:skull_with_rib_cage", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
 		sign_material: None,
 }),
 	("graveyard:soil", ConstBlockType { 
@@ -20751,59 +20751,19 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("graveyard:soul_fire_brazier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 49, 49]) },
-		sign_material: None,
-}),
-	("graveyard:spruce_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 76, 44]) },
-		sign_material: None,
-}),
-	("graveyard:torso_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 167, 168]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([32, 34, 31]) },
 		sign_material: None,
 }),
 	("graveyard:turf", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 156, 156]) },
 		sign_material: None,
 }),
-	("graveyard:upper_bone_staff", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 192, 193]) },
-		sign_material: None,
-}),
 	("graveyard:vase_block", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 134, 119]) },
-		sign_material: None,
-}),
-	("graveyard:warped_coffin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 93, 88]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 99, 84]) },
 		sign_material: None,
 }),
 	("graveyard:white_urn", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 212, 202]) },
-		sign_material: None,
-}),
-	("graveyard:wither_bone_remains", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
-	("graveyard:wither_skeleton_hand", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
-	("graveyard:wither_skull_on_pike", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
-	("graveyard:wither_skull_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
-	("graveyard:wither_skull_with_rib_cage", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
-		sign_material: None,
-}),
-	("graveyard:wither_torso_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([38, 38, 38]) },
 		sign_material: None,
 }),
 	("graveyard:yellow_urn", ConstBlockType { 
@@ -21054,10 +21014,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 100, 87]) },
 		sign_material: None,
 }),
-	("handcrafted:evoker_trophy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 123, 124]) },
-		sign_material: None,
-}),
 	("handcrafted:fox_trophy", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
 		sign_material: None,
@@ -21195,11 +21151,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("handcrafted:phantom_trophy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 82, 98]) },
-		sign_material: None,
-}),
-	("handcrafted:pillager_trophy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 120, 121]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
 		sign_material: None,
 }),
 	("handcrafted:pink_cushion", ConstBlockType { 
@@ -21255,7 +21207,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("handcrafted:skeleton_trophy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 97, 53]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 164, 164]) },
 		sign_material: None,
 }),
 	("handcrafted:spider_trophy", ConstBlockType { 
@@ -21280,6 +21232,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("handcrafted:spruce_pillar_trim", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 83, 48]) },
+		sign_material: None,
+}),
+	("handcrafted:stackable_book", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 105, 47]) },
 		sign_material: None,
 }),
 	("handcrafted:stone_corner_trim", ConstBlockType { 
@@ -21324,10 +21280,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("handcrafted:tropical_fish_trophy", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 92, 48]) },
-		sign_material: None,
-}),
-	("handcrafted:vindicator_trophy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 123, 124]) },
 		sign_material: None,
 }),
 	("handcrafted:warped_corner_trim", ConstBlockType { 
@@ -21384,10 +21336,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("handcrafted:white_plate", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 210, 211]) },
-		sign_material: None,
-}),
-	("handcrafted:witch_trophy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 123, 124]) },
 		sign_material: None,
 }),
 	("handcrafted:wither_skeleton_trophy", ConstBlockType { 
@@ -21798,34 +21746,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 96, 96]) },
 		sign_material: None,
 }),
-	("iceandfire:pixie_jar_0", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
-	("iceandfire:pixie_jar_1", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
-	("iceandfire:pixie_jar_2", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
-	("iceandfire:pixie_jar_3", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
-	("iceandfire:pixie_jar_4", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
-	("iceandfire:pixie_jar_5", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
-	("iceandfire:pixie_jar_empty", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 217, 221]) },
-		sign_material: None,
-}),
 	("iceandfire:raw_silver_block", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 118, 149]) },
 		sign_material: None,
@@ -21919,7 +21839,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("irons_spellbooks:alchemist_cauldron", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 47, 46]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([36, 35, 36]) },
 		sign_material: None,
 }),
 	("irons_spellbooks:arcane_anvil", ConstBlockType { 
@@ -21930,20 +21850,12 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 204, 204]) },
 		sign_material: None,
 }),
-	("irons_spellbooks:armor_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 57, 64]) },
-		sign_material: None,
-}),
-	("irons_spellbooks:firefly_jar", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 181, 171]) },
-		sign_material: None,
-}),
 	("irons_spellbooks:inscription_table", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 56, 47]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 57, 48]) },
 		sign_material: None,
 }),
 	("irons_spellbooks:pedestal", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 111, 110]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 109, 106]) },
 		sign_material: None,
 }),
 	("irons_spellbooks:scroll_forge", ConstBlockType { 
@@ -21960,14 +21872,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("legendary_additions:birch_window_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 171, 119]) },
-		sign_material: None,
-}),
-	("legendary_additions:captain_chair", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 62, 53]) },
-		sign_material: None,
-}),
-	("legendary_additions:captain_chair_top", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 62, 53]) },
 		sign_material: None,
 }),
 	("legendary_additions:carved_acacia_log", ConstBlockType { 
@@ -22010,20 +21914,12 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 129, 64]) },
 		sign_material: None,
 }),
-	("legendary_additions:honey_pond", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 103, 97]) },
-		sign_material: None,
-}),
 	("legendary_additions:jungle_window_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 93, 61]) },
 		sign_material: None,
 }),
-	("legendary_additions:meat_rack", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 88, 62]) },
-		sign_material: None,
-}),
 	("legendary_additions:moss", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 110, 54]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 85, 50]) },
 		sign_material: None,
 }),
 	("legendary_additions:mud_trap", ConstBlockType { 
@@ -22032,10 +21928,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("legendary_additions:oak_window_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 110, 65]) },
-		sign_material: None,
-}),
-	("legendary_additions:obelisk", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 132, 49]) },
 		sign_material: None,
 }),
 	("legendary_additions:ornate_iron_window", ConstBlockType { 
@@ -22118,18 +22010,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 45, 21]) },
 		sign_material: None,
 }),
-	("legendary_additions:tribal_torch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 100, 65]) },
-		sign_material: None,
-}),
-	("legendary_additions:tribal_torch_down", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 100, 65]) },
-		sign_material: None,
-}),
-	("legendary_additions:tribal_torch_wall", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 100, 65]) },
-		sign_material: None,
-}),
 	("legendary_additions:warped_window_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 125, 119]) },
 		sign_material: None,
@@ -22176,6 +22056,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("lootr:lootr_barrel", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 84, 27]) },
+		sign_material: None,
+}),
+	("lootr:trophy", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 73, 57]) },
 		sign_material: None,
 }),
 	("mobs_of_mythology:bronze_block", ConstBlockType { 
@@ -23786,8 +23670,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 157, 73]) },
 		sign_material: None,
 }),
+	("projectvibrantjourneys:sandy_sprouts", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 221, 172]) },
+		sign_material: None,
+}),
 	("projectvibrantjourneys:sea_oats", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 175, 100]) },
+		sign_material: None,
+}),
+	("projectvibrantjourneys:short_grass", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 142, 142]) },
 		sign_material: None,
 }),
 	("projectvibrantjourneys:small_cactus", ConstBlockType { 
@@ -23844,6 +23736,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:ancient_hanging_sign", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([241, 242, 238]) },
+		sign_material: None,
+}),
+	("quark:ancient_hedge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 198, 60]) },
 		sign_material: None,
 }),
 	("quark:ancient_ladder", ConstBlockType { 
@@ -24102,6 +23998,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([29, 17, 13]) },
 		sign_material: None,
 }),
+	("quark:black_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 71, 53]) },
+		sign_material: None,
+}),
 	("quark:blackstone_bricks", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 37, 41]) },
 		sign_material: None,
@@ -24214,6 +24114,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 36, 25]) },
 		sign_material: None,
 }),
+	("quark:blue_blossom_hedge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 163, 181]) },
+		sign_material: None,
+}),
 	("quark:blue_blossom_leaf_carpet", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 163, 181]) },
 		sign_material: None,
@@ -24286,6 +24190,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 59, 88]) },
 		sign_material: None,
 }),
+	("quark:blue_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 96, 117]) },
+		sign_material: None,
+}),
 	("quark:bonded_leather", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 78, 46]) },
 		sign_material: None,
@@ -24320,6 +24228,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:brown_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 48, 33]) },
+		sign_material: None,
+}),
+	("quark:brown_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 94, 58]) },
 		sign_material: None,
 }),
 	("quark:cactus_block", ConstBlockType { 
@@ -24508,6 +24420,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:cyan_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 88, 92]) },
+		sign_material: None,
+}),
+	("quark:cyan_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 122, 102]) },
 		sign_material: None,
 }),
 	("quark:dark_oak_bookshelf", ConstBlockType { 
@@ -24730,6 +24646,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 43, 41]) },
 		sign_material: None,
 }),
+	("quark:gray_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 105, 86]) },
+		sign_material: None,
+}),
 	("quark:green_corundum", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 199, 41]) },
 		sign_material: None,
@@ -24768,6 +24688,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:green_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 78, 39]) },
+		sign_material: None,
+}),
+	("quark:green_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 108, 47]) },
 		sign_material: None,
 }),
 	("quark:gunpowder_sack", ConstBlockType { 
@@ -24882,6 +24806,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 120, 85]) },
 		sign_material: None,
 }),
+	("quark:lavender_blossom_hedge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 129, 159]) },
+		sign_material: None,
+}),
 	("quark:lavender_blossom_leaf_carpet", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 129, 159]) },
 		sign_material: None,
@@ -24918,6 +24846,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 106, 126]) },
 		sign_material: None,
 }),
+	("quark:light_blue_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 126, 133]) },
+		sign_material: None,
+}),
 	("quark:light_gray_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 115, 114]) },
 		sign_material: None,
@@ -24942,6 +24874,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 92]) },
 		sign_material: None,
 }),
+	("quark:light_gray_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 119, 95]) },
+		sign_material: None,
+}),
 	("quark:lime_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 131, 69]) },
 		sign_material: None,
@@ -24964,6 +24900,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:lime_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 119, 56]) },
+		sign_material: None,
+}),
+	("quark:lime_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 143, 49]) },
 		sign_material: None,
 }),
 	("quark:limestone", ConstBlockType { 
@@ -25058,6 +24998,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 80, 94]) },
 		sign_material: None,
 }),
+	("quark:magenta_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 82, 113]) },
+		sign_material: None,
+}),
 	("quark:magnet", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 80, 87]) },
 		sign_material: None,
@@ -25142,6 +25086,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 176, 176]) },
 		sign_material: None,
 }),
+	("quark:myalite_bricks_wall", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 176, 176]) },
+		sign_material: None,
+}),
 	("quark:myalite_crystal", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 255, 255]) },
 		sign_material: None,
@@ -25159,6 +25107,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("quark:myalite_vertical_slab", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
+		sign_material: None,
+}),
+	("quark:myalite_wall", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 184, 184]) },
 		sign_material: None,
 }),
@@ -25184,6 +25136,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:netherrack_bricks_wall", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 38, 38]) },
+		sign_material: None,
+}),
+	("quark:orange_blossom_hedge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 130, 55]) },
 		sign_material: None,
 }),
 	("quark:orange_blossom_leaf_carpet", ConstBlockType { 
@@ -25236,6 +25192,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:orange_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 82, 43]) },
+		sign_material: None,
+}),
+	("quark:orange_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 111, 44]) },
 		sign_material: None,
 }),
 	("quark:paper_lantern", ConstBlockType { 
@@ -25320,6 +25280,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:pink_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 78, 78]) },
+		sign_material: None,
+}),
+	("quark:pink_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 111, 108]) },
 		sign_material: None,
 }),
 	("quark:pipe", ConstBlockType { 
@@ -25446,10 +25410,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 191, 80]) },
 		sign_material: None,
 }),
-	("quark:potted_beetroot", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 89, 31]) },
-		sign_material: None,
-}),
 	("quark:potted_berries", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([53, 82, 53]) },
 		sign_material: None,
@@ -25464,22 +25424,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:potted_cave_vines", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 118, 43]) },
-		sign_material: None,
-}),
-	("quark:potted_chorus", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 120, 125]) },
-		sign_material: None,
-}),
-	("quark:potted_chorus_twist", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 127, 123]) },
-		sign_material: None,
-}),
-	("quark:potted_chorus_weeds", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 176, 146]) },
-		sign_material: None,
-}),
-	("quark:potted_cocoa_bean", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 74, 27]) },
 		sign_material: None,
 }),
 	("quark:potted_glow_lichen_growth", ConstBlockType { 
@@ -25502,16 +25446,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 128, 123]) },
 		sign_material: None,
 }),
-	("quark:potted_melon", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 127, 30]) },
-		sign_material: None,
-}),
 	("quark:potted_nether_sprouts", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([19, 149, 133]) },
-		sign_material: None,
-}),
-	("quark:potted_nether_wart", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 21, 23]) },
 		sign_material: None,
 }),
 	("quark:potted_orange_blossom_sapling", ConstBlockType { 
@@ -25530,10 +25466,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 133, 49]) },
 		sign_material: None,
 }),
-	("quark:potted_pumpkin", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([181, 108, 22]) },
-		sign_material: None,
-}),
 	("quark:potted_red_blossom_sapling", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 88, 84]) },
 		sign_material: None,
@@ -25542,16 +25474,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 53, 12]) },
 		sign_material: None,
 }),
-	("quark:potted_sea_pickle", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 98, 36]) },
-		sign_material: None,
-}),
 	("quark:potted_sugar_cane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 188, 95]) },
-		sign_material: None,
-}),
-	("quark:potted_sunflower", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 145, 35]) },
 		sign_material: None,
 }),
 	("quark:potted_tall_grass", ConstBlockType { 
@@ -25588,6 +25512,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:purple_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 72, 93]) },
+		sign_material: None,
+}),
+	("quark:purple_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 75, 115]) },
 		sign_material: None,
 }),
 	("quark:raw_copper_bricks", ConstBlockType { 
@@ -25648,6 +25576,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:raw_iron_bricks_wall", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 144, 116]) },
+		sign_material: None,
+}),
+	("quark:red_blossom_hedge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 88, 77]) },
 		sign_material: None,
 }),
 	("quark:red_blossom_leaf_carpet", ConstBlockType { 
@@ -25720,6 +25652,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("quark:red_shingles_vertical_slab", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 48, 40]) },
+		sign_material: None,
+}),
+	("quark:red_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 77, 54]) },
 		sign_material: None,
 }),
 	("quark:redstone_randomizer", ConstBlockType { 
@@ -26106,6 +26042,14 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 174, 153]) },
 		sign_material: None,
 }),
+	("quark:white_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 165, 145]) },
+		sign_material: None,
+}),
+	("quark:yellow_blossom_hedge", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 180, 70]) },
+		sign_material: None,
+}),
 	("quark:yellow_blossom_leaf_carpet", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 180, 70]) },
 		sign_material: None,
@@ -26158,8 +26102,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 131, 41]) },
 		sign_material: None,
 }),
-	("regions_unexplored:acacia_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+	("quark:yellow_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([184, 146, 51]) },
 		sign_material: None,
 }),
 	("regions_unexplored:acacia_shrub", ConstBlockType { 
@@ -26275,7 +26219,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:baobab_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 79, 57]) },
 		sign_material: None,
 }),
 	("regions_unexplored:baobab_button", ConstBlockType { 
@@ -26358,10 +26302,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 125, 62]) },
 		sign_material: None,
 }),
-	("regions_unexplored:birch_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
-		sign_material: None,
-}),
 	("regions_unexplored:birch_shrub", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 147, 64]) },
 		sign_material: None,
@@ -26383,7 +26323,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:blackwood_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([26, 20, 14]) },
 		sign_material: None,
 }),
 	("regions_unexplored:blackwood_button", ConstBlockType { 
@@ -26722,10 +26662,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 206, 206]) },
 		sign_material: None,
 }),
-	("regions_unexplored:cherry_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
-		sign_material: None,
-}),
 	("regions_unexplored:cherry_shrub", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 160, 176]) },
 		sign_material: None,
@@ -26839,7 +26775,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:cypress_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 74, 46]) },
 		sign_material: None,
 }),
 	("regions_unexplored:cypress_button", ConstBlockType { 
@@ -26918,10 +26854,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 184, 150]) },
 		sign_material: None,
 }),
-	("regions_unexplored:dark_oak_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
-		sign_material: None,
-}),
 	("regions_unexplored:dark_oak_shrub", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 99, 29]) },
 		sign_material: None,
@@ -26931,7 +26863,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:dead_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 74, 69]) },
 		sign_material: None,
 }),
 	("regions_unexplored:dead_button", ConstBlockType { 
@@ -27043,11 +26975,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:dropleaf", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 133, 54]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 180, 151]) },
 		sign_material: None,
 }),
 	("regions_unexplored:dropleaf_plant", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 133, 54]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 161, 71]) },
 		sign_material: None,
 }),
 	("regions_unexplored:duckweed", ConstBlockType { 
@@ -27055,15 +26987,19 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:duskmelon", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 180, 192]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 168, 93]) },
 		sign_material: None,
 }),
 	("regions_unexplored:dusktrap", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 142, 164]) },
 		sign_material: None,
 }),
+	("regions_unexplored:elephant_ear", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 168, 168]) },
+		sign_material: None,
+}),
 	("regions_unexplored:enchanted_birch_leaf_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 207, 208]) },
 		sign_material: None,
 }),
 	("regions_unexplored:enchanted_birch_leaves", ConstBlockType { 
@@ -27079,7 +27015,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:eucalyptus_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 120, 147]) },
 		sign_material: None,
 }),
 	("regions_unexplored:eucalyptus_button", ConstBlockType { 
@@ -27183,7 +27119,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:glister_bulb", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 161, 252]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([255, 173, 225]) },
 		sign_material: None,
 }),
 	("regions_unexplored:glister_spire", ConstBlockType { 
@@ -27199,7 +27135,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:glistering_ivy", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 161, 252]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([230, 67, 200]) },
 		sign_material: None,
 }),
 	("regions_unexplored:glistering_ivy_plant", ConstBlockType { 
@@ -27351,15 +27287,15 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:hanging_earlight", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 74, 218]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 74, 219]) },
 		sign_material: None,
 }),
 	("regions_unexplored:hanging_earlight_plant", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 74, 218]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 74, 219]) },
 		sign_material: None,
 }),
 	("regions_unexplored:hanging_prismarite", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 213, 213]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 214, 214]) },
 		sign_material: None,
 }),
 	("regions_unexplored:hibiscus", ConstBlockType { 
@@ -27367,7 +27303,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:hyacinth_bloom", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 245, 238]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 186, 168]) },
 		sign_material: None,
 }),
 	("regions_unexplored:hyacinth_flowers", ConstBlockType { 
@@ -27380,6 +27316,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("regions_unexplored:hyssop", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 94, 124]) },
+		sign_material: None,
+}),
+	("regions_unexplored:icicle", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 184, 230]) },
 		sign_material: None,
 }),
 	("regions_unexplored:joshua_beard", ConstBlockType { 
@@ -27407,7 +27347,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:joshua_leaves", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 147, 147]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 152, 152]) },
 		sign_material: None,
 }),
 	("regions_unexplored:joshua_log", ConstBlockType { 
@@ -27458,16 +27398,12 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 101, 75]) },
 		sign_material: None,
 }),
-	("regions_unexplored:jungle_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
-		sign_material: None,
-}),
 	("regions_unexplored:jungle_shrub", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 88, 18]) },
 		sign_material: None,
 }),
 	("regions_unexplored:kapok_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 92, 51]) },
 		sign_material: None,
 }),
 	("regions_unexplored:kapok_button", ConstBlockType { 
@@ -27551,7 +27487,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:larch_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 78, 68]) },
 		sign_material: None,
 }),
 	("regions_unexplored:larch_button", ConstBlockType { 
@@ -27695,7 +27631,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:magnolia_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 66, 61]) },
 		sign_material: None,
 }),
 	("regions_unexplored:magnolia_button", ConstBlockType { 
@@ -27774,16 +27710,12 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 141, 38]) },
 		sign_material: None,
 }),
-	("regions_unexplored:mangrove_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
-		sign_material: None,
-}),
 	("regions_unexplored:mangrove_shrub", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 98, 26]) },
 		sign_material: None,
 }),
 	("regions_unexplored:maple_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 84, 51]) },
 		sign_material: None,
 }),
 	("regions_unexplored:maple_button", ConstBlockType { 
@@ -27807,7 +27739,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:maple_leaf_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 156, 156]) },
 		sign_material: None,
 }),
 	("regions_unexplored:maple_leaves", ConstBlockType { 
@@ -27863,7 +27795,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:mauve_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 79, 50]) },
 		sign_material: None,
 }),
 	("regions_unexplored:mauve_button", ConstBlockType { 
@@ -27970,10 +27902,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([228, 201, 120]) },
 		sign_material: None,
 }),
-	("regions_unexplored:oak_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
-		sign_material: None,
-}),
 	("regions_unexplored:oak_shrub", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 113, 35]) },
 		sign_material: None,
@@ -28019,7 +27947,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:palm_beard", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 106, 73]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 132, 87]) },
 		sign_material: None,
 }),
 	("regions_unexplored:palm_button", ConstBlockType { 
@@ -28119,7 +28047,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:pine_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 74, 55]) },
 		sign_material: None,
 }),
 	("regions_unexplored:pine_button", ConstBlockType { 
@@ -28300,6 +28228,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("regions_unexplored:pink_snowbelle", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 111, 117]) },
+		sign_material: None,
+}),
+	("regions_unexplored:pointed_redstone", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([190, 1, 1]) },
 		sign_material: None,
 }),
 	("regions_unexplored:polished_chalk", ConstBlockType { 
@@ -28695,7 +28627,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:purple_coneflower", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([212, 121, 64]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 119, 208]) },
 		sign_material: None,
 }),
 	("regions_unexplored:purple_lupine", ConstBlockType { 
@@ -28727,7 +28659,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:red_maple_leaf_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 38, 32]) },
 		sign_material: None,
 }),
 	("regions_unexplored:red_maple_leaves", ConstBlockType { 
@@ -28895,11 +28827,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:silver_birch_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 193, 178]) },
 		sign_material: None,
 }),
 	("regions_unexplored:silver_birch_leaf_pile", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 92, 35]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 207, 208]) },
 		sign_material: None,
 }),
 	("regions_unexplored:silver_birch_leaves", ConstBlockType { 
@@ -28931,7 +28863,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:socotra_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 93, 72]) },
 		sign_material: None,
 }),
 	("regions_unexplored:socotra_button", ConstBlockType { 
@@ -29012,10 +28944,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("regions_unexplored:spanish_moss_plant", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 131, 87]) },
-		sign_material: None,
-}),
-	("regions_unexplored:spruce_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
 		sign_material: None,
 }),
 	("regions_unexplored:spruce_shrub", ConstBlockType { 
@@ -29239,7 +29167,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:tall_hyacinth_stock", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 245, 238]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 186, 168]) },
 		sign_material: None,
 }),
 	("regions_unexplored:tall_pink_bioshroom", ConstBlockType { 
@@ -29251,7 +29179,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:tassel", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 245, 239]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 208, 208]) },
 		sign_material: None,
 }),
 	("regions_unexplored:tsubaki", ConstBlockType { 
@@ -29307,7 +29235,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("regions_unexplored:willow_branch", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 60, 34]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 97, 77]) },
 		sign_material: None,
 }),
 	("regions_unexplored:willow_button", ConstBlockType { 
@@ -29819,7 +29747,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:cage", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 100, 65]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 75, 89]) },
 		sign_material: None,
 }),
 	("supplementaries:cannon", ConstBlockType { 
@@ -29839,7 +29767,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:clock_block", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 146, 102]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 43, 21]) },
 		sign_material: None,
 }),
 	("supplementaries:cog_block", ConstBlockType { 
@@ -29878,10 +29806,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 93, 54]) },
 		sign_material: None,
 }),
-	("supplementaries:edelwood_stick", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
-		sign_material: None,
-}),
 	("supplementaries:end_stone_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 194, 157]) },
 		sign_material: None,
@@ -29907,7 +29831,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:fire_pit", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 88, 72]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 93, 76]) },
 		sign_material: None,
 }),
 	("supplementaries:flag_black", ConstBlockType { 
@@ -29974,6 +29898,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 105, 82]) },
 		sign_material: None,
 }),
+	("supplementaries:flax", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 128, 38]) },
+		sign_material: None,
+}),
 	("supplementaries:flax_block", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 99, 41]) },
 		sign_material: None,
@@ -30003,7 +29931,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:gold_gate", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 140, 136]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([232, 172, 58]) },
 		sign_material: None,
 }),
 	("supplementaries:gold_trapdoor", ConstBlockType { 
@@ -30059,11 +29987,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:lumisene", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([252, 214, 179]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([249, 175, 127]) },
 		sign_material: None,
 }),
 	("supplementaries:lunch_basket", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 104, 48]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 126, 78]) },
 		sign_material: None,
 }),
 	("supplementaries:mob_jar", ConstBlockType { 
@@ -30095,11 +30023,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:pedestal", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 119, 120]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 120, 121]) },
 		sign_material: None,
 }),
 	("supplementaries:planter", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 69, 53]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 67, 51]) },
 		sign_material: None,
 }),
 	("supplementaries:potted_flax", ConstBlockType { 
@@ -30174,12 +30102,8 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([234, 202, 87]) },
 		sign_material: None,
 }),
-	("supplementaries:prismarine_rod", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
-		sign_material: None,
-}),
 	("supplementaries:propelplant_cane", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([65, 33, 46]) },
 		sign_material: None,
 }),
 	("supplementaries:pulley_block", ConstBlockType { 
@@ -30206,26 +30130,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
 		sign_material: None,
 }),
-	("supplementaries:rope_chandelier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
-		sign_material: None,
-}),
-	("supplementaries:rope_ender_chandelier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
-		sign_material: None,
-}),
-	("supplementaries:rope_glow_chandelier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
-		sign_material: None,
-}),
-	("supplementaries:rope_soul_chandelier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 107, 72]) },
-		sign_material: None,
-}),
-	("supplementaries:rope_tomatoes", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 42, 15]) },
-		sign_material: None,
-}),
 	("supplementaries:sack", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 147, 106]) },
 		sign_material: None,
@@ -30239,15 +30143,15 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:sconce_ender", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 81, 85]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_glow", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 84, 82]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_green", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 86, 84]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_lever", ConstBlockType { 
@@ -30255,11 +30159,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:sconce_nether_brass", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 132, 97]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_soul", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 84, 83]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_wall", ConstBlockType { 
@@ -30267,23 +30171,23 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:sconce_wall_ender", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 81, 85]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_wall_glow", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 84, 82]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_wall_green", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 86, 84]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_wall_nether_brass", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 132, 97]) },
 		sign_material: None,
 }),
 	("supplementaries:sconce_wall_soul", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 82, 77]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 84, 83]) },
 		sign_material: None,
 }),
 	("supplementaries:slidy_block", ConstBlockType { 
@@ -30316,10 +30220,6 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("supplementaries:stick", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 83, 58]) },
-		sign_material: None,
-}),
-	("supplementaries:stick_tomatoes", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 42, 15]) },
 		sign_material: None,
 }),
 	("supplementaries:stone_lamp", ConstBlockType { 
@@ -30443,7 +30343,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("supplementaries:wicker_fence", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 108, 63]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([136, 109, 64]) },
 		sign_material: None,
 }),
 	("supplementaries:wild_flax", ConstBlockType { 
@@ -30995,7 +30895,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("upgrade_aquatic:elder_eye", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 149, 130]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 184, 167]) },
 		sign_material: None,
 }),
 	("upgrade_aquatic:elder_prismarine_coral", ConstBlockType { 
@@ -31687,7 +31587,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("upgrade_aquatic:tall_beachgrass", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 116, 68]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 155, 87]) },
 		sign_material: None,
 }),
 	("upgrade_aquatic:tall_pickerelweed", ConstBlockType { 
@@ -31794,12 +31694,28 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 156, 97]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 88, 50]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:acacia_desk", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 93, 52]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:acacia_desk_drawer", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 93, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 90, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 92, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 171, 120]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:birch_desk", ConstBlockType { 
@@ -31810,28 +31726,520 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 181, 125]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 176, 124]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 179, 125]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 70, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 86, 54]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 121, 92]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 156, 113]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 122, 120]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 155, 150]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 47, 62]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 54, 72]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:black_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([44, 45, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 43, 31]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 49, 30]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:black_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:black_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 88, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([147, 109, 79]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 47, 46]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 55, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 90, 61]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 113, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 68, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 83, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([54, 52, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 45, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 83, 79]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:black_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 103, 95]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 75, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 88, 69]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 126, 126]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 158, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 126, 154]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 157, 165]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 51, 96]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([100, 55, 87]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:blue_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([50, 58, 147]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 48, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 51, 45]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:blue_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:blue_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 93, 101]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 111, 94]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 52, 80]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 57, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 95, 95]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 115, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 73, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 85, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 63, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 57, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([42, 88, 113]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:blue_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 105, 110]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 80, 46]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 90, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 131, 89]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 160, 112]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 131, 117]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 160, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 56, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 58, 71]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:brown_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 72, 43]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:brown_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 53, 28]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 54, 29]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:brown_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 97, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 114, 78]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 57, 43]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 59, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 100, 58]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 117, 69]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 78, 45]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 87, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 75, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 71, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 93, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:brown_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 107, 94]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([215, 171, 166]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:cherry_desk", ConstBlockType { 
@@ -31842,6 +32250,18 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([227, 182, 176]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 176, 170]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([226, 178, 173]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 50, 72]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:crimson_desk", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 52, 76]) },
 		sign_material: None,
@@ -31850,12 +32270,184 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 52, 76]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 50, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 51, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 102, 78]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 100, 67]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 153, 121]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 170, 126]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 153, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 169, 163]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 78, 91]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 67, 85]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:cyan_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([18, 134, 135]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:cyan_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 75, 61]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([66, 63, 43]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:cyan_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 119, 97]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 123, 92]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 79, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 68, 63]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 122, 91]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 127, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 100, 77]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 97, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([31, 131, 123]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([17, 132, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([30, 115, 108]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:cyan_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 117, 108]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 45, 22]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:dark_oak_desk", ConstBlockType { 
@@ -31866,20 +32458,392 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 47, 23]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 45, 22]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 46, 22]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 78, 55]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 90, 57]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 129, 99]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 159, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 129, 127]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([197, 159, 154]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 54, 69]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 57, 75]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:gray_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([63, 51, 38]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 53, 33]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:gray_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:gray_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 96, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 113, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 55, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 58, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 98, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 116, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 76, 55]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 87, 56]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 72, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 67, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([45, 91, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:gray_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 106, 98]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 92, 37]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 96, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 143, 81]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 165, 108]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([160, 143, 109]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 165, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 68, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 63, 67]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:green_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 107, 18]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:green_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 65, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 59, 25]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:green_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 110, 56]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 119, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 69, 35]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 64, 45]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 112, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 122, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([98, 90, 37]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([114, 93, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 106, 20]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 105, 18]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([52, 105, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:green_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([51, 112, 90]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 94, 41]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 152, 90]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([192, 152, 121]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 67, 56]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 64, 21]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 113, 62]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 68, 38]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 117, 55]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 92, 40]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:hay_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([69, 108, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 117, 81]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:jungle_desk", ConstBlockType { 
@@ -31890,36 +32854,688 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([168, 122, 86]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([165, 119, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 121, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 109, 97]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 103, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 160, 140]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 173, 135]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 160, 168]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 172, 172]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 85, 110]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 70, 93]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:light_blue_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([48, 154, 188]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 82, 79]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 66, 51]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:light_blue_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:light_blue_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 126, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 126, 101]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 86, 94]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 72, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 129, 110]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 130, 92]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 107, 96]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 100, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 149, 171]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 152, 185]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 122, 127]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_blue_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([46, 120, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 102, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 100, 66]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 153, 120]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([183, 170, 126]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 153, 148]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 169, 163]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 78, 90]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 67, 84]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:light_gray_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 135, 130]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([88, 75, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 63, 43]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:light_gray_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:light_gray_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 120, 96]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 123, 92]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 79, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 69, 62]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 122, 89]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 127, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 100, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 97, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 132, 119]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 133, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 115, 107]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:light_gray_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 117, 107]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 115, 40]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 106, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 166, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([179, 176, 110]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 166, 111]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([205, 175, 147]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 91, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 73, 68]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:lime_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([107, 172, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 88, 23]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 69, 26]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:lime_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:lime_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 133, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 129, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 92, 37]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 74, 46]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 135, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 132, 67]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([108, 113, 39]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 103, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 164, 27]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 169, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 128, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:lime_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 122, 91]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 78, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 90, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 129, 132]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 159, 131]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([191, 129, 160]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([214, 159, 168]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 54, 102]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 57, 89]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:magenta_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 67, 163]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:magenta_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 51, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 53, 48]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:magenta_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 96, 107]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 113, 97]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([127, 55, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 58, 67]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 98, 101]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 116, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([129, 76, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 86, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 71, 149]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 66, 161]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 91, 118]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:magenta_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 106, 112]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 52, 46]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:mangrove_desk", ConstBlockType { 
@@ -31930,12 +33546,32 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 56, 49]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 51, 46]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 53, 47]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 121, 71]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:oak_desk", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 129, 75]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:oak_desk_drawer", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([159, 129, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([153, 123, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([156, 126, 73]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:open_black_curtain", ConstBlockType { 
@@ -32002,36 +33638,680 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 181, 51]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:orange_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 93, 39]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 96, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 144, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 166, 109]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 144, 111]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 165, 146]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 69, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 64, 68]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:orange_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 110, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 66, 22]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 60, 26]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:orange_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:orange_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 111, 58]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 119, 75]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 70, 37]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 65, 46]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 113, 52]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 123, 67]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 91, 39]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 93, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 109, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 109, 24]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 106, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:orange_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 113, 91]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 96, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 98, 69]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 148, 126]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 167, 128]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 148, 154]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 167, 165]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 73, 96]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 65, 87]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:pink_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 120, 147]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([113, 70, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 61, 45]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:pink_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:pink_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 114, 101]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 121, 94]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 74, 80]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([131, 66, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 117, 95]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 124, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 94, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 95, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 118, 134]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([199, 118, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([95, 109, 113]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:pink_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 114, 110]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 69, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 86, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([155, 120, 130]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 155, 130]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 121, 158]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 155, 167]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 46, 100]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([110, 53, 89]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:purple_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 43, 159]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([82, 43, 69]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([81, 49, 47]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:purple_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:purple_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([139, 87, 106]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([158, 109, 96]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 46, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([118, 54, 67]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 90, 99]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([149, 112, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([111, 67, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 83, 70]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 49, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 42, 156]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 82, 117]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:purple_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([56, 102, 112]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([152, 68, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 85, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 119, 85]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([186, 155, 111]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 119, 113]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([211, 154, 148]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 44, 55]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 53, 69]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:red_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([148, 39, 32]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:red_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([94, 41, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 48, 27]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:red_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([151, 86, 61]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([163, 108, 77]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 45, 39]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 54, 47]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 88, 55]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 112, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 66, 41]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 82, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([146, 46, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 39, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 81, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:red_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([61, 102, 92]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 85, 49]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:spruce_desk", ConstBlockType { 
@@ -32042,6 +34322,18 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 89, 51]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 87, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 88, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([39, 110, 100]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:warped_desk", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 115, 107]) },
 		sign_material: None,
@@ -32050,20 +34342,428 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 115, 107]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([40, 109, 100]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([41, 112, 103]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 132, 108]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 113, 80]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([188, 183, 151]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([195, 183, 140]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([206, 183, 179]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 183, 177]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([137, 108, 121]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 81, 98]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:white_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([209, 220, 220]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([115, 105, 90]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 77, 56]) },
 		sign_material: None,
 }),
 	("valhelsia_furniture:white_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:white_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([172, 150, 127]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 137, 106]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([142, 109, 105]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([132, 82, 76]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([166, 152, 121]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 140, 97]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([144, 130, 107]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([134, 110, 79]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([200, 207, 198]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([204, 217, 216]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([97, 145, 138]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:white_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 130, 121]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 120, 49]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_acacia_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([176, 108, 54]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([189, 171, 92]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_birch_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([196, 178, 114]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([207, 171, 120]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_cherry_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([221, 177, 151]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([138, 96, 62]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_crimson_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([125, 75, 72]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:yellow_curtain", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([213, 186, 52]) },
 		sign_material: None,
 }),
+	("valhelsia_furniture:yellow_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([117, 93, 32]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_dark_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([96, 71, 30]) },
+		sign_material: None,
+}),
 	("valhelsia_furniture:yellow_fabric_desk_lamp", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 101, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([174, 138, 68]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_jungle_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 131, 80]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([143, 97, 46]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_mangrove_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([133, 77, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([167, 140, 62]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_oak_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 135, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([145, 118, 48]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_spruce_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 105, 53]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_acacia_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_acacia_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_birch_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_birch_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_cherry_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_cherry_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_crimson_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_crimson_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_dark_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_dark_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_jungle_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_jungle_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_mangrove_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_mangrove_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_oak_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_oak_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_spruce_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_spruce_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([203, 177, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_upholstered_warped_stool", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([208, 184, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_warped_chair", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([99, 133, 79]) },
+		sign_material: None,
+}),
+	("valhelsia_furniture:yellow_warped_table", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 125, 95]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:acacia_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 96, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_black_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([49, 41, 45]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_blue_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([47, 55, 90]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_brown_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([101, 99, 85]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_cyan_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([78, 144, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([106, 87, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_gray_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 82, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_green_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([128, 139, 103]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_light_blue_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 166, 183]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_light_gray_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 141, 143]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_lime_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([157, 165, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_magenta_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([193, 124, 178]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_orange_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([161, 146, 113]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_pink_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([210, 146, 167]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_purple_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 57, 78]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_red_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([170, 82, 82]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_white_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([175, 186, 191]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:big_yellow_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([180, 159, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:birch_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 218, 214]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:black_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 38, 41]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:black_metal_framed_glass", ConstBlockType { 
@@ -32074,12 +34774,24 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:black_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 50, 44]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:blue_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([43, 47, 81]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:blue_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 103]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:blue_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:blue_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 66, 85]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:bone_pile", ConstBlockType { 
@@ -32091,7 +34803,11 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		sign_material: None,
 }),
 	("valhelsia_structures:brazier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 152, 149]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 122, 125]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:brown_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 94, 86]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:brown_metal_framed_glass", ConstBlockType { 
@@ -32100,6 +34816,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 }),
 	("valhelsia_structures:brown_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:brown_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([89, 65, 47]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:bundled_acacia_posts", ConstBlockType { 
@@ -32178,12 +34898,112 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 55, 76]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:cracked_big_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 73, 64]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cracked_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([70, 68, 60]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:crimson_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 26, 30]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_acacia_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([103, 96, 86]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_birch_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([220, 218, 214]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_crimson_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([93, 26, 30]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_dark_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 46, 26]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_jungle_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 68, 25]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_lapidified_jungle_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 93, 60]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_mangrove_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 66, 41]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 85, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_spruce_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 37, 16]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_acacia_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 92, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_birch_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 173, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_crimson_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 56, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_dark_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 55, 35]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_jungle_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 131, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_mangrove_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 54, 47]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 140, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_spruce_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 88, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_stripped_warped_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 148, 145]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cut_warped_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 59, 77]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cyan_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([74, 141, 146]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:cyan_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 86, 95]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:cyan_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:cyan_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 82, 74]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:dark_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([60, 46, 26]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:doused_soul_torch", ConstBlockType { 
@@ -32210,12 +35030,28 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([59, 68, 64]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 85, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:gray_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([75, 76, 78]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:gray_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([68, 68, 68]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:gray_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:gray_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([79, 73, 65]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:green_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 134, 96]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:green_metal_framed_glass", ConstBlockType { 
@@ -32226,12 +35062,20 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:green_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 73, 41]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:hanging_vines", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([126, 126, 126]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:hibiscus", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([87, 145, 73]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:jungle_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([85, 68, 25]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:lapidified_jungle_button", ConstBlockType { 
@@ -32254,6 +35098,10 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:lapidified_jungle_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 93, 60]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:lapidified_jungle_pressure_plate", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 111, 84]) },
 		sign_material: None,
@@ -32270,12 +35118,24 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([104, 93, 59]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:light_blue_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([116, 161, 182]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:light_blue_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([77, 95, 116]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:light_blue_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:light_blue_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([64, 87, 98]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:light_gray_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([123, 142, 144]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:light_gray_metal_framed_glass", ConstBlockType { 
@@ -32286,12 +35146,28 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:light_gray_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([91, 81, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lime_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([140, 162, 75]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:lime_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 112, 50]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:lime_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:lime_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([84, 97, 42]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:magenta_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 113, 173]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:magenta_metal_framed_glass", ConstBlockType { 
@@ -32302,12 +35178,28 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:magenta_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([105, 57, 84]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:mangrove_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([83, 66, 41]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([73, 76, 76]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([109, 85, 50]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:orange_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([154, 149, 119]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:orange_metal_framed_glass", ConstBlockType { 
@@ -32318,8 +35210,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:orange_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([124, 75, 38]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:paper_wall", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([80, 52, 0]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:pink_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([202, 139, 160]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:pink_metal_framed_glass", ConstBlockType { 
@@ -32330,12 +35230,28 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:pink_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([120, 74, 79]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:purple_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([76, 56, 88]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:purple_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 63, 103]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:purple_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:purple_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([86, 53, 85]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:red_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([164, 77, 79]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:red_metal_framed_glass", ConstBlockType { 
@@ -32346,12 +35262,56 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:red_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([102, 54, 45]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:soul_brazier", ConstBlockType { 
-		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([150, 152, 149]) },
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 122, 125]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:special_spawner", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([62, 60, 71]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:spruce_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([58, 37, 16]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_acacia_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 92, 59]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_birch_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([194, 173, 116]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_crimson_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([135, 56, 88]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_dark_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([71, 55, 35]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_jungle_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([169, 131, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_mangrove_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([119, 54, 47]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_oak_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([173, 140, 83]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_spruce_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([112, 88, 51]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:stripped_warped_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([55, 148, 145]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:unlit_lantern", ConstBlockType { 
@@ -32362,6 +35322,14 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 64, 81]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:warped_post", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([57, 59, 77]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:white_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([185, 189, 192]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:white_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 130, 130]) },
 		sign_material: None,
@@ -32370,12 +35338,24 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
 		sign_material: None,
 }),
+	("valhelsia_structures:white_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([122, 113, 105]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:yellow_glazed_jar", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([171, 151, 81]) },
+		sign_material: None,
+}),
 	("valhelsia_structures:yellow_metal_framed_glass", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([121, 121, 59]) },
 		sign_material: None,
 }),
 	("valhelsia_structures:yellow_metal_framed_glass_pane", ConstBlockType { 
 		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([72, 72, 72]) },
+		sign_material: None,
+}),
+	("valhelsia_structures:yellow_sleeping_bag", ConstBlockType { 
+		block_color: BlockColor { flags: make_bitflags!(BlockFlag::{Opaque}), color: Color([130, 100, 42]) },
 		sign_material: None,
 }),
 	("waystones:black_sharestone", ConstBlockType { 

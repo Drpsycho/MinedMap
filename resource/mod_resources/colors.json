@@ -239,6 +239,11 @@
     "g": 102,
     "r": 88
   },
+  "atmospheric:blood_orange": {
+    "b": 44,
+    "g": 62,
+    "r": 170
+  },
   "atmospheric:blood_orange_crate": {
     "b": 54,
     "g": 82,
@@ -669,6 +674,11 @@
     "g": 55,
     "r": 58
   },
+  "atmospheric:hot_monkey_brush": {
+    "b": 33,
+    "g": 111,
+    "r": 137
+  },
   "atmospheric:hot_wall_monkey_brush": {
     "b": 33,
     "g": 111,
@@ -1039,6 +1049,11 @@
     "g": 43,
     "r": 66
   },
+  "atmospheric:orange": {
+    "b": 24,
+    "g": 109,
+    "r": 213
+  },
   "atmospheric:orange_crate": {
     "b": 41,
     "g": 114,
@@ -1399,6 +1414,11 @@
     "g": 84,
     "r": 190
   },
+  "atmospheric:scalding_monkey_brush": {
+    "b": 40,
+    "g": 95,
+    "r": 120
+  },
   "atmospheric:scalding_wall_monkey_brush": {
     "b": 40,
     "g": 95,
@@ -1583,6 +1603,11 @@
     "b": 79,
     "g": 95,
     "r": 147
+  },
+  "atmospheric:warm_monkey_brush": {
+    "b": 41,
+    "g": 116,
+    "r": 115
   },
   "atmospheric:warm_wall_monkey_brush": {
     "b": 41,
@@ -1790,9 +1815,9 @@
     "r": 108
   },
   "beachparty:coconut_cocktail": {
-    "b": 25,
-    "g": 38,
-    "r": 61
+    "b": 196,
+    "g": 217,
+    "r": 199
   },
   "beachparty:hanging_coconut": {
     "b": 52,
@@ -1830,9 +1855,9 @@
     "r": 194
   },
   "beachparty:palm_bar_stool": {
-    "b": 216,
-    "g": 172,
-    "r": 56
+    "b": 71,
+    "g": 155,
+    "r": 193
   },
   "beachparty:palm_button": {
     "b": 71,
@@ -1930,9 +1955,9 @@
     "r": 173
   },
   "beachparty:palm_torch": {
-    "b": 48,
-    "g": 165,
-    "r": 243
+    "b": 80,
+    "g": 160,
+    "r": 204
   },
   "beachparty:palm_trapdoor": {
     "b": 68,
@@ -1950,9 +1975,9 @@
     "r": 193
   },
   "beachparty:palm_wall_torch": {
-    "b": 48,
-    "g": 165,
-    "r": 243
+    "b": 80,
+    "g": 160,
+    "r": 204
   },
   "beachparty:palm_wood": {
     "b": 41,
@@ -2965,6 +2990,11 @@
     "r": 20
   },
   "betterend:smaragdant_crystal_bricks_stairs": {
+    "b": 130,
+    "g": 148,
+    "r": 0
+  },
+  "betterend:smaragdant_crystal_bricks_wall": {
     "b": 130,
     "g": 148,
     "r": 0
@@ -6134,6 +6164,11 @@
     "g": 43,
     "r": 121
   },
+  "biomesoplenty:flowering_oak_leaves": {
+    "b": 144,
+    "g": 143,
+    "r": 144
+  },
   "biomesoplenty:flowering_oak_sapling": {
     "b": 65,
     "g": 125,
@@ -6689,6 +6724,11 @@
     "g": 151,
     "r": 192
   },
+  "biomesoplenty:orange_maple_leaf_pile": {
+    "b": 28,
+    "g": 65,
+    "r": 138
+  },
   "biomesoplenty:orange_maple_leaves": {
     "b": 25,
     "g": 57,
@@ -6848,6 +6888,11 @@
     "b": 61,
     "g": 121,
     "r": 122
+  },
+  "biomesoplenty:pine_leaves": {
+    "b": 149,
+    "g": 150,
+    "r": 149
   },
   "biomesoplenty:pine_log": {
     "b": 60,
@@ -7014,11 +7059,6 @@
     "g": 72,
     "r": 75
   },
-  "biomesoplenty:potted_pink_daffodil": {
-    "b": 156,
-    "g": 133,
-    "r": 154
-  },
   "biomesoplenty:potted_pink_hibiscus": {
     "b": 77,
     "g": 137,
@@ -7098,6 +7138,11 @@
     "b": 102,
     "g": 158,
     "r": 147
+  },
+  "biomesoplenty:red_maple_leaf_pile": {
+    "b": 48,
+    "g": 50,
+    "r": 127
   },
   "biomesoplenty:red_maple_leaves": {
     "b": 43,
@@ -7713,6 +7758,11 @@
     "b": 180,
     "g": 183,
     "r": 157
+  },
+  "biomesoplenty:yellow_maple_leaf_pile": {
+    "b": 0,
+    "g": 108,
+    "r": 161
   },
   "biomesoplenty:yellow_maple_leaves": {
     "b": 0,
@@ -8764,6 +8814,11 @@
     "g": 17,
     "r": 25
   },
+  "cataclysm:pointed_icicle": {
+    "b": 255,
+    "g": 233,
+    "r": 221
+  },
   "cataclysm:polished_azure_seastone": {
     "b": 205,
     "g": 207,
@@ -8880,9 +8935,9 @@
     "r": 124
   },
   "crockpot:asparagus_soup": {
-    "b": 43,
-    "g": 69,
-    "r": 144
+    "b": 26,
+    "g": 63,
+    "r": 122
   },
   "crockpot:asparaguses": {
     "b": 69,
@@ -8890,54 +8945,49 @@
     "r": 49
   },
   "crockpot:avaj": {
-    "b": 172,
-    "g": 160,
-    "r": 143
+    "b": 131,
+    "g": 120,
+    "r": 129
   },
   "crockpot:bacon_eggs": {
-    "b": 125,
-    "g": 139,
-    "r": 160
-  },
-  "crockpot:birdcage": {
-    "b": 61,
-    "g": 176,
-    "r": 222
+    "b": 92,
+    "g": 131,
+    "r": 194
   },
   "crockpot:bone_soup": {
-    "b": 94,
-    "g": 124,
-    "r": 168
+    "b": 91,
+    "g": 119,
+    "r": 153
   },
   "crockpot:bone_stew": {
-    "b": 154,
-    "g": 146,
-    "r": 92
+    "b": 118,
+    "g": 109,
+    "r": 74
   },
   "crockpot:breakfast_skillet": {
-    "b": 95,
-    "g": 104,
-    "r": 114
+    "b": 83,
+    "g": 98,
+    "r": 104
   },
   "crockpot:bunny_stew": {
-    "b": 155,
-    "g": 163,
-    "r": 178
+    "b": 118,
+    "g": 128,
+    "r": 151
   },
   "crockpot:california_roll": {
-    "b": 101,
-    "g": 136,
-    "r": 120
+    "b": 100,
+    "g": 148,
+    "r": 136
   },
   "crockpot:candy": {
-    "b": 165,
-    "g": 187,
-    "r": 196
+    "b": 161,
+    "g": 146,
+    "r": 135
   },
   "crockpot:ceviche": {
-    "b": 155,
-    "g": 152,
-    "r": 151
+    "b": 88,
+    "g": 139,
+    "r": 154
   },
   "crockpot:corns": {
     "b": 0,
@@ -8945,9 +8995,9 @@
     "r": 9
   },
   "crockpot:crock_pot": {
-    "b": 89,
-    "g": 96,
-    "r": 103
+    "b": 107,
+    "g": 110,
+    "r": 112
   },
   "crockpot:eggplants": {
     "b": 38,
@@ -8955,29 +9005,29 @@
     "r": 77
   },
   "crockpot:fish_sticks": {
-    "b": 95,
-    "g": 152,
-    "r": 162
+    "b": 42,
+    "g": 130,
+    "r": 164
   },
   "crockpot:fish_tacos": {
-    "b": 120,
-    "g": 160,
-    "r": 179
+    "b": 67,
+    "g": 109,
+    "r": 137
   },
   "crockpot:flower_salad": {
-    "b": 124,
-    "g": 128,
-    "r": 71
+    "b": 144,
+    "g": 160,
+    "r": 131
   },
   "crockpot:froggle_bunwich": {
-    "b": 82,
-    "g": 127,
-    "r": 147
+    "b": 30,
+    "g": 108,
+    "r": 127
   },
   "crockpot:fruit_medley": {
-    "b": 135,
-    "g": 139,
-    "r": 176
+    "b": 128,
+    "g": 125,
+    "r": 160
   },
   "crockpot:garlics": {
     "b": 10,
@@ -8985,84 +9035,84 @@
     "r": 14
   },
   "crockpot:gazpacho": {
-    "b": 119,
-    "g": 174,
-    "r": 116
+    "b": 91,
+    "g": 157,
+    "r": 92
   },
   "crockpot:glow_berry_mousse": {
-    "b": 128,
-    "g": 187,
-    "r": 220
+    "b": 103,
+    "g": 148,
+    "r": 192
   },
   "crockpot:honey_ham": {
-    "b": 105,
-    "g": 143,
-    "r": 166
+    "b": 34,
+    "g": 103,
+    "r": 173
   },
   "crockpot:honey_nuggets": {
-    "b": 35,
-    "g": 119,
-    "r": 143
-  },
-  "crockpot:hot_chili": {
-    "b": 62,
-    "g": 135,
-    "r": 108
-  },
-  "crockpot:hot_cocoa": {
-    "b": 179,
-    "g": 179,
-    "r": 179
-  },
-  "crockpot:ice_cream": {
-    "b": 182,
-    "g": 132,
+    "b": 28,
+    "g": 102,
     "r": 130
   },
+  "crockpot:hot_chili": {
+    "b": 39,
+    "g": 85,
+    "r": 101
+  },
+  "crockpot:hot_cocoa": {
+    "b": 145,
+    "g": 135,
+    "r": 132
+  },
+  "crockpot:ice_cream": {
+    "b": 154,
+    "g": 111,
+    "r": 125
+  },
   "crockpot:iced_tea": {
-    "b": 121,
-    "g": 147,
-    "r": 193
+    "b": 97,
+    "g": 135,
+    "r": 190
   },
   "crockpot:jammy_preserves": {
-    "b": 110,
-    "g": 107,
-    "r": 143
+    "b": 33,
+    "g": 33,
+    "r": 104
   },
   "crockpot:kabobs": {
-    "b": 85,
-    "g": 110,
-    "r": 126
+    "b": 69,
+    "g": 105,
+    "r": 135
   },
   "crockpot:mashed_potatoes": {
-    "b": 170,
-    "g": 207,
-    "r": 214
+    "b": 142,
+    "g": 179,
+    "r": 189
   },
   "crockpot:meat_balls": {
-    "b": 77,
-    "g": 88,
-    "r": 138
+    "b": 29,
+    "g": 40,
+    "r": 95
   },
   "crockpot:monster_lasagna": {
-    "b": 94,
-    "g": 127,
-    "r": 165
+    "b": 64,
+    "g": 116,
+    "r": 164
   },
   "crockpot:monster_tartare": {
-    "b": 163,
-    "g": 154,
-    "r": 155
+    "b": 119,
+    "g": 134,
+    "r": 139
   },
   "crockpot:moqueca": {
-    "b": 71,
+    "b": 62,
     "g": 82,
-    "r": 84
+    "r": 82
   },
   "crockpot:mushy_cake": {
-    "b": 93,
-    "g": 100,
-    "r": 124
+    "b": 64,
+    "g": 75,
+    "r": 127
   },
   "crockpot:onions": {
     "b": 19,
@@ -9070,9 +9120,9 @@
     "r": 35
   },
   "crockpot:pepper_popper": {
-    "b": 99,
-    "g": 117,
-    "r": 142
+    "b": 54,
+    "g": 98,
+    "r": 138
   },
   "crockpot:peppers": {
     "b": 13,
@@ -9080,84 +9130,84 @@
     "r": 33
   },
   "crockpot:perogies": {
-    "b": 138,
-    "g": 153,
-    "r": 159
+    "b": 116,
+    "g": 154,
+    "r": 187
   },
   "crockpot:plain_omelette": {
-    "b": 111,
-    "g": 158,
-    "r": 174
-  },
-  "crockpot:portable_crock_pot": {
-    "b": 44,
-    "g": 45,
-    "r": 138
-  },
-  "crockpot:potato_souffle": {
-    "b": 94,
-    "g": 111,
-    "r": 105
-  },
-  "crockpot:potato_tornado": {
-    "b": 80,
-    "g": 131,
+    "b": 114,
+    "g": 138,
     "r": 153
   },
+  "crockpot:portable_crock_pot": {
+    "b": 51,
+    "g": 51,
+    "r": 167
+  },
+  "crockpot:potato_souffle": {
+    "b": 90,
+    "g": 102,
+    "r": 115
+  },
+  "crockpot:potato_tornado": {
+    "b": 52,
+    "g": 135,
+    "r": 169
+  },
   "crockpot:pow_cake": {
-    "b": 65,
-    "g": 155,
-    "r": 173
+    "b": 72,
+    "g": 168,
+    "r": 176
   },
   "crockpot:pumpkin_cookie": {
-    "b": 96,
-    "g": 112,
-    "r": 129
+    "b": 34,
+    "g": 74,
+    "r": 117
   },
   "crockpot:ratatouille": {
-    "b": 135,
-    "g": 146,
-    "r": 148
+    "b": 127,
+    "g": 121,
+    "r": 94
   },
   "crockpot:salmon_sushi": {
-    "b": 126,
-    "g": 133,
-    "r": 149
+    "b": 80,
+    "g": 97,
+    "r": 164
   },
   "crockpot:salsa": {
-    "b": 93,
-    "g": 99,
-    "r": 141
+    "b": 90,
+    "g": 102,
+    "r": 125
   },
   "crockpot:scotch_egg": {
-    "b": 119,
-    "g": 136,
-    "r": 157
+    "b": 104,
+    "g": 137,
+    "r": 179
   },
   "crockpot:seafood_gumbo": {
-    "b": 119,
-    "g": 126,
-    "r": 81
+    "b": 116,
+    "g": 128,
+    "r": 116
   },
   "crockpot:stuffed_eggplant": {
-    "b": 104,
-    "g": 104,
-    "r": 114
+    "b": 89,
+    "g": 80,
+    "r": 112
   },
   "crockpot:surf_n_turf": {
-    "b": 117,
-    "g": 129,
-    "r": 147
+    "b": 91,
+    "g": 121,
+    "r": 158
   },
   "crockpot:taffy": {
-    "b": 199,
-    "g": 183,
-    "r": 157
+    "b": 181,
+    "g": 152,
+    "r": 117
   },
   "crockpot:tea": {
-    "b": 164,
-    "g": 192,
-    "r": 212
+    "b": 136,
+    "g": 150,
+    "r": 175
   },
   "crockpot:tomatoes": {
     "b": 46,
@@ -9165,14 +9215,14 @@
     "r": 76
   },
   "crockpot:tropical_bouillabaisse": {
-    "b": 185,
-    "g": 205,
-    "r": 219
+    "b": 92,
+    "g": 117,
+    "r": 154
   },
   "crockpot:turkey_dinner": {
-    "b": 77,
-    "g": 124,
-    "r": 141
+    "b": 42,
+    "g": 101,
+    "r": 126
   },
   "crockpot:unknown_crops": {
     "b": 74,
@@ -9180,24 +9230,24 @@
     "r": 59
   },
   "crockpot:veg_stinger": {
-    "b": 125,
-    "g": 118,
+    "b": 96,
+    "g": 79,
     "r": 166
   },
   "crockpot:volt_goat_jelly": {
-    "b": 154,
-    "g": 101,
-    "r": 115
+    "b": 147,
+    "g": 67,
+    "r": 89
   },
   "crockpot:watermelon_icle": {
-    "b": 146,
-    "g": 142,
-    "r": 145
+    "b": 165,
+    "g": 152,
+    "r": 180
   },
   "crockpot:wet_goop": {
-    "b": 113,
-    "g": 135,
-    "r": 132
+    "b": 135,
+    "g": 179,
+    "r": 171
   },
   "decorative_blocks:acacia_beam": {
     "b": 55,
@@ -9504,6 +9554,11 @@
     "g": 145,
     "r": 75
   },
+  "environmental:blue_hanging_wisteria_leaves": {
+    "b": 246,
+    "g": 183,
+    "r": 128
+  },
   "environmental:blue_wisteria_leaf_pile": {
     "b": 247,
     "g": 189,
@@ -9535,14 +9590,29 @@
     "r": 169
   },
   "environmental:cartwheel": {
-    "b": 131,
-    "g": 202,
-    "r": 132
+    "b": 137,
+    "g": 167,
+    "r": 191
+  },
+  "environmental:cattail": {
+    "b": 24,
+    "g": 70,
+    "r": 53
   },
   "environmental:cattail_fluff_block": {
     "b": 110,
     "g": 131,
     "r": 154
+  },
+  "environmental:cattail_sprout": {
+    "b": 56,
+    "g": 94,
+    "r": 87
+  },
+  "environmental:cattail_stalk": {
+    "b": 24,
+    "g": 67,
+    "r": 42
   },
   "environmental:cattail_thatch": {
     "b": 28,
@@ -9794,6 +9864,11 @@
     "g": 103,
     "r": 133
   },
+  "environmental:magenta_wall_hibiscus": {
+    "b": 177,
+    "g": 94,
+    "r": 158
+  },
   "environmental:moody_plum_leaf_pile": {
     "b": 109,
     "g": 106,
@@ -9823,6 +9898,11 @@
     "b": 54,
     "g": 130,
     "r": 167
+  },
+  "environmental:orange_wall_hibiscus": {
+    "b": 54,
+    "g": 130,
+    "r": 204
   },
   "environmental:pine_beehive": {
     "b": 109,
@@ -9949,10 +10029,20 @@
     "g": 137,
     "r": 114
   },
+  "environmental:pink_hanging_wisteria_leaves": {
+    "b": 187,
+    "g": 150,
+    "r": 228
+  },
   "environmental:pink_hibiscus": {
     "b": 119,
     "g": 116,
     "r": 174
+  },
+  "environmental:pink_wall_hibiscus": {
+    "b": 134,
+    "g": 113,
+    "r": 201
   },
   "environmental:pink_wisteria_leaf_pile": {
     "b": 192,
@@ -10119,11 +10209,6 @@
     "g": 202,
     "r": 132
   },
-  "environmental:potted_cattail": {
-    "b": 30,
-    "g": 57,
-    "r": 95
-  },
   "environmental:potted_cheerful_plum_sapling": {
     "b": 135,
     "g": 119,
@@ -10249,10 +10334,20 @@
     "g": 134,
     "r": 89
   },
+  "environmental:purple_hanging_wisteria_leaves": {
+    "b": 234,
+    "g": 134,
+    "r": 187
+  },
   "environmental:purple_hibiscus": {
     "b": 153,
     "g": 119,
     "r": 118
+  },
+  "environmental:purple_wall_hibiscus": {
+    "b": 178,
+    "g": 117,
+    "r": 131
   },
   "environmental:purple_wisteria_leaf_pile": {
     "b": 235,
@@ -10278,6 +10373,11 @@
     "b": 54,
     "g": 77,
     "r": 173
+  },
+  "environmental:red_wall_hibiscus": {
+    "b": 62,
+    "g": 81,
+    "r": 185
   },
   "environmental:slabfish_effigy": {
     "b": 77,
@@ -10373,6 +10473,11 @@
     "b": 93,
     "g": 153,
     "r": 98
+  },
+  "environmental:white_hanging_wisteria_leaves": {
+    "b": 184,
+    "g": 216,
+    "r": 214
   },
   "environmental:white_lotus_flower": {
     "b": 188,
@@ -10634,6 +10739,11 @@
     "g": 168,
     "r": 181
   },
+  "environmental:yellow_wall_hibiscus": {
+    "b": 81,
+    "g": 177,
+    "r": 210
+  },
   "farmersdelight:acacia_cabinet": {
     "b": 54,
     "g": 97,
@@ -10669,10 +10779,20 @@
     "g": 120,
     "r": 159
   },
+  "farmersdelight:budding_tomatoes": {
+    "b": 56,
+    "g": 120,
+    "r": 63
+  },
   "farmersdelight:cabbage_crate": {
     "b": 57,
     "g": 116,
     "r": 99
+  },
+  "farmersdelight:cabbages": {
+    "b": 52,
+    "g": 110,
+    "r": 59
   },
   "farmersdelight:canvas_rug": {
     "b": 97,
@@ -10805,9 +10925,9 @@
     "r": 91
   },
   "farmersdelight:roast_chicken_block": {
-    "b": 137,
-    "g": 154,
-    "r": 183
+    "b": 17,
+    "g": 66,
+    "r": 91
   },
   "farmersdelight:rope": {
     "b": 25,
@@ -10825,9 +10945,9 @@
     "r": 124
   },
   "farmersdelight:shepherds_pie_block": {
-    "b": 10,
-    "g": 54,
-    "r": 78
+    "b": 29,
+    "g": 80,
+    "r": 117
   },
   "farmersdelight:skillet": {
     "b": 55,
@@ -10868,6 +10988,11 @@
     "b": 39,
     "g": 54,
     "r": 112
+  },
+  "farmersdelight:tomatoes": {
+    "b": 55,
+    "g": 117,
+    "r": 63
   },
   "farmersdelight:warped_cabinet": {
     "b": 112,
@@ -10956,23 +11081,18 @@
   },
   "geckolib:fertilizer": {
     "b": 96,
-    "g": 111,
-    "r": 126
+    "g": 109,
+    "r": 122
   },
   "geckolib:gecko_habitat": {
     "b": 96,
-    "g": 111,
-    "r": 126
+    "g": 109,
+    "r": 122
   },
   "grapplemod:block_grapple_modifier": {
     "b": 47,
     "g": 76,
     "r": 81
-  },
-  "graveyard:acacia_coffin": {
-    "b": 46,
-    "g": 82,
-    "r": 151
   },
   "graveyard:altar": {
     "b": 45,
@@ -10994,16 +11114,6 @@
     "g": 60,
     "r": 60
   },
-  "graveyard:bamboo_coffin": {
-    "b": 74,
-    "g": 157,
-    "r": 175
-  },
-  "graveyard:birch_coffin": {
-    "b": 109,
-    "g": 157,
-    "r": 172
-  },
   "graveyard:black_urn": {
     "b": 32,
     "g": 30,
@@ -11013,11 +11123,6 @@
     "b": 139,
     "g": 64,
     "r": 47
-  },
-  "graveyard:bone_remains": {
-    "b": 168,
-    "g": 167,
-    "r": 168
   },
   "graveyard:brown_urn": {
     "b": 85,
@@ -11029,20 +11134,10 @@
     "g": 26,
     "r": 26
   },
-  "graveyard:cherry_coffin": {
-    "b": 155,
-    "g": 160,
-    "r": 205
-  },
   "graveyard:creeper_skeleton": {
     "b": 173,
     "g": 190,
     "r": 190
-  },
-  "graveyard:crimson_coffin": {
-    "b": 63,
-    "g": 44,
-    "r": 90
   },
   "graveyard:cyan_urn": {
     "b": 125,
@@ -11069,15 +11164,10 @@
     "g": 39,
     "r": 40
   },
-  "graveyard:dark_oak_coffin": {
-    "b": 20,
-    "g": 39,
-    "r": 60
-  },
   "graveyard:fire_brazier": {
-    "b": 49,
-    "g": 49,
-    "r": 49
+    "b": 31,
+    "g": 34,
+    "r": 32
   },
   "graveyard:gloom_stone": {
     "b": 60,
@@ -11099,41 +11189,6 @@
     "g": 142,
     "r": 117
   },
-  "graveyard:hanged_skeleton": {
-    "b": 148,
-    "g": 154,
-    "r": 160
-  },
-  "graveyard:hanged_wither_skeleton": {
-    "b": 44,
-    "g": 51,
-    "r": 55
-  },
-  "graveyard:jungle_coffin": {
-    "b": 72,
-    "g": 102,
-    "r": 142
-  },
-  "graveyard:laterally_lying_skeleton": {
-    "b": 168,
-    "g": 167,
-    "r": 168
-  },
-  "graveyard:laterally_lying_wither_skeleton": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
-  "graveyard:leaning_skeleton": {
-    "b": 168,
-    "g": 167,
-    "r": 168
-  },
-  "graveyard:leaning_wither_skeleton": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
   "graveyard:light_blue_urn": {
     "b": 208,
     "g": 164,
@@ -11149,40 +11204,10 @@
     "g": 197,
     "r": 162
   },
-  "graveyard:lower_bone_staff": {
-    "b": 193,
-    "g": 192,
-    "r": 193
-  },
-  "graveyard:lying_skeleton": {
-    "b": 168,
-    "g": 167,
-    "r": 168
-  },
-  "graveyard:lying_wither_skeleton": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
   "graveyard:magenta_urn": {
     "b": 186,
     "g": 99,
     "r": 205
-  },
-  "graveyard:mangrove_coffin": {
-    "b": 44,
-    "g": 49,
-    "r": 106
-  },
-  "graveyard:middle_bone_staff": {
-    "b": 193,
-    "g": 192,
-    "r": 193
-  },
-  "graveyard:oak_coffin": {
-    "b": 70,
-    "g": 117,
-    "r": 145
   },
   "graveyard:orange_urn": {
     "b": 91,
@@ -11190,14 +11215,9 @@
     "r": 154
   },
   "graveyard:ossuary": {
-    "b": 97,
-    "g": 97,
-    "r": 98
-  },
-  "graveyard:pedestal": {
-    "b": 68,
-    "g": 67,
-    "r": 67
+    "b": 58,
+    "g": 57,
+    "r": 57
   },
   "graveyard:pink_urn": {
     "b": 181,
@@ -11230,34 +11250,14 @@
     "r": 119
   },
   "graveyard:sarcophagus": {
-    "b": 45,
-    "g": 44,
-    "r": 44
+    "b": 58,
+    "g": 57,
+    "r": 57
   },
   "graveyard:scarlet_heart": {
     "b": 31,
     "g": 100,
     "r": 136
-  },
-  "graveyard:skeleton_hand": {
-    "b": 168,
-    "g": 167,
-    "r": 168
-  },
-  "graveyard:skull_on_pike": {
-    "b": 168,
-    "g": 167,
-    "r": 168
-  },
-  "graveyard:skull_pile": {
-    "b": 168,
-    "g": 167,
-    "r": 168
-  },
-  "graveyard:skull_with_rib_cage": {
-    "b": 168,
-    "g": 167,
-    "r": 168
   },
   "graveyard:soil": {
     "b": 43,
@@ -11265,74 +11265,24 @@
     "r": 43
   },
   "graveyard:soul_fire_brazier": {
-    "b": 49,
-    "g": 49,
-    "r": 49
-  },
-  "graveyard:spruce_coffin": {
-    "b": 44,
-    "g": 76,
-    "r": 103
-  },
-  "graveyard:torso_pile": {
-    "b": 168,
-    "g": 167,
-    "r": 168
+    "b": 31,
+    "g": 34,
+    "r": 32
   },
   "graveyard:turf": {
     "b": 156,
     "g": 156,
     "r": 156
   },
-  "graveyard:upper_bone_staff": {
-    "b": 193,
-    "g": 192,
-    "r": 193
-  },
   "graveyard:vase_block": {
-    "b": 119,
-    "g": 134,
-    "r": 167
-  },
-  "graveyard:warped_coffin": {
-    "b": 88,
-    "g": 93,
-    "r": 39
+    "b": 84,
+    "g": 99,
+    "r": 133
   },
   "graveyard:white_urn": {
     "b": 202,
     "g": 212,
     "r": 188
-  },
-  "graveyard:wither_bone_remains": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
-  "graveyard:wither_skeleton_hand": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
-  "graveyard:wither_skull_on_pike": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
-  "graveyard:wither_skull_pile": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
-  "graveyard:wither_skull_with_rib_cage": {
-    "b": 38,
-    "g": 38,
-    "r": 38
-  },
-  "graveyard:wither_torso_pile": {
-    "b": 38,
-    "g": 38,
-    "r": 38
   },
   "graveyard:yellow_urn": {
     "b": 88,
@@ -11644,11 +11594,6 @@
     "g": 100,
     "r": 127
   },
-  "handcrafted:evoker_trophy": {
-    "b": 124,
-    "g": 123,
-    "r": 124
-  },
   "handcrafted:fox_trophy": {
     "b": 48,
     "g": 92,
@@ -11820,14 +11765,9 @@
     "r": 148
   },
   "handcrafted:phantom_trophy": {
-    "b": 98,
-    "g": 82,
-    "r": 83
-  },
-  "handcrafted:pillager_trophy": {
-    "b": 121,
-    "g": 120,
-    "r": 119
+    "b": 48,
+    "g": 92,
+    "r": 122
   },
   "handcrafted:pink_cushion": {
     "b": 167,
@@ -11895,9 +11835,9 @@
     "r": 122
   },
   "handcrafted:skeleton_trophy": {
-    "b": 53,
-    "g": 97,
-    "r": 125
+    "b": 164,
+    "g": 164,
+    "r": 164
   },
   "handcrafted:spider_trophy": {
     "b": 48,
@@ -11928,6 +11868,11 @@
     "b": 48,
     "g": 83,
     "r": 114
+  },
+  "handcrafted:stackable_book": {
+    "b": 47,
+    "g": 105,
+    "r": 165
   },
   "handcrafted:stone_corner_trim": {
     "b": 123,
@@ -11982,11 +11927,6 @@
   "handcrafted:tropical_fish_trophy": {
     "b": 48,
     "g": 92,
-    "r": 122
-  },
-  "handcrafted:vindicator_trophy": {
-    "b": 124,
-    "g": 123,
     "r": 122
   },
   "handcrafted:warped_corner_trim": {
@@ -12058,11 +11998,6 @@
     "b": 211,
     "g": 210,
     "r": 193
-  },
-  "handcrafted:witch_trophy": {
-    "b": 124,
-    "g": 123,
-    "r": 124
   },
   "handcrafted:wither_skeleton_trophy": {
     "b": 48,
@@ -12574,41 +12509,6 @@
     "g": 96,
     "r": 96
   },
-  "iceandfire:pixie_jar_0": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
-  "iceandfire:pixie_jar_1": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
-  "iceandfire:pixie_jar_2": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
-  "iceandfire:pixie_jar_3": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
-  "iceandfire:pixie_jar_4": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
-  "iceandfire:pixie_jar_5": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
-  "iceandfire:pixie_jar_empty": {
-    "b": 221,
-    "g": 217,
-    "r": 181
-  },
   "iceandfire:raw_silver_block": {
     "b": 149,
     "g": 118,
@@ -12725,9 +12625,9 @@
     "r": 198
   },
   "irons_spellbooks:alchemist_cauldron": {
-    "b": 46,
-    "g": 47,
-    "r": 50
+    "b": 36,
+    "g": 35,
+    "r": 36
   },
   "irons_spellbooks:arcane_anvil": {
     "b": 195,
@@ -12739,25 +12639,15 @@
     "g": 204,
     "r": 204
   },
-  "irons_spellbooks:armor_pile": {
-    "b": 64,
-    "g": 57,
-    "r": 68
-  },
-  "irons_spellbooks:firefly_jar": {
-    "b": 171,
-    "g": 181,
-    "r": 164
-  },
   "irons_spellbooks:inscription_table": {
-    "b": 47,
-    "g": 56,
-    "r": 75
+    "b": 48,
+    "g": 57,
+    "r": 76
   },
   "irons_spellbooks:pedestal": {
-    "b": 110,
-    "g": 111,
-    "r": 108
+    "b": 106,
+    "g": 109,
+    "r": 104
   },
   "irons_spellbooks:scroll_forge": {
     "b": 59,
@@ -12778,16 +12668,6 @@
     "b": 119,
     "g": 171,
     "r": 188
-  },
-  "legendary_additions:captain_chair": {
-    "b": 53,
-    "g": 62,
-    "r": 113
-  },
-  "legendary_additions:captain_chair_top": {
-    "b": 53,
-    "g": 62,
-    "r": 113
   },
   "legendary_additions:carved_acacia_log": {
     "b": 44,
@@ -12839,25 +12719,15 @@
     "g": 129,
     "r": 163
   },
-  "legendary_additions:honey_pond": {
-    "b": 97,
-    "g": 103,
-    "r": 94
-  },
   "legendary_additions:jungle_window_pane": {
     "b": 61,
     "g": 93,
     "r": 135
   },
-  "legendary_additions:meat_rack": {
-    "b": 62,
-    "g": 88,
-    "r": 115
-  },
   "legendary_additions:moss": {
-    "b": 54,
-    "g": 110,
-    "r": 81
+    "b": 50,
+    "g": 85,
+    "r": 66
   },
   "legendary_additions:mud_trap": {
     "b": 75,
@@ -12868,11 +12738,6 @@
     "b": 65,
     "g": 110,
     "r": 138
-  },
-  "legendary_additions:obelisk": {
-    "b": 49,
-    "g": 132,
-    "r": 58
   },
   "legendary_additions:ornate_iron_window": {
     "b": 101,
@@ -12974,21 +12839,6 @@
     "g": 45,
     "r": 64
   },
-  "legendary_additions:tribal_torch": {
-    "b": 65,
-    "g": 100,
-    "r": 126
-  },
-  "legendary_additions:tribal_torch_down": {
-    "b": 65,
-    "g": 100,
-    "r": 126
-  },
-  "legendary_additions:tribal_torch_wall": {
-    "b": 65,
-    "g": 100,
-    "r": 126
-  },
   "legendary_additions:warped_window_pane": {
     "b": 119,
     "g": 125,
@@ -13048,6 +12898,11 @@
     "b": 27,
     "g": 84,
     "r": 113
+  },
+  "lootr:trophy": {
+    "b": 57,
+    "g": 73,
+    "r": 84
   },
   "mobs_of_mythology:bronze_block": {
     "b": 71,
@@ -15059,10 +14914,20 @@
     "g": 157,
     "r": 167
   },
+  "projectvibrantjourneys:sandy_sprouts": {
+    "b": 172,
+    "g": 221,
+    "r": 211
+  },
   "projectvibrantjourneys:sea_oats": {
     "b": 100,
     "g": 175,
     "r": 203
+  },
+  "projectvibrantjourneys:short_grass": {
+    "b": 142,
+    "g": 142,
+    "r": 142
   },
   "projectvibrantjourneys:small_cactus": {
     "b": 34,
@@ -15133,6 +14998,11 @@
     "b": 238,
     "g": 242,
     "r": 241
+  },
+  "quark:ancient_hedge": {
+    "b": 60,
+    "g": 198,
+    "r": 191
   },
   "quark:ancient_ladder": {
     "b": 206,
@@ -15454,6 +15324,11 @@
     "g": 17,
     "r": 29
   },
+  "quark:black_stool": {
+    "b": 53,
+    "g": 71,
+    "r": 83
+  },
   "quark:blackstone_bricks": {
     "b": 41,
     "g": 37,
@@ -15594,6 +15469,11 @@
     "g": 36,
     "r": 56
   },
+  "quark:blue_blossom_hedge": {
+    "b": 181,
+    "g": 163,
+    "r": 77
+  },
   "quark:blue_blossom_leaf_carpet": {
     "b": 181,
     "g": 163,
@@ -15684,6 +15564,11 @@
     "g": 59,
     "r": 71
   },
+  "quark:blue_stool": {
+    "b": 117,
+    "g": 96,
+    "r": 97
+  },
   "quark:bonded_leather": {
     "b": 46,
     "g": 78,
@@ -15728,6 +15613,11 @@
     "b": 33,
     "g": 48,
     "r": 73
+  },
+  "quark:brown_stool": {
+    "b": 58,
+    "g": 94,
+    "r": 128
   },
   "quark:cactus_block": {
     "b": 48,
@@ -15963,6 +15853,11 @@
     "b": 92,
     "g": 88,
     "r": 81
+  },
+  "quark:cyan_stool": {
+    "b": 102,
+    "g": 122,
+    "r": 77
   },
   "quark:dark_oak_bookshelf": {
     "b": 38,
@@ -16239,6 +16134,11 @@
     "g": 43,
     "r": 53
   },
+  "quark:gray_stool": {
+    "b": 86,
+    "g": 105,
+    "r": 110
+  },
   "quark:green_corundum": {
     "b": 41,
     "g": 199,
@@ -16288,6 +16188,11 @@
     "b": 39,
     "g": 78,
     "r": 72
+  },
+  "quark:green_stool": {
+    "b": 47,
+    "g": 108,
+    "r": 108
   },
   "quark:gunpowder_sack": {
     "b": 74,
@@ -16429,6 +16334,11 @@
     "g": 120,
     "r": 165
   },
+  "quark:lavender_blossom_hedge": {
+    "b": 159,
+    "g": 129,
+    "r": 145
+  },
   "quark:lavender_blossom_leaf_carpet": {
     "b": 159,
     "g": 129,
@@ -16474,6 +16384,11 @@
     "g": 106,
     "r": 105
   },
+  "quark:light_blue_stool": {
+    "b": 133,
+    "g": 126,
+    "r": 87
+  },
   "quark:light_gray_framed_glass": {
     "b": 114,
     "g": 115,
@@ -16504,6 +16419,11 @@
     "g": 100,
     "r": 136
   },
+  "quark:light_gray_stool": {
+    "b": 95,
+    "g": 119,
+    "r": 131
+  },
   "quark:lime_framed_glass": {
     "b": 69,
     "g": 131,
@@ -16533,6 +16453,11 @@
     "b": 56,
     "g": 119,
     "r": 105
+  },
+  "quark:lime_stool": {
+    "b": 49,
+    "g": 143,
+    "r": 120
   },
   "quark:limestone": {
     "b": 118,
@@ -16649,6 +16574,11 @@
     "g": 80,
     "r": 139
   },
+  "quark:magenta_stool": {
+    "b": 113,
+    "g": 82,
+    "r": 150
+  },
   "quark:magnet": {
     "b": 87,
     "g": 80,
@@ -16754,6 +16684,11 @@
     "g": 176,
     "r": 176
   },
+  "quark:myalite_bricks_wall": {
+    "b": 176,
+    "g": 176,
+    "r": 176
+  },
   "quark:myalite_crystal": {
     "b": 255,
     "g": 255,
@@ -16775,6 +16710,11 @@
     "r": 184
   },
   "quark:myalite_vertical_slab": {
+    "b": 184,
+    "g": 184,
+    "r": 184
+  },
+  "quark:myalite_wall": {
     "b": 184,
     "g": 184,
     "r": 184
@@ -16808,6 +16748,11 @@
     "b": 38,
     "g": 38,
     "r": 95
+  },
+  "quark:orange_blossom_hedge": {
+    "b": 55,
+    "g": 130,
+    "r": 209
   },
   "quark:orange_blossom_leaf_carpet": {
     "b": 55,
@@ -16873,6 +16818,11 @@
     "b": 43,
     "g": 82,
     "r": 156
+  },
+  "quark:orange_stool": {
+    "b": 44,
+    "g": 111,
+    "r": 179
   },
   "quark:paper_lantern": {
     "b": 231,
@@ -16978,6 +16928,11 @@
     "b": 78,
     "g": 78,
     "r": 152
+  },
+  "quark:pink_stool": {
+    "b": 108,
+    "g": 111,
+    "r": 174
   },
   "quark:pipe": {
     "b": 83,
@@ -17134,11 +17089,6 @@
     "g": 191,
     "r": 164
   },
-  "quark:potted_beetroot": {
-    "b": 31,
-    "g": 89,
-    "r": 98
-  },
   "quark:potted_berries": {
     "b": 53,
     "g": 82,
@@ -17158,26 +17108,6 @@
     "b": 43,
     "g": 118,
     "r": 113
-  },
-  "quark:potted_chorus": {
-    "b": 125,
-    "g": 120,
-    "r": 149
-  },
-  "quark:potted_chorus_twist": {
-    "b": 123,
-    "g": 127,
-    "r": 158
-  },
-  "quark:potted_chorus_weeds": {
-    "b": 146,
-    "g": 176,
-    "r": 199
-  },
-  "quark:potted_cocoa_bean": {
-    "b": 27,
-    "g": 74,
-    "r": 135
   },
   "quark:potted_glow_lichen_growth": {
     "b": 123,
@@ -17204,20 +17134,10 @@
     "g": 128,
     "r": 135
   },
-  "quark:potted_melon": {
-    "b": 30,
-    "g": 127,
-    "r": 86
-  },
   "quark:potted_nether_sprouts": {
     "b": 133,
     "g": 149,
     "r": 19
-  },
-  "quark:potted_nether_wart": {
-    "b": 23,
-    "g": 21,
-    "r": 124
   },
   "quark:potted_orange_blossom_sapling": {
     "b": 75,
@@ -17239,11 +17159,6 @@
     "g": 133,
     "r": 94
   },
-  "quark:potted_pumpkin": {
-    "b": 22,
-    "g": 108,
-    "r": 181
-  },
   "quark:potted_red_blossom_sapling": {
     "b": 84,
     "g": 88,
@@ -17254,20 +17169,10 @@
     "g": 53,
     "r": 140
   },
-  "quark:potted_sea_pickle": {
-    "b": 36,
-    "g": 98,
-    "r": 91
-  },
   "quark:potted_sugar_cane": {
     "b": 95,
     "g": 188,
     "r": 143
-  },
-  "quark:potted_sunflower": {
-    "b": 35,
-    "g": 145,
-    "r": 105
   },
   "quark:potted_tall_grass": {
     "b": 151,
@@ -17313,6 +17218,11 @@
     "b": 93,
     "g": 72,
     "r": 111
+  },
+  "quark:purple_stool": {
+    "b": 115,
+    "g": 75,
+    "r": 123
   },
   "quark:raw_copper_bricks": {
     "b": 87,
@@ -17388,6 +17298,11 @@
     "b": 116,
     "g": 144,
     "r": 176
+  },
+  "quark:red_blossom_hedge": {
+    "b": 77,
+    "g": 88,
+    "r": 196
   },
   "quark:red_blossom_leaf_carpet": {
     "b": 77,
@@ -17478,6 +17393,11 @@
     "b": 40,
     "g": 48,
     "r": 132
+  },
+  "quark:red_stool": {
+    "b": 54,
+    "g": 77,
+    "r": 147
   },
   "quark:redstone_randomizer": {
     "b": 152,
@@ -17959,6 +17879,16 @@
     "g": 174,
     "r": 214
   },
+  "quark:white_stool": {
+    "b": 145,
+    "g": 165,
+    "r": 176
+  },
+  "quark:yellow_blossom_hedge": {
+    "b": 70,
+    "g": 180,
+    "r": 206
+  },
   "quark:yellow_blossom_leaf_carpet": {
     "b": 70,
     "g": 180,
@@ -18024,10 +17954,10 @@
     "g": 131,
     "r": 184
   },
-  "regions_unexplored:acacia_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+  "quark:yellow_stool": {
+    "b": 51,
+    "g": 146,
+    "r": 184
   },
   "regions_unexplored:acacia_shrub": {
     "b": 26,
@@ -18170,9 +18100,9 @@
     "r": 87
   },
   "regions_unexplored:baobab_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 57,
+    "g": 79,
+    "r": 131
   },
   "regions_unexplored:baobab_button": {
     "b": 135,
@@ -18274,11 +18204,6 @@
     "g": 125,
     "r": 98
   },
-  "regions_unexplored:birch_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
-  },
   "regions_unexplored:birch_shrub": {
     "b": 64,
     "g": 147,
@@ -18305,9 +18230,9 @@
     "r": 32
   },
   "regions_unexplored:blackwood_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 14,
+    "g": 20,
+    "r": 26
   },
   "regions_unexplored:blackwood_button": {
     "b": 19,
@@ -18729,11 +18654,6 @@
     "g": 206,
     "r": 206
   },
-  "regions_unexplored:cherry_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
-  },
   "regions_unexplored:cherry_shrub": {
     "b": 176,
     "g": 160,
@@ -18875,9 +18795,9 @@
     "r": 66
   },
   "regions_unexplored:cypress_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 46,
+    "g": 74,
+    "r": 86
   },
   "regions_unexplored:cypress_button": {
     "b": 68,
@@ -18974,11 +18894,6 @@
     "g": 184,
     "r": 160
   },
-  "regions_unexplored:dark_oak_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
-  },
   "regions_unexplored:dark_oak_shrub": {
     "b": 29,
     "g": 99,
@@ -18990,9 +18905,9 @@
     "r": 192
   },
   "regions_unexplored:dead_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 69,
+    "g": 74,
+    "r": 82
   },
   "regions_unexplored:dead_button": {
     "b": 76,
@@ -19130,14 +19045,14 @@
     "r": 68
   },
   "regions_unexplored:dropleaf": {
-    "b": 54,
-    "g": 133,
-    "r": 102
+    "b": 151,
+    "g": 180,
+    "r": 125
   },
   "regions_unexplored:dropleaf_plant": {
-    "b": 54,
-    "g": 133,
-    "r": 102
+    "b": 71,
+    "g": 161,
+    "r": 134
   },
   "regions_unexplored:duckweed": {
     "b": 71,
@@ -19145,19 +19060,24 @@
     "r": 112
   },
   "regions_unexplored:duskmelon": {
-    "b": 192,
-    "g": 180,
-    "r": 120
+    "b": 93,
+    "g": 168,
+    "r": 160
   },
   "regions_unexplored:dusktrap": {
     "b": 164,
     "g": 142,
     "r": 119
   },
-  "regions_unexplored:enchanted_birch_leaf_pile": {
-    "b": 35,
-    "g": 92,
+  "regions_unexplored:elephant_ear": {
+    "b": 168,
+    "g": 168,
     "r": 168
+  },
+  "regions_unexplored:enchanted_birch_leaf_pile": {
+    "b": 208,
+    "g": 207,
+    "r": 208
   },
   "regions_unexplored:enchanted_birch_leaves": {
     "b": 204,
@@ -19175,9 +19095,9 @@
     "r": 69
   },
   "regions_unexplored:eucalyptus_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 147,
+    "g": 120,
+    "r": 71
   },
   "regions_unexplored:eucalyptus_button": {
     "b": 77,
@@ -19305,9 +19225,9 @@
     "r": 86
   },
   "regions_unexplored:glister_bulb": {
-    "b": 252,
-    "g": 161,
-    "r": 204
+    "b": 225,
+    "g": 173,
+    "r": 255
   },
   "regions_unexplored:glister_spire": {
     "b": 236,
@@ -19325,9 +19245,9 @@
     "r": 185
   },
   "regions_unexplored:glistering_ivy": {
-    "b": 252,
-    "g": 161,
-    "r": 204
+    "b": 200,
+    "g": 67,
+    "r": 230
   },
   "regions_unexplored:glistering_ivy_plant": {
     "b": 196,
@@ -19515,19 +19435,19 @@
     "r": 45
   },
   "regions_unexplored:hanging_earlight": {
-    "b": 218,
+    "b": 219,
     "g": 74,
     "r": 69
   },
   "regions_unexplored:hanging_earlight_plant": {
-    "b": 218,
+    "b": 219,
     "g": 74,
     "r": 69
   },
   "regions_unexplored:hanging_prismarite": {
-    "b": 213,
-    "g": 213,
-    "r": 213
+    "b": 214,
+    "g": 214,
+    "r": 214
   },
   "regions_unexplored:hibiscus": {
     "b": 69,
@@ -19535,9 +19455,9 @@
     "r": 224
   },
   "regions_unexplored:hyacinth_bloom": {
-    "b": 238,
-    "g": 245,
-    "r": 210
+    "b": 168,
+    "g": 186,
+    "r": 72
   },
   "regions_unexplored:hyacinth_flowers": {
     "b": 210,
@@ -19553,6 +19473,11 @@
     "b": 124,
     "g": 94,
     "r": 111
+  },
+  "regions_unexplored:icicle": {
+    "b": 230,
+    "g": 184,
+    "r": 146
   },
   "regions_unexplored:joshua_beard": {
     "b": 73,
@@ -19585,9 +19510,9 @@
     "r": 146
   },
   "regions_unexplored:joshua_leaves": {
-    "b": 147,
-    "g": 147,
-    "r": 147
+    "b": 152,
+    "g": 152,
+    "r": 152
   },
   "regions_unexplored:joshua_log": {
     "b": 80,
@@ -19649,20 +19574,15 @@
     "g": 101,
     "r": 115
   },
-  "regions_unexplored:jungle_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
-  },
   "regions_unexplored:jungle_shrub": {
     "b": 18,
     "g": 88,
     "r": 46
   },
   "regions_unexplored:kapok_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 51,
+    "g": 92,
+    "r": 103
   },
   "regions_unexplored:kapok_button": {
     "b": 75,
@@ -19765,9 +19685,9 @@
     "r": 103
   },
   "regions_unexplored:larch_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 68,
+    "g": 78,
+    "r": 84
   },
   "regions_unexplored:larch_button": {
     "b": 120,
@@ -19945,9 +19865,9 @@
     "r": 90
   },
   "regions_unexplored:magnolia_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 61,
+    "g": 66,
+    "r": 94
   },
   "regions_unexplored:magnolia_button": {
     "b": 54,
@@ -20044,20 +19964,15 @@
     "g": 141,
     "r": 204
   },
-  "regions_unexplored:mangrove_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
-  },
   "regions_unexplored:mangrove_shrub": {
     "b": 26,
     "g": 98,
     "r": 79
   },
   "regions_unexplored:maple_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 51,
+    "g": 84,
+    "r": 102
   },
   "regions_unexplored:maple_button": {
     "b": 66,
@@ -20085,9 +20000,9 @@
     "r": 171
   },
   "regions_unexplored:maple_leaf_pile": {
-    "b": 35,
-    "g": 92,
-    "r": 168
+    "b": 156,
+    "g": 156,
+    "r": 156
   },
   "regions_unexplored:maple_leaves": {
     "b": 151,
@@ -20155,9 +20070,9 @@
     "r": 102
   },
   "regions_unexplored:mauve_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 50,
+    "g": 79,
+    "r": 102
   },
   "regions_unexplored:mauve_button": {
     "b": 126,
@@ -20289,11 +20204,6 @@
     "g": 201,
     "r": 228
   },
-  "regions_unexplored:oak_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
-  },
   "regions_unexplored:oak_shrub": {
     "b": 35,
     "g": 113,
@@ -20350,9 +20260,9 @@
     "r": 185
   },
   "regions_unexplored:palm_beard": {
-    "b": 73,
-    "g": 106,
-    "r": 128
+    "b": 87,
+    "g": 132,
+    "r": 152
   },
   "regions_unexplored:palm_button": {
     "b": 129,
@@ -20475,9 +20385,9 @@
     "r": 68
   },
   "regions_unexplored:pine_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 55,
+    "g": 74,
+    "r": 86
   },
   "regions_unexplored:pine_button": {
     "b": 101,
@@ -20703,6 +20613,11 @@
     "b": 117,
     "g": 111,
     "r": 107
+  },
+  "regions_unexplored:pointed_redstone": {
+    "b": 1,
+    "g": 1,
+    "r": 190
   },
   "regions_unexplored:polished_chalk": {
     "b": 212,
@@ -21195,9 +21110,9 @@
     "r": 172
   },
   "regions_unexplored:purple_coneflower": {
-    "b": 64,
-    "g": 121,
-    "r": 212
+    "b": 208,
+    "g": 119,
+    "r": 134
   },
   "regions_unexplored:purple_lupine": {
     "b": 113,
@@ -21235,9 +21150,9 @@
     "r": 153
   },
   "regions_unexplored:red_maple_leaf_pile": {
-    "b": 35,
-    "g": 92,
-    "r": 168
+    "b": 32,
+    "g": 38,
+    "r": 148
   },
   "regions_unexplored:red_maple_leaves": {
     "b": 31,
@@ -21445,14 +21360,14 @@
     "r": 117
   },
   "regions_unexplored:silver_birch_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 178,
+    "g": 193,
+    "r": 194
   },
   "regions_unexplored:silver_birch_leaf_pile": {
-    "b": 35,
-    "g": 92,
-    "r": 168
+    "b": 208,
+    "g": 207,
+    "r": 208
   },
   "regions_unexplored:silver_birch_leaves": {
     "b": 204,
@@ -21490,9 +21405,9 @@
     "r": 83
   },
   "regions_unexplored:socotra_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 72,
+    "g": 93,
+    "r": 124
   },
   "regions_unexplored:socotra_button": {
     "b": 58,
@@ -21593,11 +21508,6 @@
     "b": 87,
     "g": 131,
     "r": 109
-  },
-  "regions_unexplored:spruce_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
   },
   "regions_unexplored:spruce_shrub": {
     "b": 41,
@@ -21875,9 +21785,9 @@
     "r": 106
   },
   "regions_unexplored:tall_hyacinth_stock": {
-    "b": 238,
-    "g": 245,
-    "r": 210
+    "b": 168,
+    "g": 186,
+    "r": 72
   },
   "regions_unexplored:tall_pink_bioshroom": {
     "b": 194,
@@ -21890,9 +21800,9 @@
     "r": 253
   },
   "regions_unexplored:tassel": {
-    "b": 239,
-    "g": 245,
-    "r": 249
+    "b": 208,
+    "g": 208,
+    "r": 208
   },
   "regions_unexplored:tsubaki": {
     "b": 52,
@@ -21960,9 +21870,9 @@
     "r": 149
   },
   "regions_unexplored:willow_branch": {
-    "b": 34,
-    "g": 60,
-    "r": 99
+    "b": 77,
+    "g": 97,
+    "r": 98
   },
   "regions_unexplored:willow_button": {
     "b": 132,
@@ -22600,9 +22510,9 @@
     "r": 233
   },
   "supplementaries:cage": {
-    "b": 65,
-    "g": 100,
-    "r": 136
+    "b": 89,
+    "g": 75,
+    "r": 73
   },
   "supplementaries:cannon": {
     "b": 32,
@@ -22625,9 +22535,9 @@
     "r": 123
   },
   "supplementaries:clock_block": {
-    "b": 102,
-    "g": 146,
-    "r": 164
+    "b": 21,
+    "g": 43,
+    "r": 66
   },
   "supplementaries:cog_block": {
     "b": 65,
@@ -22674,11 +22584,6 @@
     "g": 93,
     "r": 129
   },
-  "supplementaries:edelwood_stick": {
-    "b": 58,
-    "g": 83,
-    "r": 103
-  },
   "supplementaries:end_stone_lamp": {
     "b": 157,
     "g": 194,
@@ -22710,9 +22615,9 @@
     "r": 120
   },
   "supplementaries:fire_pit": {
-    "b": 72,
-    "g": 88,
-    "r": 132
+    "b": 76,
+    "g": 93,
+    "r": 139
   },
   "supplementaries:flag_black": {
     "b": 82,
@@ -22794,6 +22699,11 @@
     "g": 105,
     "r": 122
   },
+  "supplementaries:flax": {
+    "b": 38,
+    "g": 128,
+    "r": 76
+  },
   "supplementaries:flax_block": {
     "b": 41,
     "g": 99,
@@ -22830,9 +22740,9 @@
     "r": 223
   },
   "supplementaries:gold_gate": {
-    "b": 136,
-    "g": 140,
-    "r": 138
+    "b": 58,
+    "g": 172,
+    "r": 232
   },
   "supplementaries:gold_trapdoor": {
     "b": 60,
@@ -22900,14 +22810,14 @@
     "r": 139
   },
   "supplementaries:lumisene": {
-    "b": 179,
-    "g": 214,
-    "r": 252
+    "b": 127,
+    "g": 175,
+    "r": 249
   },
   "supplementaries:lunch_basket": {
-    "b": 48,
-    "g": 104,
-    "r": 143
+    "b": 78,
+    "g": 126,
+    "r": 180
   },
   "supplementaries:mob_jar": {
     "b": 230,
@@ -22945,14 +22855,14 @@
     "r": 166
   },
   "supplementaries:pedestal": {
-    "b": 120,
-    "g": 119,
-    "r": 120
+    "b": 121,
+    "g": 120,
+    "r": 121
   },
   "supplementaries:planter": {
-    "b": 53,
-    "g": 69,
-    "r": 124
+    "b": 51,
+    "g": 67,
+    "r": 120
   },
   "supplementaries:potted_flax": {
     "b": 90,
@@ -23044,15 +22954,10 @@
     "g": 202,
     "r": 234
   },
-  "supplementaries:prismarine_rod": {
-    "b": 58,
-    "g": 83,
-    "r": 103
-  },
   "supplementaries:propelplant_cane": {
-    "b": 58,
-    "g": 83,
-    "r": 103
+    "b": 46,
+    "g": 33,
+    "r": 65
   },
   "supplementaries:pulley_block": {
     "b": 18,
@@ -23084,31 +22989,6 @@
     "g": 107,
     "r": 139
   },
-  "supplementaries:rope_chandelier": {
-    "b": 72,
-    "g": 107,
-    "r": 139
-  },
-  "supplementaries:rope_ender_chandelier": {
-    "b": 72,
-    "g": 107,
-    "r": 139
-  },
-  "supplementaries:rope_glow_chandelier": {
-    "b": 72,
-    "g": 107,
-    "r": 139
-  },
-  "supplementaries:rope_soul_chandelier": {
-    "b": 72,
-    "g": 107,
-    "r": 139
-  },
-  "supplementaries:rope_tomatoes": {
-    "b": 15,
-    "g": 42,
-    "r": 76
-  },
   "supplementaries:sack": {
     "b": 106,
     "g": 147,
@@ -23125,18 +23005,18 @@
     "r": 84
   },
   "supplementaries:sconce_ender": {
-    "b": 77,
-    "g": 82,
+    "b": 85,
+    "g": 81,
     "r": 84
   },
   "supplementaries:sconce_glow": {
-    "b": 77,
-    "g": 82,
-    "r": 84
+    "b": 82,
+    "g": 84,
+    "r": 86
   },
   "supplementaries:sconce_green": {
-    "b": 77,
-    "g": 82,
+    "b": 84,
+    "g": 86,
     "r": 84
   },
   "supplementaries:sconce_lever": {
@@ -23145,14 +23025,14 @@
     "r": 84
   },
   "supplementaries:sconce_nether_brass": {
-    "b": 77,
-    "g": 82,
-    "r": 84
+    "b": 97,
+    "g": 132,
+    "r": 152
   },
   "supplementaries:sconce_soul": {
-    "b": 77,
-    "g": 82,
-    "r": 84
+    "b": 83,
+    "g": 84,
+    "r": 80
   },
   "supplementaries:sconce_wall": {
     "b": 77,
@@ -23160,29 +23040,29 @@
     "r": 84
   },
   "supplementaries:sconce_wall_ender": {
-    "b": 77,
-    "g": 82,
+    "b": 85,
+    "g": 81,
     "r": 84
   },
   "supplementaries:sconce_wall_glow": {
-    "b": 77,
-    "g": 82,
-    "r": 84
+    "b": 82,
+    "g": 84,
+    "r": 86
   },
   "supplementaries:sconce_wall_green": {
-    "b": 77,
-    "g": 82,
+    "b": 84,
+    "g": 86,
     "r": 84
   },
   "supplementaries:sconce_wall_nether_brass": {
-    "b": 77,
-    "g": 82,
-    "r": 84
+    "b": 97,
+    "g": 132,
+    "r": 152
   },
   "supplementaries:sconce_wall_soul": {
-    "b": 77,
-    "g": 82,
-    "r": 84
+    "b": 83,
+    "g": 84,
+    "r": 80
   },
   "supplementaries:slidy_block": {
     "b": 130,
@@ -23223,11 +23103,6 @@
     "b": 58,
     "g": 83,
     "r": 103
-  },
-  "supplementaries:stick_tomatoes": {
-    "b": 15,
-    "g": 42,
-    "r": 76
   },
   "supplementaries:stone_lamp": {
     "b": 132,
@@ -23380,8 +23255,8 @@
     "r": 105
   },
   "supplementaries:wicker_fence": {
-    "b": 63,
-    "g": 108,
+    "b": 64,
+    "g": 109,
     "r": 136
   },
   "supplementaries:wild_flax": {
@@ -24070,9 +23945,9 @@
     "r": 98
   },
   "upgrade_aquatic:elder_eye": {
-    "b": 130,
-    "g": 149,
-    "r": 157
+    "b": 167,
+    "g": 184,
+    "r": 211
   },
   "upgrade_aquatic:elder_prismarine_coral": {
     "b": 129,
@@ -24935,9 +24810,9 @@
     "r": 113
   },
   "upgrade_aquatic:tall_beachgrass": {
-    "b": 68,
-    "g": 116,
-    "r": 125
+    "b": 87,
+    "g": 155,
+    "r": 158
   },
   "upgrade_aquatic:tall_pickerelweed": {
     "b": 149,
@@ -25069,6 +24944,11 @@
     "g": 156,
     "r": 143
   },
+  "valhelsia_furniture:acacia_chair": {
+    "b": 50,
+    "g": 88,
+    "r": 163
+  },
   "valhelsia_furniture:acacia_desk": {
     "b": 52,
     "g": 93,
@@ -25078,6 +24958,21 @@
     "b": 52,
     "g": 93,
     "r": 173
+  },
+  "valhelsia_furniture:acacia_stool": {
+    "b": 51,
+    "g": 90,
+    "r": 168
+  },
+  "valhelsia_furniture:acacia_table": {
+    "b": 52,
+    "g": 92,
+    "r": 170
+  },
+  "valhelsia_furniture:birch_chair": {
+    "b": 120,
+    "g": 171,
+    "r": 186
   },
   "valhelsia_furniture:birch_desk": {
     "b": 125,
@@ -25089,35 +24984,650 @@
     "g": 181,
     "r": 199
   },
+  "valhelsia_furniture:birch_stool": {
+    "b": 124,
+    "g": 176,
+    "r": 193
+  },
+  "valhelsia_furniture:birch_table": {
+    "b": 125,
+    "g": 179,
+    "r": 195
+  },
+  "valhelsia_furniture:black_acacia_chair": {
+    "b": 48,
+    "g": 70,
+    "r": 116
+  },
+  "valhelsia_furniture:black_acacia_table": {
+    "b": 54,
+    "g": 86,
+    "r": 150
+  },
+  "valhelsia_furniture:black_birch_chair": {
+    "b": 92,
+    "g": 121,
+    "r": 130
+  },
+  "valhelsia_furniture:black_birch_table": {
+    "b": 113,
+    "g": 156,
+    "r": 170
+  },
+  "valhelsia_furniture:black_cherry_chair": {
+    "b": 120,
+    "g": 122,
+    "r": 148
+  },
+  "valhelsia_furniture:black_cherry_table": {
+    "b": 150,
+    "g": 155,
+    "r": 195
+  },
+  "valhelsia_furniture:black_crimson_chair": {
+    "b": 62,
+    "g": 47,
+    "r": 79
+  },
+  "valhelsia_furniture:black_crimson_table": {
+    "b": 72,
+    "g": 54,
+    "r": 99
+  },
   "valhelsia_furniture:black_curtain": {
     "b": 51,
     "g": 45,
     "r": 44
+  },
+  "valhelsia_furniture:black_dark_oak_chair": {
+    "b": 31,
+    "g": 43,
+    "r": 58
+  },
+  "valhelsia_furniture:black_dark_oak_table": {
+    "b": 30,
+    "g": 49,
+    "r": 70
   },
   "valhelsia_furniture:black_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:black_jungle_chair": {
+    "b": 68,
+    "g": 88,
+    "r": 115
+  },
+  "valhelsia_furniture:black_jungle_table": {
+    "b": 79,
+    "g": 109,
+    "r": 147
+  },
+  "valhelsia_furniture:black_mangrove_chair": {
+    "b": 46,
+    "g": 47,
+    "r": 84
+  },
+  "valhelsia_furniture:black_mangrove_table": {
+    "b": 50,
+    "g": 55,
+    "r": 107
+  },
+  "valhelsia_furniture:black_oak_chair": {
+    "b": 61,
+    "g": 90,
+    "r": 108
+  },
+  "valhelsia_furniture:black_oak_table": {
+    "b": 71,
+    "g": 113,
+    "r": 138
+  },
+  "valhelsia_furniture:black_spruce_chair": {
+    "b": 48,
+    "g": 68,
+    "r": 86
+  },
+  "valhelsia_furniture:black_spruce_table": {
+    "b": 53,
+    "g": 83,
+    "r": 109
+  },
+  "valhelsia_furniture:black_upholstered_acacia_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_acacia_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_birch_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_birch_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_cherry_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_cherry_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_crimson_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_crimson_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_dark_oak_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_dark_oak_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_jungle_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_jungle_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_mangrove_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_mangrove_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_oak_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_oak_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_spruce_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_spruce_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_upholstered_warped_chair": {
+    "b": 48,
+    "g": 52,
+    "r": 54
+  },
+  "valhelsia_furniture:black_upholstered_warped_stool": {
+    "b": 50,
+    "g": 45,
+    "r": 43
+  },
+  "valhelsia_furniture:black_warped_chair": {
+    "b": 79,
+    "g": 83,
+    "r": 40
+  },
+  "valhelsia_furniture:black_warped_table": {
+    "b": 95,
+    "g": 103,
+    "r": 45
+  },
+  "valhelsia_furniture:blue_acacia_chair": {
+    "b": 82,
+    "g": 75,
+    "r": 118
+  },
+  "valhelsia_furniture:blue_acacia_table": {
+    "b": 69,
+    "g": 88,
+    "r": 151
+  },
+  "valhelsia_furniture:blue_birch_chair": {
+    "b": 126,
+    "g": 126,
+    "r": 132
+  },
+  "valhelsia_furniture:blue_birch_table": {
+    "b": 128,
+    "g": 158,
+    "r": 170
+  },
+  "valhelsia_furniture:blue_cherry_chair": {
+    "b": 154,
+    "g": 126,
+    "r": 151
+  },
+  "valhelsia_furniture:blue_cherry_table": {
+    "b": 165,
+    "g": 157,
+    "r": 196
+  },
+  "valhelsia_furniture:blue_crimson_chair": {
+    "b": 96,
+    "g": 51,
+    "r": 81
+  },
+  "valhelsia_furniture:blue_crimson_table": {
+    "b": 87,
+    "g": 55,
+    "r": 100
+  },
   "valhelsia_furniture:blue_curtain": {
     "b": 147,
     "g": 58,
     "r": 50
+  },
+  "valhelsia_furniture:blue_dark_oak_chair": {
+    "b": 65,
+    "g": 48,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_dark_oak_table": {
+    "b": 45,
+    "g": 51,
+    "r": 71
   },
   "valhelsia_furniture:blue_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:blue_jungle_chair": {
+    "b": 101,
+    "g": 93,
+    "r": 117
+  },
+  "valhelsia_furniture:blue_jungle_table": {
+    "b": 94,
+    "g": 111,
+    "r": 148
+  },
+  "valhelsia_furniture:blue_mangrove_chair": {
+    "b": 80,
+    "g": 52,
+    "r": 86
+  },
+  "valhelsia_furniture:blue_mangrove_table": {
+    "b": 65,
+    "g": 57,
+    "r": 108
+  },
+  "valhelsia_furniture:blue_oak_chair": {
+    "b": 95,
+    "g": 95,
+    "r": 110
+  },
+  "valhelsia_furniture:blue_oak_table": {
+    "b": 86,
+    "g": 115,
+    "r": 139
+  },
+  "valhelsia_furniture:blue_spruce_chair": {
+    "b": 82,
+    "g": 73,
+    "r": 88
+  },
+  "valhelsia_furniture:blue_spruce_table": {
+    "b": 68,
+    "g": 85,
+    "r": 109
+  },
+  "valhelsia_furniture:blue_upholstered_acacia_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_acacia_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_birch_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_birch_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_cherry_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_cherry_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_crimson_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_crimson_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_dark_oak_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_dark_oak_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_jungle_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_jungle_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_mangrove_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_mangrove_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_oak_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_oak_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_spruce_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_spruce_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_upholstered_warped_chair": {
+    "b": 134,
+    "g": 63,
+    "r": 60
+  },
+  "valhelsia_furniture:blue_upholstered_warped_stool": {
+    "b": 145,
+    "g": 57,
+    "r": 49
+  },
+  "valhelsia_furniture:blue_warped_chair": {
+    "b": 113,
+    "g": 88,
+    "r": 42
+  },
+  "valhelsia_furniture:blue_warped_table": {
+    "b": 110,
+    "g": 105,
+    "r": 46
+  },
+  "valhelsia_furniture:brown_acacia_chair": {
+    "b": 46,
+    "g": 80,
+    "r": 138
+  },
+  "valhelsia_furniture:brown_acacia_table": {
+    "b": 53,
+    "g": 90,
+    "r": 160
+  },
+  "valhelsia_furniture:brown_birch_chair": {
+    "b": 89,
+    "g": 131,
+    "r": 153
+  },
+  "valhelsia_furniture:brown_birch_table": {
+    "b": 112,
+    "g": 160,
+    "r": 180
+  },
+  "valhelsia_furniture:brown_cherry_chair": {
+    "b": 117,
+    "g": 131,
+    "r": 171
+  },
+  "valhelsia_furniture:brown_cherry_table": {
+    "b": 149,
+    "g": 160,
+    "r": 205
+  },
+  "valhelsia_furniture:brown_crimson_chair": {
+    "b": 59,
+    "g": 56,
+    "r": 102
+  },
+  "valhelsia_furniture:brown_crimson_table": {
+    "b": 71,
+    "g": 58,
+    "r": 109
+  },
   "valhelsia_furniture:brown_curtain": {
     "b": 43,
     "g": 72,
     "r": 110
   },
+  "valhelsia_furniture:brown_dark_oak_chair": {
+    "b": 28,
+    "g": 53,
+    "r": 81
+  },
+  "valhelsia_furniture:brown_dark_oak_table": {
+    "b": 29,
+    "g": 54,
+    "r": 80
+  },
   "valhelsia_furniture:brown_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
+  },
+  "valhelsia_furniture:brown_jungle_chair": {
+    "b": 65,
+    "g": 97,
+    "r": 138
+  },
+  "valhelsia_furniture:brown_jungle_table": {
+    "b": 78,
+    "g": 114,
+    "r": 157
+  },
+  "valhelsia_furniture:brown_mangrove_chair": {
+    "b": 43,
+    "g": 57,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_mangrove_table": {
+    "b": 49,
+    "g": 59,
+    "r": 117
+  },
+  "valhelsia_furniture:brown_oak_chair": {
+    "b": 58,
+    "g": 100,
+    "r": 131
+  },
+  "valhelsia_furniture:brown_oak_table": {
+    "b": 69,
+    "g": 117,
+    "r": 148
+  },
+  "valhelsia_furniture:brown_spruce_chair": {
+    "b": 45,
+    "g": 78,
+    "r": 109
+  },
+  "valhelsia_furniture:brown_spruce_table": {
+    "b": 52,
+    "g": 87,
+    "r": 119
+  },
+  "valhelsia_furniture:brown_upholstered_acacia_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_acacia_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_birch_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_birch_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_cherry_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_cherry_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_crimson_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_crimson_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_dark_oak_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_dark_oak_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_jungle_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_jungle_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_mangrove_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_mangrove_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_oak_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_oak_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_spruce_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_spruce_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_upholstered_warped_chair": {
+    "b": 42,
+    "g": 75,
+    "r": 112
+  },
+  "valhelsia_furniture:brown_upholstered_warped_stool": {
+    "b": 42,
+    "g": 71,
+    "r": 107
+  },
+  "valhelsia_furniture:brown_warped_chair": {
+    "b": 76,
+    "g": 93,
+    "r": 63
+  },
+  "valhelsia_furniture:brown_warped_table": {
+    "b": 94,
+    "g": 107,
+    "r": 55
+  },
+  "valhelsia_furniture:cherry_chair": {
+    "b": 166,
+    "g": 171,
+    "r": 215
   },
   "valhelsia_furniture:cherry_desk": {
     "b": 176,
@@ -25129,6 +25639,21 @@
     "g": 182,
     "r": 227
   },
+  "valhelsia_furniture:cherry_stool": {
+    "b": 170,
+    "g": 176,
+    "r": 226
+  },
+  "valhelsia_furniture:cherry_table": {
+    "b": 173,
+    "g": 178,
+    "r": 226
+  },
+  "valhelsia_furniture:crimson_chair": {
+    "b": 72,
+    "g": 50,
+    "r": 105
+  },
   "valhelsia_furniture:crimson_desk": {
     "b": 76,
     "g": 52,
@@ -25139,15 +25664,230 @@
     "g": 52,
     "r": 111
   },
+  "valhelsia_furniture:crimson_stool": {
+    "b": 72,
+    "g": 50,
+    "r": 104
+  },
+  "valhelsia_furniture:crimson_table": {
+    "b": 74,
+    "g": 51,
+    "r": 107
+  },
+  "valhelsia_furniture:cyan_acacia_chair": {
+    "b": 78,
+    "g": 102,
+    "r": 106
+  },
+  "valhelsia_furniture:cyan_acacia_table": {
+    "b": 67,
+    "g": 100,
+    "r": 145
+  },
+  "valhelsia_furniture:cyan_birch_chair": {
+    "b": 121,
+    "g": 153,
+    "r": 121
+  },
+  "valhelsia_furniture:cyan_birch_table": {
+    "b": 126,
+    "g": 170,
+    "r": 165
+  },
+  "valhelsia_furniture:cyan_cherry_chair": {
+    "b": 149,
+    "g": 153,
+    "r": 139
+  },
+  "valhelsia_furniture:cyan_cherry_table": {
+    "b": 163,
+    "g": 169,
+    "r": 191
+  },
+  "valhelsia_furniture:cyan_crimson_chair": {
+    "b": 91,
+    "g": 78,
+    "r": 70
+  },
+  "valhelsia_furniture:cyan_crimson_table": {
+    "b": 85,
+    "g": 67,
+    "r": 95
+  },
   "valhelsia_furniture:cyan_curtain": {
     "b": 135,
     "g": 134,
     "r": 18
   },
+  "valhelsia_furniture:cyan_dark_oak_chair": {
+    "b": 61,
+    "g": 75,
+    "r": 48
+  },
+  "valhelsia_furniture:cyan_dark_oak_table": {
+    "b": 43,
+    "g": 63,
+    "r": 66
+  },
   "valhelsia_furniture:cyan_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
+  },
+  "valhelsia_furniture:cyan_jungle_chair": {
+    "b": 97,
+    "g": 119,
+    "r": 106
+  },
+  "valhelsia_furniture:cyan_jungle_table": {
+    "b": 92,
+    "g": 123,
+    "r": 143
+  },
+  "valhelsia_furniture:cyan_mangrove_chair": {
+    "b": 75,
+    "g": 79,
+    "r": 75
+  },
+  "valhelsia_furniture:cyan_mangrove_table": {
+    "b": 63,
+    "g": 68,
+    "r": 103
+  },
+  "valhelsia_furniture:cyan_oak_chair": {
+    "b": 91,
+    "g": 122,
+    "r": 99
+  },
+  "valhelsia_furniture:cyan_oak_table": {
+    "b": 84,
+    "g": 127,
+    "r": 134
+  },
+  "valhelsia_furniture:cyan_spruce_chair": {
+    "b": 77,
+    "g": 100,
+    "r": 77
+  },
+  "valhelsia_furniture:cyan_spruce_table": {
+    "b": 66,
+    "g": 97,
+    "r": 104
+  },
+  "valhelsia_furniture:cyan_upholstered_acacia_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_acacia_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_birch_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_birch_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_cherry_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_cherry_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_crimson_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_crimson_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_dark_oak_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_dark_oak_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_jungle_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_jungle_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_mangrove_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_mangrove_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_oak_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_oak_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_spruce_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_spruce_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_upholstered_warped_chair": {
+    "b": 123,
+    "g": 131,
+    "r": 31
+  },
+  "valhelsia_furniture:cyan_upholstered_warped_stool": {
+    "b": 132,
+    "g": 132,
+    "r": 17
+  },
+  "valhelsia_furniture:cyan_warped_chair": {
+    "b": 108,
+    "g": 115,
+    "r": 30
+  },
+  "valhelsia_furniture:cyan_warped_table": {
+    "b": 108,
+    "g": 117,
+    "r": 41
+  },
+  "valhelsia_furniture:dark_oak_chair": {
+    "b": 22,
+    "g": 45,
+    "r": 69
   },
   "valhelsia_furniture:dark_oak_desk": {
     "b": 23,
@@ -25159,25 +25899,490 @@
     "g": 47,
     "r": 73
   },
+  "valhelsia_furniture:dark_oak_stool": {
+    "b": 22,
+    "g": 45,
+    "r": 69
+  },
+  "valhelsia_furniture:dark_oak_table": {
+    "b": 22,
+    "g": 46,
+    "r": 71
+  },
+  "valhelsia_furniture:gray_acacia_chair": {
+    "b": 55,
+    "g": 78,
+    "r": 121
+  },
+  "valhelsia_furniture:gray_acacia_table": {
+    "b": 57,
+    "g": 90,
+    "r": 152
+  },
+  "valhelsia_furniture:gray_birch_chair": {
+    "b": 99,
+    "g": 129,
+    "r": 135
+  },
+  "valhelsia_furniture:gray_birch_table": {
+    "b": 116,
+    "g": 159,
+    "r": 172
+  },
+  "valhelsia_furniture:gray_cherry_chair": {
+    "b": 127,
+    "g": 129,
+    "r": 154
+  },
+  "valhelsia_furniture:gray_cherry_table": {
+    "b": 154,
+    "g": 159,
+    "r": 197
+  },
+  "valhelsia_furniture:gray_crimson_chair": {
+    "b": 69,
+    "g": 54,
+    "r": 84
+  },
+  "valhelsia_furniture:gray_crimson_table": {
+    "b": 75,
+    "g": 57,
+    "r": 101
+  },
   "valhelsia_furniture:gray_curtain": {
     "b": 71,
     "g": 68,
     "r": 59
+  },
+  "valhelsia_furniture:gray_dark_oak_chair": {
+    "b": 38,
+    "g": 51,
+    "r": 63
+  },
+  "valhelsia_furniture:gray_dark_oak_table": {
+    "b": 33,
+    "g": 53,
+    "r": 72
   },
   "valhelsia_furniture:gray_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:gray_jungle_chair": {
+    "b": 75,
+    "g": 96,
+    "r": 120
+  },
+  "valhelsia_furniture:gray_jungle_table": {
+    "b": 83,
+    "g": 113,
+    "r": 149
+  },
+  "valhelsia_furniture:gray_mangrove_chair": {
+    "b": 53,
+    "g": 55,
+    "r": 89
+  },
+  "valhelsia_furniture:gray_mangrove_table": {
+    "b": 53,
+    "g": 58,
+    "r": 109
+  },
+  "valhelsia_furniture:gray_oak_chair": {
+    "b": 68,
+    "g": 98,
+    "r": 113
+  },
+  "valhelsia_furniture:gray_oak_table": {
+    "b": 74,
+    "g": 116,
+    "r": 140
+  },
+  "valhelsia_furniture:gray_spruce_chair": {
+    "b": 55,
+    "g": 76,
+    "r": 91
+  },
+  "valhelsia_furniture:gray_spruce_table": {
+    "b": 56,
+    "g": 87,
+    "r": 111
+  },
+  "valhelsia_furniture:gray_upholstered_acacia_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_acacia_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_birch_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_birch_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_cherry_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_cherry_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_crimson_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_crimson_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_dark_oak_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_dark_oak_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_jungle_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_jungle_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_mangrove_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_mangrove_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_oak_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_oak_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_spruce_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_spruce_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_upholstered_warped_chair": {
+    "b": 66,
+    "g": 72,
+    "r": 68
+  },
+  "valhelsia_furniture:gray_upholstered_warped_stool": {
+    "b": 70,
+    "g": 67,
+    "r": 58
+  },
+  "valhelsia_furniture:gray_warped_chair": {
+    "b": 86,
+    "g": 91,
+    "r": 45
+  },
+  "valhelsia_furniture:gray_warped_table": {
+    "b": 98,
+    "g": 106,
+    "r": 48
+  },
+  "valhelsia_furniture:green_acacia_chair": {
+    "b": 37,
+    "g": 92,
+    "r": 128
+  },
+  "valhelsia_furniture:green_acacia_table": {
+    "b": 49,
+    "g": 96,
+    "r": 155
+  },
+  "valhelsia_furniture:green_birch_chair": {
+    "b": 81,
+    "g": 143,
+    "r": 142
+  },
+  "valhelsia_furniture:green_birch_table": {
+    "b": 108,
+    "g": 165,
+    "r": 175
+  },
+  "valhelsia_furniture:green_cherry_chair": {
+    "b": 109,
+    "g": 143,
+    "r": 160
+  },
+  "valhelsia_furniture:green_cherry_table": {
+    "b": 145,
+    "g": 165,
+    "r": 200
+  },
+  "valhelsia_furniture:green_crimson_chair": {
+    "b": 51,
+    "g": 68,
+    "r": 91
+  },
+  "valhelsia_furniture:green_crimson_table": {
+    "b": 67,
+    "g": 63,
+    "r": 104
+  },
   "valhelsia_furniture:green_curtain": {
     "b": 18,
     "g": 107,
     "r": 79
   },
+  "valhelsia_furniture:green_dark_oak_chair": {
+    "b": 20,
+    "g": 65,
+    "r": 70
+  },
+  "valhelsia_furniture:green_dark_oak_table": {
+    "b": 25,
+    "g": 59,
+    "r": 75
+  },
   "valhelsia_furniture:green_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
+  },
+  "valhelsia_furniture:green_jungle_chair": {
+    "b": 56,
+    "g": 110,
+    "r": 127
+  },
+  "valhelsia_furniture:green_jungle_table": {
+    "b": 74,
+    "g": 119,
+    "r": 152
+  },
+  "valhelsia_furniture:green_mangrove_chair": {
+    "b": 35,
+    "g": 69,
+    "r": 96
+  },
+  "valhelsia_furniture:green_mangrove_table": {
+    "b": 45,
+    "g": 64,
+    "r": 112
+  },
+  "valhelsia_furniture:green_oak_chair": {
+    "b": 50,
+    "g": 112,
+    "r": 120
+  },
+  "valhelsia_furniture:green_oak_table": {
+    "b": 66,
+    "g": 122,
+    "r": 143
+  },
+  "valhelsia_furniture:green_spruce_chair": {
+    "b": 37,
+    "g": 90,
+    "r": 98
+  },
+  "valhelsia_furniture:green_spruce_table": {
+    "b": 48,
+    "g": 93,
+    "r": 114
+  },
+  "valhelsia_furniture:green_upholstered_acacia_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_acacia_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_birch_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_birch_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_cherry_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_cherry_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_crimson_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_crimson_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_dark_oak_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_dark_oak_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_jungle_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_jungle_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_mangrove_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_mangrove_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_oak_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_oak_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_spruce_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_spruce_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_upholstered_warped_chair": {
+    "b": 20,
+    "g": 106,
+    "r": 85
+  },
+  "valhelsia_furniture:green_upholstered_warped_stool": {
+    "b": 18,
+    "g": 105,
+    "r": 77
+  },
+  "valhelsia_furniture:green_warped_chair": {
+    "b": 68,
+    "g": 105,
+    "r": 52
+  },
+  "valhelsia_furniture:green_warped_table": {
+    "b": 90,
+    "g": 112,
+    "r": 51
+  },
+  "valhelsia_furniture:hay_acacia_chair": {
+    "b": 41,
+    "g": 94,
+    "r": 155
+  },
+  "valhelsia_furniture:hay_birch_chair": {
+    "b": 90,
+    "g": 152,
+    "r": 171
+  },
+  "valhelsia_furniture:hay_cherry_chair": {
+    "b": 121,
+    "g": 152,
+    "r": 192
+  },
+  "valhelsia_furniture:hay_crimson_chair": {
+    "b": 56,
+    "g": 67,
+    "r": 113
+  },
+  "valhelsia_furniture:hay_dark_oak_chair": {
+    "b": 21,
+    "g": 64,
+    "r": 89
+  },
+  "valhelsia_furniture:hay_jungle_chair": {
+    "b": 62,
+    "g": 113,
+    "r": 153
+  },
+  "valhelsia_furniture:hay_mangrove_chair": {
+    "b": 38,
+    "g": 68,
+    "r": 119
+  },
+  "valhelsia_furniture:hay_oak_chair": {
+    "b": 55,
+    "g": 117,
+    "r": 146
+  },
+  "valhelsia_furniture:hay_spruce_chair": {
+    "b": 40,
+    "g": 92,
+    "r": 121
+  },
+  "valhelsia_furniture:hay_warped_chair": {
+    "b": 74,
+    "g": 108,
+    "r": 69
+  },
+  "valhelsia_furniture:jungle_chair": {
+    "b": 81,
+    "g": 117,
+    "r": 161
   },
   "valhelsia_furniture:jungle_desk": {
     "b": 86,
@@ -25189,45 +26394,860 @@
     "g": 122,
     "r": 168
   },
+  "valhelsia_furniture:jungle_stool": {
+    "b": 82,
+    "g": 119,
+    "r": 165
+  },
+  "valhelsia_furniture:jungle_table": {
+    "b": 84,
+    "g": 121,
+    "r": 167
+  },
+  "valhelsia_furniture:light_blue_acacia_chair": {
+    "b": 97,
+    "g": 109,
+    "r": 117
+  },
+  "valhelsia_furniture:light_blue_acacia_table": {
+    "b": 75,
+    "g": 103,
+    "r": 150
+  },
+  "valhelsia_furniture:light_blue_birch_chair": {
+    "b": 140,
+    "g": 160,
+    "r": 131
+  },
+  "valhelsia_furniture:light_blue_birch_table": {
+    "b": 135,
+    "g": 173,
+    "r": 170
+  },
+  "valhelsia_furniture:light_blue_cherry_chair": {
+    "b": 168,
+    "g": 160,
+    "r": 150
+  },
+  "valhelsia_furniture:light_blue_cherry_table": {
+    "b": 172,
+    "g": 172,
+    "r": 196
+  },
+  "valhelsia_furniture:light_blue_crimson_chair": {
+    "b": 110,
+    "g": 85,
+    "r": 80
+  },
+  "valhelsia_furniture:light_blue_crimson_table": {
+    "b": 93,
+    "g": 70,
+    "r": 99
+  },
   "valhelsia_furniture:light_blue_curtain": {
     "b": 188,
     "g": 154,
     "r": 48
+  },
+  "valhelsia_furniture:light_blue_dark_oak_chair": {
+    "b": 79,
+    "g": 82,
+    "r": 59
+  },
+  "valhelsia_furniture:light_blue_dark_oak_table": {
+    "b": 51,
+    "g": 66,
+    "r": 71
   },
   "valhelsia_furniture:light_blue_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:light_blue_jungle_chair": {
+    "b": 116,
+    "g": 126,
+    "r": 116
+  },
+  "valhelsia_furniture:light_blue_jungle_table": {
+    "b": 101,
+    "g": 126,
+    "r": 148
+  },
+  "valhelsia_furniture:light_blue_mangrove_chair": {
+    "b": 94,
+    "g": 86,
+    "r": 86
+  },
+  "valhelsia_furniture:light_blue_mangrove_table": {
+    "b": 71,
+    "g": 72,
+    "r": 107
+  },
+  "valhelsia_furniture:light_blue_oak_chair": {
+    "b": 110,
+    "g": 129,
+    "r": 109
+  },
+  "valhelsia_furniture:light_blue_oak_table": {
+    "b": 92,
+    "g": 130,
+    "r": 139
+  },
+  "valhelsia_furniture:light_blue_spruce_chair": {
+    "b": 96,
+    "g": 107,
+    "r": 87
+  },
+  "valhelsia_furniture:light_blue_spruce_table": {
+    "b": 74,
+    "g": 100,
+    "r": 109
+  },
+  "valhelsia_furniture:light_blue_upholstered_acacia_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_acacia_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_birch_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_birch_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_cherry_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_cherry_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_crimson_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_crimson_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_dark_oak_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_dark_oak_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_jungle_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_jungle_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_mangrove_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_mangrove_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_oak_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_oak_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_spruce_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_spruce_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_upholstered_warped_chair": {
+    "b": 171,
+    "g": 149,
+    "r": 58
+  },
+  "valhelsia_furniture:light_blue_upholstered_warped_stool": {
+    "b": 185,
+    "g": 152,
+    "r": 47
+  },
+  "valhelsia_furniture:light_blue_warped_chair": {
+    "b": 127,
+    "g": 122,
+    "r": 41
+  },
+  "valhelsia_furniture:light_blue_warped_table": {
+    "b": 116,
+    "g": 120,
+    "r": 46
+  },
+  "valhelsia_furniture:light_gray_acacia_chair": {
+    "b": 76,
+    "g": 102,
+    "r": 146
+  },
+  "valhelsia_furniture:light_gray_acacia_table": {
+    "b": 66,
+    "g": 100,
+    "r": 163
+  },
+  "valhelsia_furniture:light_gray_birch_chair": {
+    "b": 120,
+    "g": 153,
+    "r": 161
+  },
+  "valhelsia_furniture:light_gray_birch_table": {
+    "b": 126,
+    "g": 170,
+    "r": 183
+  },
+  "valhelsia_furniture:light_gray_cherry_chair": {
+    "b": 148,
+    "g": 153,
+    "r": 179
+  },
+  "valhelsia_furniture:light_gray_cherry_table": {
+    "b": 163,
+    "g": 169,
+    "r": 209
+  },
+  "valhelsia_furniture:light_gray_crimson_chair": {
+    "b": 90,
+    "g": 78,
+    "r": 110
+  },
+  "valhelsia_furniture:light_gray_crimson_table": {
+    "b": 84,
+    "g": 67,
+    "r": 112
+  },
   "valhelsia_furniture:light_gray_curtain": {
     "b": 130,
     "g": 135,
     "r": 132
+  },
+  "valhelsia_furniture:light_gray_dark_oak_chair": {
+    "b": 59,
+    "g": 75,
+    "r": 88
+  },
+  "valhelsia_furniture:light_gray_dark_oak_table": {
+    "b": 43,
+    "g": 63,
+    "r": 84
   },
   "valhelsia_furniture:light_gray_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:light_gray_jungle_chair": {
+    "b": 96,
+    "g": 120,
+    "r": 145
+  },
+  "valhelsia_furniture:light_gray_jungle_table": {
+    "b": 92,
+    "g": 123,
+    "r": 161
+  },
+  "valhelsia_furniture:light_gray_mangrove_chair": {
+    "b": 74,
+    "g": 79,
+    "r": 115
+  },
+  "valhelsia_furniture:light_gray_mangrove_table": {
+    "b": 62,
+    "g": 69,
+    "r": 120
+  },
+  "valhelsia_furniture:light_gray_oak_chair": {
+    "b": 89,
+    "g": 122,
+    "r": 139
+  },
+  "valhelsia_furniture:light_gray_oak_table": {
+    "b": 83,
+    "g": 127,
+    "r": 152
+  },
+  "valhelsia_furniture:light_gray_spruce_chair": {
+    "b": 76,
+    "g": 100,
+    "r": 117
+  },
+  "valhelsia_furniture:light_gray_spruce_table": {
+    "b": 65,
+    "g": 97,
+    "r": 122
+  },
+  "valhelsia_furniture:light_gray_upholstered_acacia_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_acacia_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_birch_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_birch_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_cherry_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_cherry_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_crimson_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_crimson_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_dark_oak_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_dark_oak_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_jungle_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_jungle_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_mangrove_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_mangrove_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_oak_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_oak_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_spruce_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_spruce_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_upholstered_warped_chair": {
+    "b": 119,
+    "g": 132,
+    "r": 132
+  },
+  "valhelsia_furniture:light_gray_upholstered_warped_stool": {
+    "b": 128,
+    "g": 133,
+    "r": 129
+  },
+  "valhelsia_furniture:light_gray_warped_chair": {
+    "b": 107,
+    "g": 115,
+    "r": 70
+  },
+  "valhelsia_furniture:light_gray_warped_table": {
+    "b": 107,
+    "g": 117,
+    "r": 59
+  },
+  "valhelsia_furniture:lime_acacia_chair": {
+    "b": 40,
+    "g": 115,
+    "r": 137
+  },
+  "valhelsia_furniture:lime_acacia_table": {
+    "b": 50,
+    "g": 106,
+    "r": 159
+  },
+  "valhelsia_furniture:lime_birch_chair": {
+    "b": 83,
+    "g": 166,
+    "r": 152
+  },
+  "valhelsia_furniture:lime_birch_table": {
+    "b": 110,
+    "g": 176,
+    "r": 179
+  },
+  "valhelsia_furniture:lime_cherry_chair": {
+    "b": 111,
+    "g": 166,
+    "r": 170
+  },
+  "valhelsia_furniture:lime_cherry_table": {
+    "b": 147,
+    "g": 175,
+    "r": 205
+  },
+  "valhelsia_furniture:lime_crimson_chair": {
+    "b": 53,
+    "g": 91,
+    "r": 101
+  },
+  "valhelsia_furniture:lime_crimson_table": {
+    "b": 68,
+    "g": 73,
+    "r": 108
+  },
   "valhelsia_furniture:lime_curtain": {
     "b": 26,
     "g": 172,
     "r": 107
+  },
+  "valhelsia_furniture:lime_dark_oak_chair": {
+    "b": 23,
+    "g": 88,
+    "r": 80
+  },
+  "valhelsia_furniture:lime_dark_oak_table": {
+    "b": 26,
+    "g": 69,
+    "r": 80
   },
   "valhelsia_furniture:lime_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:lime_jungle_chair": {
+    "b": 59,
+    "g": 133,
+    "r": 137
+  },
+  "valhelsia_furniture:lime_jungle_table": {
+    "b": 76,
+    "g": 129,
+    "r": 157
+  },
+  "valhelsia_furniture:lime_mangrove_chair": {
+    "b": 37,
+    "g": 92,
+    "r": 106
+  },
+  "valhelsia_furniture:lime_mangrove_table": {
+    "b": 46,
+    "g": 74,
+    "r": 116
+  },
+  "valhelsia_furniture:lime_oak_chair": {
+    "b": 53,
+    "g": 135,
+    "r": 130
+  },
+  "valhelsia_furniture:lime_oak_table": {
+    "b": 67,
+    "g": 132,
+    "r": 148
+  },
+  "valhelsia_furniture:lime_spruce_chair": {
+    "b": 39,
+    "g": 113,
+    "r": 108
+  },
+  "valhelsia_furniture:lime_spruce_table": {
+    "b": 49,
+    "g": 103,
+    "r": 118
+  },
+  "valhelsia_furniture:lime_upholstered_acacia_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_acacia_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_birch_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_birch_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_cherry_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_cherry_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_crimson_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_crimson_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_dark_oak_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_dark_oak_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_jungle_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_jungle_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_mangrove_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_mangrove_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_oak_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_oak_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_spruce_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_spruce_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_upholstered_warped_chair": {
+    "b": 27,
+    "g": 164,
+    "r": 110
+  },
+  "valhelsia_furniture:lime_upholstered_warped_stool": {
+    "b": 26,
+    "g": 169,
+    "r": 105
+  },
+  "valhelsia_furniture:lime_warped_chair": {
+    "b": 70,
+    "g": 128,
+    "r": 62
+  },
+  "valhelsia_furniture:lime_warped_table": {
+    "b": 91,
+    "g": 122,
+    "r": 55
+  },
+  "valhelsia_furniture:magenta_acacia_chair": {
+    "b": 88,
+    "g": 78,
+    "r": 158
+  },
+  "valhelsia_furniture:magenta_acacia_table": {
+    "b": 71,
+    "g": 90,
+    "r": 169
+  },
+  "valhelsia_furniture:magenta_birch_chair": {
+    "b": 132,
+    "g": 129,
+    "r": 173
+  },
+  "valhelsia_furniture:magenta_birch_table": {
+    "b": 131,
+    "g": 159,
+    "r": 189
+  },
+  "valhelsia_furniture:magenta_cherry_chair": {
+    "b": 160,
+    "g": 129,
+    "r": 191
+  },
+  "valhelsia_furniture:magenta_cherry_table": {
+    "b": 168,
+    "g": 159,
+    "r": 214
+  },
+  "valhelsia_furniture:magenta_crimson_chair": {
+    "b": 102,
+    "g": 54,
+    "r": 122
+  },
+  "valhelsia_furniture:magenta_crimson_table": {
+    "b": 89,
+    "g": 57,
+    "r": 118
+  },
   "valhelsia_furniture:magenta_curtain": {
     "b": 163,
     "g": 67,
     "r": 167
   },
+  "valhelsia_furniture:magenta_dark_oak_chair": {
+    "b": 71,
+    "g": 51,
+    "r": 101
+  },
+  "valhelsia_furniture:magenta_dark_oak_table": {
+    "b": 48,
+    "g": 53,
+    "r": 89
+  },
   "valhelsia_furniture:magenta_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
+  },
+  "valhelsia_furniture:magenta_jungle_chair": {
+    "b": 107,
+    "g": 96,
+    "r": 158
+  },
+  "valhelsia_furniture:magenta_jungle_table": {
+    "b": 97,
+    "g": 113,
+    "r": 166
+  },
+  "valhelsia_furniture:magenta_mangrove_chair": {
+    "b": 86,
+    "g": 55,
+    "r": 127
+  },
+  "valhelsia_furniture:magenta_mangrove_table": {
+    "b": 67,
+    "g": 58,
+    "r": 126
+  },
+  "valhelsia_furniture:magenta_oak_chair": {
+    "b": 101,
+    "g": 98,
+    "r": 151
+  },
+  "valhelsia_furniture:magenta_oak_table": {
+    "b": 88,
+    "g": 116,
+    "r": 157
+  },
+  "valhelsia_furniture:magenta_spruce_chair": {
+    "b": 88,
+    "g": 76,
+    "r": 129
+  },
+  "valhelsia_furniture:magenta_spruce_table": {
+    "b": 70,
+    "g": 86,
+    "r": 128
+  },
+  "valhelsia_furniture:magenta_upholstered_acacia_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_acacia_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_birch_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_birch_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_cherry_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_cherry_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_crimson_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_crimson_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_dark_oak_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_dark_oak_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_jungle_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_jungle_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_mangrove_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_mangrove_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_oak_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_oak_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_spruce_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_spruce_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_warped_chair": {
+    "b": 149,
+    "g": 71,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_upholstered_warped_stool": {
+    "b": 161,
+    "g": 66,
+    "r": 163
+  },
+  "valhelsia_furniture:magenta_warped_chair": {
+    "b": 118,
+    "g": 91,
+    "r": 83
+  },
+  "valhelsia_furniture:magenta_warped_table": {
+    "b": 112,
+    "g": 106,
+    "r": 64
+  },
+  "valhelsia_furniture:mangrove_chair": {
+    "b": 46,
+    "g": 52,
+    "r": 112
   },
   "valhelsia_furniture:mangrove_desk": {
     "b": 49,
@@ -25239,6 +27259,21 @@
     "g": 56,
     "r": 120
   },
+  "valhelsia_furniture:mangrove_stool": {
+    "b": 46,
+    "g": 51,
+    "r": 115
+  },
+  "valhelsia_furniture:mangrove_table": {
+    "b": 47,
+    "g": 53,
+    "r": 117
+  },
+  "valhelsia_furniture:oak_chair": {
+    "b": 71,
+    "g": 121,
+    "r": 151
+  },
   "valhelsia_furniture:oak_desk": {
     "b": 75,
     "g": 129,
@@ -25248,6 +27283,16 @@
     "b": 75,
     "g": 129,
     "r": 159
+  },
+  "valhelsia_furniture:oak_stool": {
+    "b": 71,
+    "g": 123,
+    "r": 153
+  },
+  "valhelsia_furniture:oak_table": {
+    "b": 73,
+    "g": 126,
+    "r": 156
   },
   "valhelsia_furniture:open_black_curtain": {
     "b": 49,
@@ -25329,45 +27374,850 @@
     "g": 181,
     "r": 206
   },
+  "valhelsia_furniture:orange_acacia_chair": {
+    "b": 39,
+    "g": 93,
+    "r": 173
+  },
+  "valhelsia_furniture:orange_acacia_table": {
+    "b": 50,
+    "g": 96,
+    "r": 175
+  },
+  "valhelsia_furniture:orange_birch_chair": {
+    "b": 83,
+    "g": 144,
+    "r": 188
+  },
+  "valhelsia_furniture:orange_birch_table": {
+    "b": 109,
+    "g": 166,
+    "r": 195
+  },
+  "valhelsia_furniture:orange_cherry_chair": {
+    "b": 111,
+    "g": 144,
+    "r": 206
+  },
+  "valhelsia_furniture:orange_cherry_table": {
+    "b": 146,
+    "g": 165,
+    "r": 221
+  },
+  "valhelsia_furniture:orange_crimson_chair": {
+    "b": 53,
+    "g": 69,
+    "r": 137
+  },
+  "valhelsia_furniture:orange_crimson_table": {
+    "b": 68,
+    "g": 64,
+    "r": 124
+  },
   "valhelsia_furniture:orange_curtain": {
     "b": 25,
     "g": 110,
     "r": 209
+  },
+  "valhelsia_furniture:orange_dark_oak_chair": {
+    "b": 22,
+    "g": 66,
+    "r": 115
+  },
+  "valhelsia_furniture:orange_dark_oak_table": {
+    "b": 26,
+    "g": 60,
+    "r": 96
   },
   "valhelsia_furniture:orange_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:orange_jungle_chair": {
+    "b": 58,
+    "g": 111,
+    "r": 172
+  },
+  "valhelsia_furniture:orange_jungle_table": {
+    "b": 75,
+    "g": 119,
+    "r": 173
+  },
+  "valhelsia_furniture:orange_mangrove_chair": {
+    "b": 37,
+    "g": 70,
+    "r": 142
+  },
+  "valhelsia_furniture:orange_mangrove_table": {
+    "b": 46,
+    "g": 65,
+    "r": 132
+  },
+  "valhelsia_furniture:orange_oak_chair": {
+    "b": 52,
+    "g": 113,
+    "r": 166
+  },
+  "valhelsia_furniture:orange_oak_table": {
+    "b": 67,
+    "g": 123,
+    "r": 164
+  },
+  "valhelsia_furniture:orange_spruce_chair": {
+    "b": 39,
+    "g": 91,
+    "r": 144
+  },
+  "valhelsia_furniture:orange_spruce_table": {
+    "b": 49,
+    "g": 93,
+    "r": 134
+  },
+  "valhelsia_furniture:orange_upholstered_acacia_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_acacia_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_birch_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_birch_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_cherry_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_cherry_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_crimson_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_crimson_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_dark_oak_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_dark_oak_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_jungle_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_jungle_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_mangrove_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_mangrove_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_oak_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_oak_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_spruce_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_spruce_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_upholstered_warped_chair": {
+    "b": 25,
+    "g": 109,
+    "r": 200
+  },
+  "valhelsia_furniture:orange_upholstered_warped_stool": {
+    "b": 24,
+    "g": 109,
+    "r": 204
+  },
+  "valhelsia_furniture:orange_warped_chair": {
+    "b": 70,
+    "g": 106,
+    "r": 97
+  },
+  "valhelsia_furniture:orange_warped_table": {
+    "b": 91,
+    "g": 113,
+    "r": 71
+  },
+  "valhelsia_furniture:pink_acacia_chair": {
+    "b": 82,
+    "g": 96,
+    "r": 171
+  },
+  "valhelsia_furniture:pink_acacia_table": {
+    "b": 69,
+    "g": 98,
+    "r": 174
+  },
+  "valhelsia_furniture:pink_birch_chair": {
+    "b": 126,
+    "g": 148,
+    "r": 186
+  },
+  "valhelsia_furniture:pink_birch_table": {
+    "b": 128,
+    "g": 167,
+    "r": 194
+  },
+  "valhelsia_furniture:pink_cherry_chair": {
+    "b": 154,
+    "g": 148,
+    "r": 204
+  },
+  "valhelsia_furniture:pink_cherry_table": {
+    "b": 165,
+    "g": 167,
+    "r": 220
+  },
+  "valhelsia_furniture:pink_crimson_chair": {
+    "b": 96,
+    "g": 73,
+    "r": 135
+  },
+  "valhelsia_furniture:pink_crimson_table": {
+    "b": 87,
+    "g": 65,
+    "r": 123
+  },
   "valhelsia_furniture:pink_curtain": {
     "b": 147,
     "g": 120,
     "r": 204
+  },
+  "valhelsia_furniture:pink_dark_oak_chair": {
+    "b": 65,
+    "g": 70,
+    "r": 113
+  },
+  "valhelsia_furniture:pink_dark_oak_table": {
+    "b": 45,
+    "g": 61,
+    "r": 95
   },
   "valhelsia_furniture:pink_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:pink_jungle_chair": {
+    "b": 101,
+    "g": 114,
+    "r": 171
+  },
+  "valhelsia_furniture:pink_jungle_table": {
+    "b": 94,
+    "g": 121,
+    "r": 172
+  },
+  "valhelsia_furniture:pink_mangrove_chair": {
+    "b": 80,
+    "g": 74,
+    "r": 140
+  },
+  "valhelsia_furniture:pink_mangrove_table": {
+    "b": 65,
+    "g": 66,
+    "r": 131
+  },
+  "valhelsia_furniture:pink_oak_chair": {
+    "b": 95,
+    "g": 117,
+    "r": 164
+  },
+  "valhelsia_furniture:pink_oak_table": {
+    "b": 86,
+    "g": 124,
+    "r": 163
+  },
+  "valhelsia_furniture:pink_spruce_chair": {
+    "b": 82,
+    "g": 94,
+    "r": 142
+  },
+  "valhelsia_furniture:pink_spruce_table": {
+    "b": 68,
+    "g": 95,
+    "r": 133
+  },
+  "valhelsia_furniture:pink_upholstered_acacia_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_acacia_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_birch_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_birch_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_cherry_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_cherry_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_crimson_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_crimson_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_dark_oak_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_dark_oak_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_jungle_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_jungle_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_mangrove_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_mangrove_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_oak_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_oak_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_spruce_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_spruce_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_upholstered_warped_chair": {
+    "b": 134,
+    "g": 118,
+    "r": 195
+  },
+  "valhelsia_furniture:pink_upholstered_warped_stool": {
+    "b": 145,
+    "g": 118,
+    "r": 199
+  },
+  "valhelsia_furniture:pink_warped_chair": {
+    "b": 113,
+    "g": 109,
+    "r": 95
+  },
+  "valhelsia_furniture:pink_warped_table": {
+    "b": 110,
+    "g": 114,
+    "r": 70
+  },
+  "valhelsia_furniture:purple_acacia_chair": {
+    "b": 86,
+    "g": 69,
+    "r": 140
+  },
+  "valhelsia_furniture:purple_acacia_table": {
+    "b": 71,
+    "g": 86,
+    "r": 161
+  },
+  "valhelsia_furniture:purple_birch_chair": {
+    "b": 130,
+    "g": 120,
+    "r": 155
+  },
+  "valhelsia_furniture:purple_birch_table": {
+    "b": 130,
+    "g": 155,
+    "r": 180
+  },
+  "valhelsia_furniture:purple_cherry_chair": {
+    "b": 158,
+    "g": 121,
+    "r": 173
+  },
+  "valhelsia_furniture:purple_cherry_table": {
+    "b": 167,
+    "g": 155,
+    "r": 206
+  },
+  "valhelsia_furniture:purple_crimson_chair": {
+    "b": 100,
+    "g": 46,
+    "r": 104
+  },
+  "valhelsia_furniture:purple_crimson_table": {
+    "b": 89,
+    "g": 53,
+    "r": 110
+  },
   "valhelsia_furniture:purple_curtain": {
     "b": 159,
     "g": 43,
     "r": 115
+  },
+  "valhelsia_furniture:purple_dark_oak_chair": {
+    "b": 69,
+    "g": 43,
+    "r": 82
+  },
+  "valhelsia_furniture:purple_dark_oak_table": {
+    "b": 47,
+    "g": 49,
+    "r": 81
   },
   "valhelsia_furniture:purple_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:purple_jungle_chair": {
+    "b": 106,
+    "g": 87,
+    "r": 139
+  },
+  "valhelsia_furniture:purple_jungle_table": {
+    "b": 96,
+    "g": 109,
+    "r": 158
+  },
+  "valhelsia_furniture:purple_mangrove_chair": {
+    "b": 84,
+    "g": 46,
+    "r": 109
+  },
+  "valhelsia_furniture:purple_mangrove_table": {
+    "b": 67,
+    "g": 54,
+    "r": 118
+  },
+  "valhelsia_furniture:purple_oak_chair": {
+    "b": 99,
+    "g": 90,
+    "r": 133
+  },
+  "valhelsia_furniture:purple_oak_table": {
+    "b": 88,
+    "g": 112,
+    "r": 149
+  },
+  "valhelsia_furniture:purple_spruce_chair": {
+    "b": 86,
+    "g": 67,
+    "r": 111
+  },
+  "valhelsia_furniture:purple_spruce_table": {
+    "b": 70,
+    "g": 83,
+    "r": 119
+  },
+  "valhelsia_furniture:purple_upholstered_acacia_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_acacia_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_birch_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_birch_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_cherry_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_cherry_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_crimson_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_crimson_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_dark_oak_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_dark_oak_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_jungle_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_jungle_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_mangrove_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_mangrove_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_oak_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_oak_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_spruce_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_spruce_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_upholstered_warped_chair": {
+    "b": 145,
+    "g": 49,
+    "r": 117
+  },
+  "valhelsia_furniture:purple_upholstered_warped_stool": {
+    "b": 156,
+    "g": 42,
+    "r": 112
+  },
+  "valhelsia_furniture:purple_warped_chair": {
+    "b": 117,
+    "g": 82,
+    "r": 64
+  },
+  "valhelsia_furniture:purple_warped_table": {
+    "b": 112,
+    "g": 102,
+    "r": 56
+  },
+  "valhelsia_furniture:red_acacia_chair": {
+    "b": 42,
+    "g": 68,
+    "r": 152
+  },
+  "valhelsia_furniture:red_acacia_table": {
+    "b": 51,
+    "g": 85,
+    "r": 166
+  },
+  "valhelsia_furniture:red_birch_chair": {
+    "b": 85,
+    "g": 119,
+    "r": 166
+  },
+  "valhelsia_furniture:red_birch_table": {
+    "b": 111,
+    "g": 155,
+    "r": 186
+  },
+  "valhelsia_furniture:red_cherry_chair": {
+    "b": 113,
+    "g": 119,
+    "r": 185
+  },
+  "valhelsia_furniture:red_cherry_table": {
+    "b": 148,
+    "g": 154,
+    "r": 211
+  },
+  "valhelsia_furniture:red_crimson_chair": {
+    "b": 55,
+    "g": 44,
+    "r": 115
+  },
+  "valhelsia_furniture:red_crimson_table": {
+    "b": 69,
+    "g": 53,
+    "r": 115
+  },
   "valhelsia_furniture:red_curtain": {
     "b": 32,
     "g": 39,
     "r": 148
   },
+  "valhelsia_furniture:red_dark_oak_chair": {
+    "b": 25,
+    "g": 41,
+    "r": 94
+  },
+  "valhelsia_furniture:red_dark_oak_table": {
+    "b": 27,
+    "g": 48,
+    "r": 86
+  },
   "valhelsia_furniture:red_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
+  },
+  "valhelsia_furniture:red_jungle_chair": {
+    "b": 61,
+    "g": 86,
+    "r": 151
+  },
+  "valhelsia_furniture:red_jungle_table": {
+    "b": 77,
+    "g": 108,
+    "r": 163
+  },
+  "valhelsia_furniture:red_mangrove_chair": {
+    "b": 39,
+    "g": 45,
+    "r": 120
+  },
+  "valhelsia_furniture:red_mangrove_table": {
+    "b": 47,
+    "g": 54,
+    "r": 123
+  },
+  "valhelsia_furniture:red_oak_chair": {
+    "b": 55,
+    "g": 88,
+    "r": 144
+  },
+  "valhelsia_furniture:red_oak_table": {
+    "b": 68,
+    "g": 112,
+    "r": 154
+  },
+  "valhelsia_furniture:red_spruce_chair": {
+    "b": 41,
+    "g": 66,
+    "r": 122
+  },
+  "valhelsia_furniture:red_spruce_table": {
+    "b": 50,
+    "g": 82,
+    "r": 125
+  },
+  "valhelsia_furniture:red_upholstered_acacia_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_acacia_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_birch_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_birch_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_cherry_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_cherry_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_crimson_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_crimson_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_dark_oak_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_dark_oak_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_jungle_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_jungle_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_mangrove_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_mangrove_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_oak_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_oak_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_spruce_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_spruce_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_upholstered_warped_chair": {
+    "b": 32,
+    "g": 46,
+    "r": 146
+  },
+  "valhelsia_furniture:red_upholstered_warped_stool": {
+    "b": 32,
+    "g": 39,
+    "r": 144
+  },
+  "valhelsia_furniture:red_warped_chair": {
+    "b": 72,
+    "g": 81,
+    "r": 76
+  },
+  "valhelsia_furniture:red_warped_table": {
+    "b": 92,
+    "g": 102,
+    "r": 61
+  },
+  "valhelsia_furniture:spruce_chair": {
+    "b": 49,
+    "g": 85,
+    "r": 115
   },
   "valhelsia_furniture:spruce_desk": {
     "b": 51,
@@ -25379,6 +28229,21 @@
     "g": 89,
     "r": 121
   },
+  "valhelsia_furniture:spruce_stool": {
+    "b": 50,
+    "g": 87,
+    "r": 117
+  },
+  "valhelsia_furniture:spruce_table": {
+    "b": 51,
+    "g": 88,
+    "r": 119
+  },
+  "valhelsia_furniture:warped_chair": {
+    "b": 100,
+    "g": 110,
+    "r": 39
+  },
   "valhelsia_furniture:warped_desk": {
     "b": 107,
     "g": 115,
@@ -25389,25 +28254,535 @@
     "g": 115,
     "r": 43
   },
+  "valhelsia_furniture:warped_stool": {
+    "b": 100,
+    "g": 109,
+    "r": 40
+  },
+  "valhelsia_furniture:warped_table": {
+    "b": 103,
+    "g": 112,
+    "r": 41
+  },
+  "valhelsia_furniture:white_acacia_chair": {
+    "b": 108,
+    "g": 132,
+    "r": 173
+  },
+  "valhelsia_furniture:white_acacia_table": {
+    "b": 80,
+    "g": 113,
+    "r": 175
+  },
+  "valhelsia_furniture:white_birch_chair": {
+    "b": 151,
+    "g": 183,
+    "r": 188
+  },
+  "valhelsia_furniture:white_birch_table": {
+    "b": 140,
+    "g": 183,
+    "r": 195
+  },
+  "valhelsia_furniture:white_cherry_chair": {
+    "b": 179,
+    "g": 183,
+    "r": 206
+  },
+  "valhelsia_furniture:white_cherry_table": {
+    "b": 177,
+    "g": 183,
+    "r": 221
+  },
+  "valhelsia_furniture:white_crimson_chair": {
+    "b": 121,
+    "g": 108,
+    "r": 137
+  },
+  "valhelsia_furniture:white_crimson_table": {
+    "b": 98,
+    "g": 81,
+    "r": 124
+  },
   "valhelsia_furniture:white_curtain": {
     "b": 220,
     "g": 220,
     "r": 209
+  },
+  "valhelsia_furniture:white_dark_oak_chair": {
+    "b": 90,
+    "g": 105,
+    "r": 115
+  },
+  "valhelsia_furniture:white_dark_oak_table": {
+    "b": 56,
+    "g": 77,
+    "r": 96
   },
   "valhelsia_furniture:white_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
   },
+  "valhelsia_furniture:white_jungle_chair": {
+    "b": 127,
+    "g": 150,
+    "r": 172
+  },
+  "valhelsia_furniture:white_jungle_table": {
+    "b": 106,
+    "g": 137,
+    "r": 173
+  },
+  "valhelsia_furniture:white_mangrove_chair": {
+    "b": 105,
+    "g": 109,
+    "r": 142
+  },
+  "valhelsia_furniture:white_mangrove_table": {
+    "b": 76,
+    "g": 82,
+    "r": 132
+  },
+  "valhelsia_furniture:white_oak_chair": {
+    "b": 121,
+    "g": 152,
+    "r": 166
+  },
+  "valhelsia_furniture:white_oak_table": {
+    "b": 97,
+    "g": 140,
+    "r": 164
+  },
+  "valhelsia_furniture:white_spruce_chair": {
+    "b": 107,
+    "g": 130,
+    "r": 144
+  },
+  "valhelsia_furniture:white_spruce_table": {
+    "b": 79,
+    "g": 110,
+    "r": 134
+  },
+  "valhelsia_furniture:white_upholstered_acacia_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_acacia_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_birch_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_birch_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_cherry_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_cherry_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_crimson_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_crimson_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_dark_oak_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_dark_oak_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_jungle_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_jungle_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_mangrove_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_mangrove_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_oak_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_oak_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_spruce_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_spruce_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_upholstered_warped_chair": {
+    "b": 198,
+    "g": 207,
+    "r": 200
+  },
+  "valhelsia_furniture:white_upholstered_warped_stool": {
+    "b": 216,
+    "g": 217,
+    "r": 204
+  },
+  "valhelsia_furniture:white_warped_chair": {
+    "b": 138,
+    "g": 145,
+    "r": 97
+  },
+  "valhelsia_furniture:white_warped_table": {
+    "b": 121,
+    "g": 130,
+    "r": 71
+  },
+  "valhelsia_furniture:yellow_acacia_chair": {
+    "b": 49,
+    "g": 120,
+    "r": 175
+  },
+  "valhelsia_furniture:yellow_acacia_table": {
+    "b": 54,
+    "g": 108,
+    "r": 176
+  },
+  "valhelsia_furniture:yellow_birch_chair": {
+    "b": 92,
+    "g": 171,
+    "r": 189
+  },
+  "valhelsia_furniture:yellow_birch_table": {
+    "b": 114,
+    "g": 178,
+    "r": 196
+  },
+  "valhelsia_furniture:yellow_cherry_chair": {
+    "b": 120,
+    "g": 171,
+    "r": 207
+  },
+  "valhelsia_furniture:yellow_cherry_table": {
+    "b": 151,
+    "g": 177,
+    "r": 221
+  },
+  "valhelsia_furniture:yellow_crimson_chair": {
+    "b": 62,
+    "g": 96,
+    "r": 138
+  },
+  "valhelsia_furniture:yellow_crimson_table": {
+    "b": 72,
+    "g": 75,
+    "r": 125
+  },
   "valhelsia_furniture:yellow_curtain": {
     "b": 52,
     "g": 186,
     "r": 213
   },
+  "valhelsia_furniture:yellow_dark_oak_chair": {
+    "b": 32,
+    "g": 93,
+    "r": 117
+  },
+  "valhelsia_furniture:yellow_dark_oak_table": {
+    "b": 30,
+    "g": 71,
+    "r": 96
+  },
   "valhelsia_furniture:yellow_fabric_desk_lamp": {
     "b": 88,
     "g": 101,
     "r": 106
+  },
+  "valhelsia_furniture:yellow_jungle_chair": {
+    "b": 68,
+    "g": 138,
+    "r": 174
+  },
+  "valhelsia_furniture:yellow_jungle_table": {
+    "b": 80,
+    "g": 131,
+    "r": 173
+  },
+  "valhelsia_furniture:yellow_mangrove_chair": {
+    "b": 46,
+    "g": 97,
+    "r": 143
+  },
+  "valhelsia_furniture:yellow_mangrove_table": {
+    "b": 50,
+    "g": 77,
+    "r": 133
+  },
+  "valhelsia_furniture:yellow_oak_chair": {
+    "b": 62,
+    "g": 140,
+    "r": 167
+  },
+  "valhelsia_furniture:yellow_oak_table": {
+    "b": 71,
+    "g": 135,
+    "r": 164
+  },
+  "valhelsia_furniture:yellow_spruce_chair": {
+    "b": 48,
+    "g": 118,
+    "r": 145
+  },
+  "valhelsia_furniture:yellow_spruce_table": {
+    "b": 53,
+    "g": 105,
+    "r": 135
+  },
+  "valhelsia_furniture:yellow_upholstered_acacia_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_acacia_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_birch_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_birch_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_cherry_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_cherry_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_crimson_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_crimson_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_dark_oak_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_dark_oak_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_jungle_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_jungle_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_mangrove_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_mangrove_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_oak_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_oak_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_spruce_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_spruce_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_upholstered_warped_chair": {
+    "b": 50,
+    "g": 177,
+    "r": 203
+  },
+  "valhelsia_furniture:yellow_upholstered_warped_stool": {
+    "b": 51,
+    "g": 184,
+    "r": 208
+  },
+  "valhelsia_furniture:yellow_warped_chair": {
+    "b": 79,
+    "g": 133,
+    "r": 99
+  },
+  "valhelsia_furniture:yellow_warped_table": {
+    "b": 95,
+    "g": 125,
+    "r": 72
+  },
+  "valhelsia_structures:acacia_post": {
+    "b": 86,
+    "g": 96,
+    "r": 103
+  },
+  "valhelsia_structures:big_black_glazed_jar": {
+    "b": 45,
+    "g": 41,
+    "r": 49
+  },
+  "valhelsia_structures:big_blue_glazed_jar": {
+    "b": 90,
+    "g": 55,
+    "r": 47
+  },
+  "valhelsia_structures:big_brown_glazed_jar": {
+    "b": 85,
+    "g": 99,
+    "r": 101
+  },
+  "valhelsia_structures:big_cyan_glazed_jar": {
+    "b": 145,
+    "g": 144,
+    "r": 78
+  },
+  "valhelsia_structures:big_glazed_jar": {
+    "b": 72,
+    "g": 87,
+    "r": 106
+  },
+  "valhelsia_structures:big_gray_glazed_jar": {
+    "b": 84,
+    "g": 82,
+    "r": 80
+  },
+  "valhelsia_structures:big_green_glazed_jar": {
+    "b": 103,
+    "g": 139,
+    "r": 128
+  },
+  "valhelsia_structures:big_light_blue_glazed_jar": {
+    "b": 183,
+    "g": 166,
+    "r": 124
+  },
+  "valhelsia_structures:big_light_gray_glazed_jar": {
+    "b": 143,
+    "g": 141,
+    "r": 122
+  },
+  "valhelsia_structures:big_lime_glazed_jar": {
+    "b": 74,
+    "g": 165,
+    "r": 157
+  },
+  "valhelsia_structures:big_magenta_glazed_jar": {
+    "b": 178,
+    "g": 124,
+    "r": 193
+  },
+  "valhelsia_structures:big_orange_glazed_jar": {
+    "b": 113,
+    "g": 146,
+    "r": 161
+  },
+  "valhelsia_structures:big_pink_glazed_jar": {
+    "b": 167,
+    "g": 146,
+    "r": 210
+  },
+  "valhelsia_structures:big_purple_glazed_jar": {
+    "b": 78,
+    "g": 57,
+    "r": 70
+  },
+  "valhelsia_structures:big_red_glazed_jar": {
+    "b": 82,
+    "g": 82,
+    "r": 170
+  },
+  "valhelsia_structures:big_white_glazed_jar": {
+    "b": 191,
+    "g": 186,
+    "r": 175
+  },
+  "valhelsia_structures:big_yellow_glazed_jar": {
+    "b": 86,
+    "g": 159,
+    "r": 180
+  },
+  "valhelsia_structures:birch_post": {
+    "b": 214,
+    "g": 218,
+    "r": 220
+  },
+  "valhelsia_structures:black_glazed_jar": {
+    "b": 41,
+    "g": 38,
+    "r": 43
   },
   "valhelsia_structures:black_metal_framed_glass": {
     "b": 50,
@@ -25419,6 +28794,16 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:black_sleeping_bag": {
+    "b": 44,
+    "g": 50,
+    "r": 60
+  },
+  "valhelsia_structures:blue_glazed_jar": {
+    "b": 81,
+    "g": 47,
+    "r": 43
+  },
   "valhelsia_structures:blue_metal_framed_glass": {
     "b": 103,
     "g": 68,
@@ -25428,6 +28813,11 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:blue_sleeping_bag": {
+    "b": 85,
+    "g": 66,
+    "r": 70
   },
   "valhelsia_structures:bone_pile": {
     "b": 167,
@@ -25440,9 +28830,14 @@
     "r": 195
   },
   "valhelsia_structures:brazier": {
-    "b": 149,
-    "g": 152,
-    "r": 150
+    "b": 125,
+    "g": 122,
+    "r": 119
+  },
+  "valhelsia_structures:brown_glazed_jar": {
+    "b": 86,
+    "g": 94,
+    "r": 83
   },
   "valhelsia_structures:brown_metal_framed_glass": {
     "b": 59,
@@ -25453,6 +28848,11 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:brown_sleeping_bag": {
+    "b": 47,
+    "g": 65,
+    "r": 89
   },
   "valhelsia_structures:bundled_acacia_posts": {
     "b": 82,
@@ -25549,6 +28949,121 @@
     "g": 55,
     "r": 59
   },
+  "valhelsia_structures:cracked_big_glazed_jar": {
+    "b": 64,
+    "g": 73,
+    "r": 77
+  },
+  "valhelsia_structures:cracked_glazed_jar": {
+    "b": 60,
+    "g": 68,
+    "r": 70
+  },
+  "valhelsia_structures:crimson_post": {
+    "b": 30,
+    "g": 26,
+    "r": 93
+  },
+  "valhelsia_structures:cut_acacia_post": {
+    "b": 86,
+    "g": 96,
+    "r": 103
+  },
+  "valhelsia_structures:cut_birch_post": {
+    "b": 214,
+    "g": 218,
+    "r": 220
+  },
+  "valhelsia_structures:cut_crimson_post": {
+    "b": 30,
+    "g": 26,
+    "r": 93
+  },
+  "valhelsia_structures:cut_dark_oak_post": {
+    "b": 26,
+    "g": 46,
+    "r": 60
+  },
+  "valhelsia_structures:cut_jungle_post": {
+    "b": 25,
+    "g": 68,
+    "r": 85
+  },
+  "valhelsia_structures:cut_lapidified_jungle_post": {
+    "b": 60,
+    "g": 93,
+    "r": 105
+  },
+  "valhelsia_structures:cut_mangrove_post": {
+    "b": 41,
+    "g": 66,
+    "r": 83
+  },
+  "valhelsia_structures:cut_oak_post": {
+    "b": 50,
+    "g": 85,
+    "r": 109
+  },
+  "valhelsia_structures:cut_spruce_post": {
+    "b": 16,
+    "g": 37,
+    "r": 58
+  },
+  "valhelsia_structures:cut_stripped_acacia_post": {
+    "b": 59,
+    "g": 92,
+    "r": 171
+  },
+  "valhelsia_structures:cut_stripped_birch_post": {
+    "b": 116,
+    "g": 173,
+    "r": 194
+  },
+  "valhelsia_structures:cut_stripped_crimson_post": {
+    "b": 88,
+    "g": 56,
+    "r": 135
+  },
+  "valhelsia_structures:cut_stripped_dark_oak_post": {
+    "b": 35,
+    "g": 55,
+    "r": 71
+  },
+  "valhelsia_structures:cut_stripped_jungle_post": {
+    "b": 83,
+    "g": 131,
+    "r": 169
+  },
+  "valhelsia_structures:cut_stripped_mangrove_post": {
+    "b": 47,
+    "g": 54,
+    "r": 119
+  },
+  "valhelsia_structures:cut_stripped_oak_post": {
+    "b": 83,
+    "g": 140,
+    "r": 173
+  },
+  "valhelsia_structures:cut_stripped_spruce_post": {
+    "b": 51,
+    "g": 88,
+    "r": 112
+  },
+  "valhelsia_structures:cut_stripped_warped_post": {
+    "b": 145,
+    "g": 148,
+    "r": 55
+  },
+  "valhelsia_structures:cut_warped_post": {
+    "b": 77,
+    "g": 59,
+    "r": 57
+  },
+  "valhelsia_structures:cyan_glazed_jar": {
+    "b": 146,
+    "g": 141,
+    "r": 74
+  },
   "valhelsia_structures:cyan_metal_framed_glass": {
     "b": 95,
     "g": 86,
@@ -25558,6 +29073,16 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:cyan_sleeping_bag": {
+    "b": 74,
+    "g": 82,
+    "r": 58
+  },
+  "valhelsia_structures:dark_oak_post": {
+    "b": 26,
+    "g": 46,
+    "r": 60
   },
   "valhelsia_structures:doused_soul_torch": {
     "b": 48,
@@ -25589,6 +29114,16 @@
     "g": 68,
     "r": 59
   },
+  "valhelsia_structures:glazed_jar": {
+    "b": 71,
+    "g": 85,
+    "r": 102
+  },
+  "valhelsia_structures:gray_glazed_jar": {
+    "b": 78,
+    "g": 76,
+    "r": 75
+  },
   "valhelsia_structures:gray_metal_framed_glass": {
     "b": 68,
     "g": 68,
@@ -25598,6 +29133,16 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:gray_sleeping_bag": {
+    "b": 65,
+    "g": 73,
+    "r": 79
+  },
+  "valhelsia_structures:green_glazed_jar": {
+    "b": 96,
+    "g": 134,
+    "r": 123
   },
   "valhelsia_structures:green_metal_framed_glass": {
     "b": 59,
@@ -25609,6 +29154,11 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:green_sleeping_bag": {
+    "b": 41,
+    "g": 73,
+    "r": 76
+  },
   "valhelsia_structures:hanging_vines": {
     "b": 126,
     "g": 126,
@@ -25618,6 +29168,11 @@
     "b": 73,
     "g": 145,
     "r": 87
+  },
+  "valhelsia_structures:jungle_post": {
+    "b": 25,
+    "g": 68,
+    "r": 85
   },
   "valhelsia_structures:lapidified_jungle_button": {
     "b": 84,
@@ -25644,6 +29199,11 @@
     "g": 111,
     "r": 122
   },
+  "valhelsia_structures:lapidified_jungle_post": {
+    "b": 60,
+    "g": 93,
+    "r": 105
+  },
   "valhelsia_structures:lapidified_jungle_pressure_plate": {
     "b": 84,
     "g": 111,
@@ -25664,6 +29224,11 @@
     "g": 93,
     "r": 104
   },
+  "valhelsia_structures:light_blue_glazed_jar": {
+    "b": 182,
+    "g": 161,
+    "r": 116
+  },
   "valhelsia_structures:light_blue_metal_framed_glass": {
     "b": 116,
     "g": 95,
@@ -25673,6 +29238,16 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:light_blue_sleeping_bag": {
+    "b": 98,
+    "g": 87,
+    "r": 64
+  },
+  "valhelsia_structures:light_gray_glazed_jar": {
+    "b": 144,
+    "g": 142,
+    "r": 123
   },
   "valhelsia_structures:light_gray_metal_framed_glass": {
     "b": 95,
@@ -25684,6 +29259,16 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:light_gray_sleeping_bag": {
+    "b": 71,
+    "g": 81,
+    "r": 91
+  },
+  "valhelsia_structures:lime_glazed_jar": {
+    "b": 75,
+    "g": 162,
+    "r": 140
+  },
   "valhelsia_structures:lime_metal_framed_glass": {
     "b": 50,
     "g": 112,
@@ -25693,6 +29278,16 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:lime_sleeping_bag": {
+    "b": 42,
+    "g": 97,
+    "r": 84
+  },
+  "valhelsia_structures:magenta_glazed_jar": {
+    "b": 173,
+    "g": 113,
+    "r": 185
   },
   "valhelsia_structures:magenta_metal_framed_glass": {
     "b": 116,
@@ -25704,6 +29299,16 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:magenta_sleeping_bag": {
+    "b": 84,
+    "g": 57,
+    "r": 105
+  },
+  "valhelsia_structures:mangrove_post": {
+    "b": 41,
+    "g": 66,
+    "r": 83
+  },
   "valhelsia_structures:metal_framed_glass": {
     "b": 76,
     "g": 76,
@@ -25713,6 +29318,16 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:oak_post": {
+    "b": 50,
+    "g": 85,
+    "r": 109
+  },
+  "valhelsia_structures:orange_glazed_jar": {
+    "b": 119,
+    "g": 149,
+    "r": 154
   },
   "valhelsia_structures:orange_metal_framed_glass": {
     "b": 59,
@@ -25724,10 +29339,20 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:orange_sleeping_bag": {
+    "b": 38,
+    "g": 75,
+    "r": 124
+  },
   "valhelsia_structures:paper_wall": {
     "b": 0,
     "g": 52,
     "r": 80
+  },
+  "valhelsia_structures:pink_glazed_jar": {
+    "b": 160,
+    "g": 139,
+    "r": 202
   },
   "valhelsia_structures:pink_metal_framed_glass": {
     "b": 99,
@@ -25739,6 +29364,16 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:pink_sleeping_bag": {
+    "b": 79,
+    "g": 74,
+    "r": 120
+  },
+  "valhelsia_structures:purple_glazed_jar": {
+    "b": 88,
+    "g": 56,
+    "r": 76
+  },
   "valhelsia_structures:purple_metal_framed_glass": {
     "b": 103,
     "g": 63,
@@ -25748,6 +29383,16 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:purple_sleeping_bag": {
+    "b": 85,
+    "g": 53,
+    "r": 86
+  },
+  "valhelsia_structures:red_glazed_jar": {
+    "b": 79,
+    "g": 77,
+    "r": 164
   },
   "valhelsia_structures:red_metal_framed_glass": {
     "b": 59,
@@ -25759,15 +29404,70 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:red_sleeping_bag": {
+    "b": 45,
+    "g": 54,
+    "r": 102
+  },
   "valhelsia_structures:soul_brazier": {
-    "b": 149,
-    "g": 152,
-    "r": 150
+    "b": 125,
+    "g": 122,
+    "r": 119
   },
   "valhelsia_structures:special_spawner": {
     "b": 71,
     "g": 60,
     "r": 62
+  },
+  "valhelsia_structures:spruce_post": {
+    "b": 16,
+    "g": 37,
+    "r": 58
+  },
+  "valhelsia_structures:stripped_acacia_post": {
+    "b": 59,
+    "g": 92,
+    "r": 171
+  },
+  "valhelsia_structures:stripped_birch_post": {
+    "b": 116,
+    "g": 173,
+    "r": 194
+  },
+  "valhelsia_structures:stripped_crimson_post": {
+    "b": 88,
+    "g": 56,
+    "r": 135
+  },
+  "valhelsia_structures:stripped_dark_oak_post": {
+    "b": 35,
+    "g": 55,
+    "r": 71
+  },
+  "valhelsia_structures:stripped_jungle_post": {
+    "b": 83,
+    "g": 131,
+    "r": 169
+  },
+  "valhelsia_structures:stripped_mangrove_post": {
+    "b": 47,
+    "g": 54,
+    "r": 119
+  },
+  "valhelsia_structures:stripped_oak_post": {
+    "b": 83,
+    "g": 140,
+    "r": 173
+  },
+  "valhelsia_structures:stripped_spruce_post": {
+    "b": 51,
+    "g": 88,
+    "r": 112
+  },
+  "valhelsia_structures:stripped_warped_post": {
+    "b": 145,
+    "g": 148,
+    "r": 55
   },
   "valhelsia_structures:unlit_lantern": {
     "b": 73,
@@ -25779,6 +29479,16 @@
     "g": 64,
     "r": 57
   },
+  "valhelsia_structures:warped_post": {
+    "b": 77,
+    "g": 59,
+    "r": 57
+  },
+  "valhelsia_structures:white_glazed_jar": {
+    "b": 192,
+    "g": 189,
+    "r": 185
+  },
   "valhelsia_structures:white_metal_framed_glass": {
     "b": 130,
     "g": 130,
@@ -25789,6 +29499,16 @@
     "g": 72,
     "r": 72
   },
+  "valhelsia_structures:white_sleeping_bag": {
+    "b": 105,
+    "g": 113,
+    "r": 122
+  },
+  "valhelsia_structures:yellow_glazed_jar": {
+    "b": 81,
+    "g": 151,
+    "r": 171
+  },
   "valhelsia_structures:yellow_metal_framed_glass": {
     "b": 59,
     "g": 121,
@@ -25798,6 +29518,11 @@
     "b": 72,
     "g": 72,
     "r": 72
+  },
+  "valhelsia_structures:yellow_sleeping_bag": {
+    "b": 42,
+    "g": 100,
+    "r": 130
   },
   "waystones:black_sharestone": {
     "b": 134,
